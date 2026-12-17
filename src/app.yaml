@@ -1,10 +1,13 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
-languages: [de]
-chapters: [thema]
+strand: geschichte/urgeschichte
+title:
+  de: "Ägypten: eine Hochkultur am Nil"
+  en: "Egypt: an advanced civilisation on the Nile"
+intro:
+  de: |
+    Vor mehr als 5000 Jahren entstand am Nil in Ägypten eine **Hochkultur**: ein Staat mit einem Herrscher, mit Schrift, Religion, Beamten und großen Bauwerken. Du begleitest **Sennu**, einen erfundenen Schreiberlehrling, durch Felder, Tempel und den Hof des Pharaos. Dabei hakst du Schritt für Schritt eine Checkliste der Hochkultur ab.
+  en: |
+    More than 5000 years ago an **advanced civilisation** grew up on the Nile in Egypt: a state with a ruler, writing, religion, officials and great buildings. You follow **Sennu**, an invented trainee scribe, through the fields, the temples and the court of the pharaoh. On the way you tick off a checklist of an advanced civilisation, step by step.
+languages: [de, en]
+chapters: [pharao]

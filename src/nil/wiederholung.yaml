@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+recap: geschichte/neolithische-revolution
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon? **Ich kann erklären, warum der Übergang zur Sesshaftigkeit „Neolithische Revolution“ heißt und wie er Arbeit, Besitz und Umwelt veränderte.**
+
+        Kurz gesagt: Die Menschen hörten auf, als Jäger und Sammler umherzuziehen. Sie wurden **sesshaft**, bauten Getreide an und hielten Tiere. Wer mehr erntete, als er aß, konnte Vorräte anlegen. Dann konnten sich manche Menschen auf andere Arbeit spezialisieren. Genau das wird am Nil wichtig.
+      en: |
+        Can you do this already? **I can explain why the change to settled life is called the “Neolithic Revolution” and how it changed work, property and the environment.**
+
+        In short: people stopped moving around as hunter-gatherers. They became **settled**, grew grain and kept animals. Whoever harvested more than they ate could store supplies. Then some people could specialise in other work. This is exactly what matters on the Nile.

@@ -1,0 +1,255 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Hieroglyphen
+  en: Hieroglyphs
+description:
+  de: Erklären, wie die Ägypter mit Hieroglyphen schrieben und warum Schrift für eine Hochkultur wichtig war.
+  en: Explain how the Egyptians wrote with hieroglyphs and why writing mattered for an advanced civilisation.
+competencies: [hieroglyphen]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Sennu lernt schreiben
+      en: Sennu learns to write
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Warum war die Schrift für die Hochkultur so wichtig?**
+
+            Sennu sitzt im Schatten und übt. Er hält ein Schilfrohr und malt kleine Bilder auf ein Stück **Papyrus**. Das ist ein Beschreibstoff aus der Papyruspflanze. Schreiben lernt man in Ägypten nur mit viel Übung. Wer es kann, hat einen guten Beruf.
+          en: |
+            **Key question: Why was writing so important for the advanced civilisation?**
+
+            Sennu sits in the shade and practises. He holds a reed and paints small pictures on a piece of **papyrus**. This is a writing material made from the papyrus plant. In Egypt you learn to write only with a lot of practice. Whoever can write has a good job.
+  - type: section
+    id: erklaerung
+    title:
+      de: Bilder, die Laute sind
+      en: Pictures that are sounds
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die ägyptische Schrift heißt **Hieroglyphen**. Das ist eine Bilderschrift. Ein Zeichen kann ein ganzes Wort sein, zum Beispiel ein Haus. Ein Zeichen kann auch nur einen Laut meinen. So wie in unserer Schrift ein Buchstabe. Vokale schrieben die Ägypter meist nicht.
+
+            Der Name eines Pharaos stand in einem ovalen Ring, der **Kartusche**. Schreiber schrieben mit Tinte und Rohr auf Papyrus. Dieselben Zeichen meißelten Steinmetze in Tempelwände und Gräber.
+          en: |
+            The Egyptian script is called **hieroglyphs**. It is a picture script. A sign can be a whole word, for example a house. A sign can also stand for only one sound, like a letter in our script. The Egyptians mostly did not write vowels.
+
+            The name of a pharaoh stood in an oval ring, the **cartouche**. Scribes wrote with ink and a reed on papyrus. Stonemasons carved the same signs into temple walls and tombs.
+      - type: table
+        caption: { de: "Zeichen für Laute und ihre Bilder", en: "Signs for sounds and their pictures" }
+        header:
+          - { de: "Laut", en: "Sound" }
+          - { de: "Bild des Zeichens", en: "Picture of the sign" }
+        rows:
+          - [{ de: "A", en: "A" }, { de: "Geier", en: "Vulture" }]
+          - [{ de: "B", en: "B" }, { de: "Fuß", en: "Foot" }]
+          - [{ de: "D", en: "D" }, { de: "Hand", en: "Hand" }]
+          - [{ de: "F", en: "F" }, { de: "Hornviper", en: "Horned viper" }]
+          - [{ de: "K", en: "K" }, { de: "Korb", en: "Basket" }]
+          - [{ de: "M", en: "M" }, { de: "Eule", en: "Owl" }]
+          - [{ de: "N", en: "N" }, { de: "Wasserlinie", en: "Water ripple" }]
+          - [{ de: "P", en: "P" }, { de: "Hocker", en: "Stool" }]
+          - [{ de: "R", en: "R" }, { de: "Mund", en: "Mouth" }]
+          - [{ de: "T", en: "T" }, { de: "Brotlaib", en: "Loaf of bread" }]
+          - [{ de: "W", en: "W" }, { de: "Wachtelküken", en: "Quail chick" }]
+      - type: text
+        text:
+          de: |
+            **Schreibe deinen Namen:** Suche für jeden Laut deines Namens das Bild in der Tabelle. Die Vokale lässt du weg. Der Name Dan, mit den Lauten D und N, wäre dann: Hand, Wasserlinie.
+          en: |
+            **Write your name:** For each sound of your name, find the picture in the table. Leave out the vowels. The name Dan, with the sounds D and N, would be: hand, water ripple.
+      - type: definition
+        term: { de: "Hieroglyphen", en: "Hieroglyphs" }
+        explanation:
+          de: Die Bilderschrift der alten Ägypter. Zeichen stehen für Wörter oder für Laute.
+          en: The picture script of the ancient Egyptians. Signs stand for words or for sounds.
+      - type: definition
+        term: { de: "Papyrus", en: "Papyrus" }
+        explanation:
+          de: Ein Beschreibstoff, den man aus der Papyruspflanze am Nil machte.
+          en: A writing material that was made from the papyrus plant on the Nile.
+      - type: definition
+        term: { de: "Kartusche", en: "Cartouche" }
+        explanation:
+          de: Ein ovaler Ring um den Namen eines Pharaos in Hieroglyphen.
+          en: An oval ring around the name of a pharaoh in hieroglyphs.
+      - type: text
+        text:
+          de: |
+            Die Schrift brauchte der Staat. Beamte hielten Abgaben, Vorräte und Gesetze fest. Briefe reisten durchs Land. Wissen blieb erhalten, auch wenn die Menschen starben. Ohne Schrift hätte der Staat nicht über so ein großes Land herrschen können. Damit ist das Merkmal **Schrift** abgehakt.
+          en: |
+            The state needed writing. Officials recorded taxes, supplies and laws. Letters travelled through the land. Knowledge was kept even when people died. Without writing the state could not have ruled such a large land. With this the feature **writing** is ticked off.
+      - type: figure
+        image: images/rosetta-stein.jpg
+        alt:
+          de: "Ein dunkler Stein mit drei Streifen Schrift. Oben sind Bildzeichen, darunter eine geschwungene Schrift, ganz unten griechische Buchstaben."
+          en: "A dark stone with three bands of writing. At the top are picture signs, below them a flowing script, at the bottom Greek letters."
+        caption:
+          de: "Der Stein von Rosette. Quelle, ein Überrest aus der Zeit der Ägypter. Er trägt denselben Text in drei Schriften."
+          en: "The Rosetta Stone. A source, a remain from the time of the Egyptians. It carries the same text in three scripts."
+        source: "https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG"
+        author: Hans Hillewaert
+        licence: CC-BY-SA-4.0
+      - type: table
+        caption: { de: "Quellenkärtchen zum Stein von Rosette", en: "Source card for the Rosetta Stone" }
+        rowHeaders: true
+        rows:
+          - [
+              { de: "Was?", en: "What?" },
+              { de: "Ein Stein mit einem Beschluss der Priester", en: "A stone with a decree of the priests" },
+            ]
+          - [{ de: "Wer?", en: "Who?" }, { de: "Ägyptische Priester", en: "Egyptian priests" }]
+          - [{ de: "Wann?", en: "When?" }, { de: "Um 196 v. Chr.; 1799 gefunden", en: "About 196 BC; found in 1799" }]
+          - [
+              { de: "Für wen?", en: "For whom?" },
+              { de: "Für die Menschen in Ägypten und ihren König", en: "For the people of Egypt and their king" },
+            ]
+          - [
+              { de: "Warum?", en: "Why?" },
+              {
+                de: "Der Text lobt den König und regelt Pflichten der Tempel.",
+                en: "The text praises the king and settles duties of the temples.",
+              },
+            ]
+          - [{ de: "Überrest oder Tradition?", en: "Remain or tradition?" }, { de: "Überrest", en: "Remain" }]
+      - type: text
+        text:
+          de: |
+            Weil der Stein denselben Text auf Griechisch trägt, konnte man die Hieroglyphen nach 1799 wieder lesen. Das gelang 1822 dem Franzosen Jean-François Champollion.
+          en: |
+            Because the stone carries the same text in Greek, people could read hieroglyphs again after 1799. The Frenchman Jean-François Champollion managed this in 1822.
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - type: matching
+        id: hiero-zeichen
+        text:
+          de: Welcher Laut gehört zu welchem Bild? Ordne zu.
+          en: Which sound belongs to which picture? Match them.
+        pairs:
+          - { left: { de: "Hand", en: "Hand" }, right: { de: "D", en: "D" } }
+          - { left: { de: "Eule", en: "Owl" }, right: { de: "M", en: "M" } }
+          - { left: { de: "Mund", en: "Mouth" }, right: { de: "R", en: "R" } }
+          - { left: { de: "Hocker", en: "Stool" }, right: { de: "P", en: "P" } }
+        explanation:
+          de: Jedes Bild steht für einen Laut. So konnte man Namen und Wörter schreiben.
+          en: Each picture stands for one sound. This is how names and words could be written.
+      - type: single-choice
+        id: hiero-warum
+        text:
+          de: Warum war die Schrift für den Staat der Pharaonen so wichtig?
+          en: Why was writing so important for the state of the pharaohs?
+        options:
+          - text:
+              {
+                de: "Beamte konnten Abgaben, Vorräte und Gesetze festhalten.",
+                en: "Officials could record taxes, supplies and laws.",
+              }
+            correct: true
+            info:
+              {
+                de: "Ein großer Staat braucht Listen und Befehle, die man weitergeben kann.",
+                en: "A large state needs lists and orders that can be passed on.",
+              }
+          - text: { de: "Alle Kinder in Ägypten gingen zur Schule.", en: "All children in Egypt went to school." }
+            correct: false
+            info:
+              {
+                de: "Nur wenige lernten schreiben. Meist waren es Söhne von Beamten und Schreibern.",
+                en: "Only a few learned to write. Mostly they were sons of officials and scribes.",
+              }
+          - text: { de: "Die Schrift ersetzte die Sprache.", en: "Writing replaced speech." }
+            correct: false
+            info:
+              {
+                de: "Die Menschen sprachen weiter. Die Schrift hielt das Gesprochene fest.",
+                en: "People went on speaking. Writing recorded what was spoken.",
+              }
+        explanation:
+          de: Die Schrift hielt fest, was der Staat wissen und befehlen musste.
+          en: Writing recorded what the state needed to know and to order.
+      - type: true-false
+        id: hiero-bilder
+        text:
+          de: "Hieroglyphen sind nur Bilder. Kein Zeichen steht für einen Laut."
+          en: "Hieroglyphs are only pictures. No sign stands for a sound."
+        answer: false
+        explanation:
+          de: Falsch. Viele Zeichen stehen für Laute, wie die Buchstaben unserer Schrift. Andere stehen für ganze Wörter.
+          en: False. Many signs stand for sounds, like the letters of our script. Others stand for whole words.
+      - type: single-choice
+        id: hiero-quelle
+        text:
+          de: Der Stein von Rosette wurde von ägyptischen Priestern in Auftrag gegeben. Ist er eine Quelle oder eine spätere Darstellung?
+          en: The Rosetta Stone was ordered by Egyptian priests. Is it a source or a later account?
+        options:
+          - text:
+              {
+                de: "Eine Quelle, denn er stammt aus der Zeit selbst.",
+                en: "A source, because it comes from the time itself.",
+              }
+            correct: true
+            info:
+              {
+                de: "Ein Überrest aus der Zeit der Ägypter ist eine Quelle.",
+                en: "A remain from the time of the Egyptians is a source.",
+              }
+          - text:
+              {
+                de: "Eine Darstellung, denn man fand ihn erst 1799.",
+                en: "An account, because it was found only in 1799.",
+              }
+            correct: false
+            info:
+              {
+                de: "Der Fundzeitpunkt ändert nichts. Entscheidend ist, wann der Stein entstand.",
+                en: "The time of the find does not matter. What counts is when the stone was made.",
+              }
+        explanation:
+          de: Eine Quelle stammt aus der Zeit, über die man etwas wissen will. Eine Darstellung entsteht später.
+          en: A source comes from the time you want to know about. An account is made later.
+      - type: multiple-choice
+        id: hiero-rosette
+        text:
+          de: Warum half der Stein von Rosette, die Hieroglyphen wieder zu lesen? Wähle alle richtigen Antworten.
+          en: Why did the Rosetta Stone help to read hieroglyphs again? Choose all correct answers.
+        options:
+          - text:
+              {
+                de: "Derselbe Text steht auch in griechischer Schrift.",
+                en: "The same text also stands in Greek script.",
+              }
+            correct: true
+            info:
+              {
+                de: "Griechisch konnte man lesen. So ließ sich der ägyptische Text vergleichen.",
+                en: "People could read Greek. So the Egyptian text could be compared.",
+              }
+          - text: { de: "Der Stein enthält drei Schriften.", en: "The stone contains three scripts." }
+            correct: true
+            info:
+              {
+                de: "Zwei davon sind ägyptische Schriften, die dritte ist Griechisch.",
+                en: "Two of them are Egyptian scripts, the third is Greek.",
+              }
+          - text:
+              {
+                de: "Der Stein enthält eine Übersetzung in unsere heutige Sprache.",
+                en: "The stone contains a translation into our language today.",
+              }
+            correct: false
+            info:
+              {
+                de: "Der Stein ist über 2000 Jahre alt. Er kennt unsere Sprache nicht.",
+                en: "The stone is more than 2000 years old. It does not know our language.",
+              }
+        explanation:
+          de: Der griechische Text war der Schlüssel zu den Hieroglyphen.
+          en: The Greek text was the key to the hieroglyphs.

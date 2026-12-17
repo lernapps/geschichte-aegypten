@@ -1,0 +1,244 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Leistungen der Ägypter
+  en: Achievements of the Egyptians
+description:
+  de: Leistungen der Ägypter wie Kalender, Landvermessung und Baukunst nennen und ihre Wirkung bis heute erklären.
+  en: Name achievements of the Egyptians such as the calendar, land surveying and building, and explain how they still matter today.
+competencies: [leistungen-aegypten]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Probleme am Fluss und ihre Lösungen
+      en: Problems by the river and their solutions
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Was konnten die Ägypter, das bis heute wirkt?**
+
+            Sennu schaut zu, wie Männer mit einem Seil Felder ausmessen. Die Nilflut hat die Grenzen der Felder weggespült. Jetzt muss jeder wieder sein Stück bekommen. Aus solchen Problemen am Fluss entstanden Erfindungen. Wir schauen drei an: **Kalender**, **Landvermessung** und **Baukunst**.
+          en: |
+            **Key question: What could the Egyptians do that still matters today?**
+
+            Sennu watches men measuring fields with a rope. The Nile flood has washed away the borders of the fields. Now everyone must get their own piece back. Inventions came out of such problems by the river. We look at three: the **calendar**, **land surveying** and **building**.
+  - type: section
+    id: erklaerung
+    title:
+      de: Kalender, Seil und Stein
+      en: Calendar, rope and stone
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Kalender:** Die Priester beobachteten den Himmel und merkten sich, wann die Flut kam. So teilten sie das Jahr ein. Es hatte zwölf Monate zu je 30 Tagen. Dazu kamen fünf Zusatztage am Ende. Unser Kalender mit 365 Tagen geht auf dieses Vorbild zurück.
+
+            **Landvermessung:** Feldmesser maßen die Felder nach jeder Flut neu mit Seilen und Pflöcken. Dafür rechneten sie mit Flächen und Längen. Das war der Anfang der Geometrie.
+
+            **Baukunst:** Die Ägypter bauten Tempel und Pyramiden aus Stein. Die große Pyramide des Königs Cheops war ursprünglich rund 146 Meter hoch. Dafür mussten Beamte planen, Arbeiter organisieren und Steine messen. Damit ist das Merkmal **Bauwerke** abgehakt.
+          en: |
+            **Calendar:** The priests watched the sky and noted when the flood came. This is how they divided the year. It had twelve months of 30 days each. Five extra days came at the end. Our calendar with 365 days goes back to this model.
+
+            **Land surveying:** Surveyors measured the fields again after every flood, with ropes and pegs. For this they calculated areas and lengths. This was the beginning of geometry.
+
+            **Building:** The Egyptians built temples and pyramids of stone. The great pyramid of King Khufu was originally about 146 metres high. For this, officials had to plan, workers had to be organised and stones had to be measured. With this the feature **great buildings** is ticked off.
+      - type: definition
+        term: { de: "Kalender", en: "Calendar" }
+        explanation:
+          de: Eine Einteilung des Jahres in Monate und Tage.
+          en: A division of the year into months and days.
+      - type: definition
+        term: { de: "Geometrie", en: "Geometry" }
+        explanation:
+          de: Die Lehre von Längen, Flächen und Formen. Das Wort bedeutet „Erdmessung“.
+          en: The study of lengths, areas and shapes. The word means “measuring the earth”.
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - type: number
+        id: leistungen-tage
+        text:
+          de: Das ägyptische Jahr hatte zwölf Monate zu je 30 Tagen und dazu fünf Zusatztage. Wie viele Tage hatte es?
+          en: The Egyptian year had twelve months of 30 days each and five extra days. How many days did it have?
+        answer: 365
+        tolerance: 0
+        unit: { de: "Tage", en: "days" }
+        mistakes:
+          - answer: 360
+            message:
+              {
+                de: "Du hast die fünf Zusatztage vergessen. Zwölf mal 30 sind 360, dazu kommen 5.",
+                en: "You forgot the five extra days. Twelve times 30 is 360, and 5 are added.",
+              }
+        explanation:
+          de: "12 mal 30 sind 360. Mit den fünf Zusatztagen sind es 365 Tage, so viele wie in unserem Jahr."
+          en: "12 times 30 is 360. With the five extra days it is 365 days, as many as in our year."
+      - type: matching
+        id: leistungen-anlass
+        text:
+          de: Welche Leistung löste welches Problem?
+          en: Which achievement solved which problem?
+        pairs:
+          - {
+              left: { de: "Die Flut kommt, und niemand weiß, wann.", en: "The flood comes, and nobody knows when." },
+              right: { de: "Kalender", en: "Calendar" },
+            }
+          - {
+              left:
+                { de: "Die Flut hat die Feldgrenzen weggespült.", en: "The flood has washed away the field borders." },
+              right: { de: "Landvermessung", en: "Land surveying" },
+            }
+          - {
+              left:
+                {
+                  de: "Der Pharao will ein riesiges Grabmal aus Stein.",
+                  en: "The pharaoh wants a huge tomb of stone.",
+                },
+              right: { de: "Baukunst", en: "Building" },
+            }
+        distractors:
+          - { de: "Papyrusrolle", en: "Papyrus roll" }
+        explanation:
+          de: Jede Leistung antwortete auf ein Problem am Nil oder im Staat.
+          en: Each achievement answered a problem on the Nile or in the state.
+      - type: single-choice
+        id: leistungen-wirkung
+        text:
+          de: Was von den Leistungen der Ägypter wirkt bis heute?
+          en: Which of the achievements of the Egyptians still matters today?
+        options:
+          - text:
+              {
+                de: "Unser Jahr mit 365 Tagen geht auf den ägyptischen Kalender zurück.",
+                en: "Our year of 365 days goes back to the Egyptian calendar.",
+              }
+            correct: true
+            info:
+              {
+                de: "Die Römer übernahmen den ägyptischen Kalender und entwickelten ihn weiter.",
+                en: "The Romans took over the Egyptian calendar and developed it further.",
+              }
+          - text: { de: "Wir schreiben noch heute mit Hieroglyphen.", en: "We still write with hieroglyphs today." }
+            correct: false
+            info:
+              {
+                de: "Hieroglyphen sind lange vergessen. Wir schreiben mit Buchstaben.",
+                en: "Hieroglyphs were forgotten long ago. We write with letters.",
+              }
+          - text: { de: "Der Nil überschwemmt jedes Jahr unsere Felder.", en: "The Nile floods our fields every year." }
+            correct: false
+            info:
+              {
+                de: "Der Nil ist ein Fluss in Ägypten, kein Teil unseres Landes.",
+                en: "The Nile is a river in Egypt, not part of our country.",
+              }
+        explanation:
+          de: Der Kalender zeigt, dass Ideen der Ägypter weitergewirkt haben.
+          en: The calendar shows that ideas of the Egyptians lived on.
+  - type: section
+    id: rueckblick
+    title:
+      de: "Rückblick: Warum der Nil?"
+      en: "Looking back: Why the Nile?"
+    blocks:
+      - type: text
+        text:
+          de: |
+            Am Anfang stand die Leitfrage: **Warum entstand ausgerechnet am Nil eine Hochkultur?** Vier Merkmale der Checkliste sind abgehakt: Fluss und Landwirtschaft, Arbeitsteilung, Schrift und Bauwerke. Offen sind noch Herrscher, Verwaltung und Religion.
+          en: |
+            At the start stood the key question: **Why did an advanced civilisation grow up on the Nile of all places?** Four features of the checklist are ticked off: river and farming, division of labour, writing and great buildings. Still open are ruler, administration and religion.
+      - type: multiple-choice
+        id: urteil-belege
+        text:
+          de: Was spricht dafür, dass der Nil die Hochkultur möglich machte? Wähle alle Belege.
+          en: What speaks for the Nile making the advanced civilisation possible? Choose all pieces of evidence.
+        options:
+          - text:
+              {
+                de: "Die Nilflut brachte Wasser und Schlamm für große Ernten.",
+                en: "The Nile flood brought water and mud for big harvests.",
+              }
+            correct: true
+            info:
+              {
+                de: "Ohne große Ernten gäbe es keinen Überschuss.",
+                en: "Without big harvests there would be no surplus.",
+              }
+          - text:
+              {
+                de: "Der Überschuss machte Arbeitsteilung möglich.",
+                en: "The surplus made division of labour possible.",
+              }
+            correct: true
+            info:
+              {
+                de: "Schreiber, Beamte und Baumeister brauchten Nahrung, die andere erzeugten.",
+                en: "Scribes, officials and builders needed food that others produced.",
+              }
+          - text:
+              {
+                de: "Die Flut zwang zu Kalender und Landvermessung.",
+                en: "The flood forced the people to create a calendar and land surveying.",
+              }
+            correct: true
+            info:
+              {
+                de: "Aus den Problemen am Fluss wurden Leistungen.",
+                en: "The problems by the river turned into achievements.",
+              }
+          - text: { de: "In Ägypten regnete es viel.", en: "It rained a lot in Egypt." }
+            correct: false
+            info:
+              {
+                de: "Es regnete fast nie. Das Wasser kam vom Nil.",
+                en: "It hardly ever rained. The water came from the Nile.",
+              }
+        explanation:
+          de: Der Nil schuf die Voraussetzung. Die Hochkultur entstand aus der Kette von Ernte, Überschuss, Arbeitsteilung und Staat.
+          en: The Nile created the precondition. The advanced civilisation arose from the chain of harvest, surplus, division of labour and state.
+      - type: single-choice
+        id: urteil-antwort
+        text:
+          de: Welche Antwort auf die Leitfrage ist am besten begründet?
+          en: Which answer to the key question is best supported?
+        options:
+          - text:
+              {
+                de: "Der Nil sicherte große Ernten. Der Überschuss ermöglichte Arbeitsteilung, Schrift und Bauwerke.",
+                en: "The Nile secured big harvests. The surplus made division of labour, writing and great buildings possible.",
+              }
+            correct: true
+            info:
+              {
+                de: "Diese Antwort nennt die Ursache und die Folgen.",
+                en: "This answer names the cause and the consequences.",
+              }
+          - text:
+              {
+                de: "Die Ägypter waren klüger als andere Völker.",
+                en: "The Egyptians were cleverer than other peoples.",
+              }
+            correct: false
+            info:
+              {
+                de: "Dafür gibt es keinen Beleg. Die Landschaft schuf besondere Bedingungen.",
+                en: "There is no evidence for this. The landscape created special conditions.",
+              }
+          - text:
+              {
+                de: "Der Pharao befahl, dass eine Hochkultur entsteht.",
+                en: "The pharaoh ordered that an advanced civilisation arise.",
+              }
+            correct: false
+            info:
+              {
+                de: "Der Staat wuchs über lange Zeit. Er war auch eine Folge der Ernten.",
+                en: "The state grew over a long time. It was also a result of the harvests.",
+              }
+        explanation:
+          de: Eine gute Antwort nennt Gründe und zeigt, wie sie zusammenhängen.
+          en: A good answer gives reasons and shows how they are connected.

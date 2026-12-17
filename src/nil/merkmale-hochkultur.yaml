@@ -1,0 +1,204 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Merkmale einer Hochkultur
+  en: Features of an advanced civilisation
+description:
+  de: Die Merkmale einer Hochkultur nennen und am alten Ägypten zeigen.
+  en: Name the features of an advanced civilisation and show them in ancient Egypt.
+competencies: [merkmale-hochkultur]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Mehr als ein Dorf
+      en: More than a village
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Woran erkennt man eine Hochkultur?**
+
+            Nach der Ernte steht Sennu vor den Getreidespeichern. Sein Vater hat viele Säcke gebracht. Ein Beamter prüft sie, ein Schreiber schreibt die Zahl auf. Beide ernten nicht selbst. Trotzdem haben sie Arbeit. Warum können sie das? Weil die Bauern **mehr ernten, als sie selbst essen**.
+          en: |
+            **Key question: How do you recognise an advanced civilisation?**
+
+            After the harvest Sennu stands in front of the granaries. His father has brought many sacks. An official checks them, a scribe writes down the number. Neither of them harvests. Still, they have work. Why can they? Because the farmers **harvest more than they eat themselves**.
+      - type: text
+        text:
+          de: |
+            Das ist der Anfang einer Kette: Das Land gibt einen **Überschuss**. Ein Teil der Menschen muss nicht mehr nur Felder bestellen. Sie können andere Aufgaben übernehmen. Das nennt man **Arbeitsteilung**. So entstehen Herrscher, Beamte, Priester, Schreiber und Handwerker.
+          en: |
+            This is the start of a chain: the land gives a **surplus**. Some people no longer have to work the fields all the time. They can take on other tasks. This is called **division of labour**. This is how rulers, officials, priests, scribes and craftspeople come about.
+  - type: section
+    id: erklaerung
+    title:
+      de: Die Checkliste der Hochkultur
+      en: The checklist of an advanced civilisation
+    blocks:
+      - type: table
+        caption:
+          {
+            de: "Sieben Merkmale einer Hochkultur und was sie in Ägypten waren",
+            en: "Seven features of an advanced civilisation and what they were in Egypt",
+          }
+        header:
+          - { de: "Merkmal", en: "Feature" }
+          - { de: "Das heißt", en: "It means" }
+          - { de: "In Ägypten", en: "In Egypt" }
+        rows:
+          - [
+              { de: "Fluss und Landwirtschaft", en: "River and farming" },
+              { de: "Große Ernten sichern Nahrung.", en: "Big harvests secure food." },
+              { de: "Der Nil und seine Flut", en: "The Nile and its flood" },
+            ]
+          - [
+              { de: "Arbeitsteilung", en: "Division of labour" },
+              { de: "Nicht jeder macht alles.", en: "Not everyone does everything." },
+              { de: "Bauern, Handwerker, Schreiber", en: "Farmers, craftspeople, scribes" },
+            ]
+          - [
+              { de: "Herrscher", en: "Ruler" },
+              { de: "Einer lenkt den Staat.", en: "One person leads the state." },
+              { de: "Der Pharao", en: "The pharaoh" },
+            ]
+          - [
+              { de: "Verwaltung", en: "Administration" },
+              { de: "Beamte führen die Geschäfte des Staates.", en: "Officials run the business of the state." },
+              { de: "Wesir und Beamte", en: "Vizier and officials" },
+            ]
+          - [
+              { de: "Schrift", en: "Writing" },
+              { de: "Man hält Wissen fest.", en: "Knowledge is recorded." },
+              { de: "Hieroglyphen", en: "Hieroglyphs" },
+            ]
+          - [
+              { de: "Religion", en: "Religion" },
+              { de: "Gemeinsamer Glaube an Götter.", en: "Shared belief in gods." },
+              { de: "Tempel und Gräber", en: "Temples and tombs" },
+            ]
+          - [
+              { de: "Bauwerke", en: "Great buildings" },
+              { de: "Große Bauten für alle sichtbar.", en: "Large buildings that everyone can see." },
+              { de: "Pyramiden", en: "Pyramids" },
+            ]
+      - type: text
+        text:
+          de: |
+            Eine **Hochkultur** erfüllt viele dieser Merkmale zugleich. Ein Dorf mit Bauern hat nur das erste. In diesem Kapitel hakst du **Fluss und Landwirtschaft**, **Arbeitsteilung**, **Schrift** und **Bauwerke** ab. Im nächsten Kapitel folgen Herrscher, Verwaltung und Religion.
+          en: |
+            An **advanced civilisation** meets many of these features at the same time. A village of farmers has only the first. In this chapter you tick off **river and farming**, **division of labour**, **writing** and **great buildings**. In the next chapter follow ruler, administration and religion.
+      - type: definition
+        term: { de: "Überschuss", en: "Surplus" }
+        explanation:
+          de: Mehr, als man selbst braucht, zum Beispiel mehr Getreide, als die Bauern essen.
+          en: More than you need yourself, for example more grain than the farmers eat.
+      - type: definition
+        term: { de: "Arbeitsteilung", en: "Division of labour" }
+        explanation:
+          de: Jeder macht eine andere Aufgabe, zum Beispiel Felder bestellen, schreiben oder bauen.
+          en: Everyone does a different task, for example working the fields, writing or building.
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - type: ordering
+        id: merkmale-kette
+        text:
+          de: Wie führt der Nil zur Arbeitsteilung? Bringe die Kette in die richtige Reihenfolge, der Anfang zuerst.
+          en: How does the Nile lead to division of labour? Put the chain in the right order, the start first.
+        items:
+          - {
+              de: "Der Nil bringt Wasser und Schlamm auf die Felder.",
+              en: "The Nile brings water and mud onto the fields.",
+            }
+          - {
+              de: "Die Bauern ernten mehr, als sie selbst essen.",
+              en: "The farmers harvest more than they eat themselves.",
+            }
+          - {
+              de: "Ein Teil der Menschen muss nicht mehr nur Felder bestellen.",
+              en: "Some people no longer have to work the fields all the time.",
+            }
+          - { de: "Es entstehen Schreiber, Beamte und Handwerker.", en: "Scribes, officials and craftspeople appear." }
+        explanation:
+          de: Erst der Überschuss macht Arbeitsteilung möglich. Wer nicht mehr alle Zeit für die Felder braucht, kann andere Aufgaben übernehmen.
+          en: Only the surplus makes division of labour possible. Whoever does not need all their time for the fields can take on other tasks.
+      - type: matching
+        id: merkmale-beispiele
+        text:
+          de: Welches Merkmal einer Hochkultur zeigt jedes Beispiel aus Ägypten?
+          en: Which feature of an advanced civilisation does each example from Egypt show?
+        pairs:
+          - {
+              left: { de: "Der Pharao lenkt das ganze Land.", en: "The pharaoh leads the whole land." },
+              right: { de: "Herrscher", en: "Ruler" },
+            }
+          - {
+              left: { de: "Ein Beamter zählt die Getreidesäcke.", en: "An official counts the sacks of grain." },
+              right: { de: "Verwaltung", en: "Administration" },
+            }
+          - {
+              left: { de: "Auf einer Wand stehen Hieroglyphen.", en: "Hieroglyphs stand on a wall." },
+              right: { de: "Schrift", en: "Writing" },
+            }
+          - {
+              left:
+                { de: "Am Nil steht ein riesiges Grabmal aus Stein.", en: "On the Nile stands a huge tomb of stone." },
+              right: { de: "Bauwerke", en: "Great buildings" },
+            }
+        distractors:
+          - { de: "Überschwemmung", en: "Flooding" }
+        explanation:
+          de: Jedes Merkmal hat ein Beispiel in Ägypten. Die Überschwemmung ist kein Merkmal der Gesellschaft, sondern ein Vorgang der Natur.
+          en: Each feature has an example in Egypt. Flooding is not a feature of society but a process of nature.
+      - type: single-choice
+        id: merkmale-dorf
+        text:
+          de: Ein Dorf, in dem alle Bauern sind und niemand schreibt, hat keinen Herrscher und keine Beamten. Ist das eine Hochkultur?
+          en: In a village everyone is a farmer, nobody writes, and there is no ruler and no officials. Is that an advanced civilisation?
+        options:
+          - text: { de: "Nein, es fehlen viele Merkmale.", en: "No, many features are missing." }
+            correct: true
+            info:
+              {
+                de: "Landwirtschaft allein genügt nicht. Es braucht auch Herrscher, Verwaltung und Schrift.",
+                en: "Farming alone is not enough. It also needs a ruler, administration and writing.",
+              }
+          - text: { de: "Ja, Bauern reichen aus.", en: "Yes, farmers are enough." }
+            correct: false
+            info:
+              {
+                de: "Bauern gab es schon vor den Hochkulturen, in den Dörfern der Jungsteinzeit.",
+                en: "There were farmers before the advanced civilisations, in the villages of the New Stone Age.",
+              }
+          - text: { de: "Ja, wenn das Dorf am Fluss liegt.", en: "Yes, if the village is on a river." }
+            correct: false
+            info: { de: "Der Fluss ist nur ein Merkmal von vielen.", en: "The river is only one feature of many." }
+        explanation:
+          de: Eine Hochkultur erkennt man an mehreren Merkmalen zugleich.
+          en: You recognise an advanced civilisation by several features at the same time.
+      - type: multiple-choice
+        id: merkmale-arbeitsteilung
+        text:
+          de: Welche Berufe gibt es in einer Hochkultur, weil die Bauern einen Überschuss ernten? Wähle alle richtigen Antworten.
+          en: Which jobs exist in an advanced civilisation because the farmers harvest a surplus? Choose all correct answers.
+        options:
+          - text: { de: "Schreiber", en: "Scribes" }
+            correct: true
+            info: { de: "Schreiber führen Listen über die Vorräte.", en: "Scribes keep lists of the supplies." }
+          - text: { de: "Beamte", en: "Officials" }
+            correct: true
+            info:
+              { de: "Beamte sammeln Abgaben und verteilen sie.", en: "Officials collect taxes and distribute them." }
+          - text: { de: "Jäger und Sammler", en: "Hunter-gatherers" }
+            correct: false
+            info:
+              {
+                de: "Jäger und Sammler lebten vor dem Ackerbau, in der Altsteinzeit.",
+                en: "Hunter-gatherers lived before farming, in the Old Stone Age.",
+              }
+        explanation:
+          de: Der Überschuss ernährt Menschen, die nicht selbst Felder bestellen.
+          en: The surplus feeds people who do not work the fields themselves.

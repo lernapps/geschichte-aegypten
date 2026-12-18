@@ -18,11 +18,11 @@ blocks:
           de: |
             **Leitfrage: Warum bauten die Ägypter Gräber und Pyramiden?**
 
-            Sennu bringt seinem Lehrer Papyrus in den Tempel. Dort riecht es nach Weihrauch. Priester stellen dem Gott Essen hin. Sennu fragt: „Wohnt der Gott hier?“ Der Priester antwortet, der Tempel sei das Haus des Gottes. Für die Ägypter war die Welt voller Götter. Das **Jenseits**, das Leben nach dem Tod, war ihnen ebenso wichtig wie das Leben hier.
+            Sennu bringt seinem Lehrer Papyrus in den Tempel. Dort riecht es nach Weihrauch, einem Räucherwerk. Priester stellen dem Gott Essen hin. Sennu fragt: „Wohnt der Gott hier?“ Der Priester antwortet, der Tempel sei das Haus des Gottes. Für die Ägypter war die Welt voller Götter. Das **Jenseits**, das Leben nach dem Tod, war ihnen ebenso wichtig wie das Leben hier.
           en: |
             **Key question: Why did the Egyptians build tombs and pyramids?**
 
-            Sennu brings papyrus to his teacher in the temple. It smells of incense. Priests set out food for the god. Sennu asks: “Does the god live here?” The priest answers that the temple is the house of the god. For the Egyptians the world was full of gods. The **afterlife**, life after death, was as important to them as life here.
+            Sennu brings papyrus to his teacher in the temple. It smells of incense, a sweet-smelling smoke. Priests set out food for the god. Sennu asks: “Does the god live here?” The priest answers that the temple is the house of the god. For the Egyptians the world was full of gods. The **afterlife**, life after death, was as important to them as life here.
   - type: section
     id: erklaerung
     title:
@@ -50,10 +50,20 @@ blocks:
           de: "Ein bemalter Papyrus. Links geht ein Mann in einem weißen Kleid, hinter einer falkenköpfigen Gestalt. Rechts sitzt in einem Schrein ein grünhäutiger Gott mit weißer Krone, hinter ihm stehen zwei Göttinnen. Über allem stehen Hieroglyphen."
           en: "A painted papyrus. On the left a man in a white robe walks behind a falcon-headed figure. On the right, in a shrine, sits a green-skinned god with a white crown, with two goddesses standing behind him. Hieroglyphs are written above everything."
         caption:
-          de: "Aus dem Totenbuch des Hunefer: Der Gott Horus führt den Toten zu Osiris. Quelle, ein Überrest aus der Zeit um 1300 v. Chr."
-          en: "From the Book of the Dead of Hunefer: the god Horus leads the dead man to Osiris. A source, a remain from about 1300 BC."
+          de: "Aus dem Totenbuch des Hunefer. Das Bild ist eine Quelle: ein Überrest aus der Zeit um 1275 v. Chr."
+          en: "From the Book of the Dead of Hunefer. The picture is a source: something left over from about 1275 BC."
         source: "https://commons.wikimedia.org/wiki/File:The_judgement_of_the_dead_in_the_presence_of_Osiris_(crop2).jpg"
+        author:
+          {
+            de: "Hunefer, Totenbuch im British Museum (EA 9901), Ausschnitt",
+            en: "Hunefer, Book of the Dead in the British Museum (EA 9901), detail",
+          }
         licence: gemeinfrei
+      - type: definition
+        term: { de: "Totengericht", en: "Judgement of the dead" }
+        explanation:
+          de: Nach dem Glauben der Ägypter prüften Götter nach dem Tod, ob ein Mensch gut gelebt hatte. Dabei wog man sein Herz.
+          en: According to Egyptian belief, gods checked after death whether a person had lived well. For this the heart was weighed.
       - type: table
         caption:
           { de: "Quellenkärtchen zum Totenbuch des Hunefer", en: "Source card for the Book of the Dead of Hunefer" }
@@ -70,7 +80,7 @@ blocks:
               { de: "Wer?", en: "Who?" },
               { de: "Für den Schreiber Hunefer gemalt", en: "Painted for the scribe Hunefer" },
             ]
-          - [{ de: "Wann?", en: "When?" }, { de: "Um 1300 v. Chr.", en: "About 1300 BC" }]
+          - [{ de: "Wann?", en: "When?" }, { de: "Um 1275 v. Chr.", en: "About 1275 BC" }]
           - [
               { de: "Für wen?", en: "For whom?" },
               { de: "Für den Toten im Grab", en: "For the dead person in the tomb" },
@@ -88,12 +98,20 @@ blocks:
         explanation:
           de: Ein Körper, den man mit viel Aufwand haltbar machte, damit der Tote im Jenseits weiterleben konnte.
           en: A body that was preserved with great effort so that the dead person could live on in the afterlife.
+      - type: text
+        text:
+          de: Das sagt der Tote vor dem Totengericht, in einer Nacherzählung der Sprüche des Totenbuchs.
+          en: This is what the dead person says before the judgement of the dead, in a retelling of the spells of the Book of the Dead.
       - type: quote
         text:
           de: "Ich habe nicht gestohlen. Ich habe niemanden zum Weinen gebracht. Ich habe nicht gelogen."
           en: "I have not stolen. I have not made anyone weep. I have not lied."
         origin:
-          author: { de: "Totenbuch, Nacherzählung", en: "Book of the Dead, retelling" }
+          author:
+            {
+              de: "Nacherzählung nach dem Totenbuch (eine Darstellung)",
+              en: "Retelling after the Book of the Dead (an account)",
+            }
           work:
             {
               de: "Spruch 125, Beteuerung vor dem Totengericht",
@@ -109,14 +127,9 @@ blocks:
       - type: text
         text:
           de: |
-            Dieser Text ist eine Nacherzählung, kein wörtliches Zitat. Er zeigt: Der Glaube bestimmte, wie man leben sollte. Pharaonen ließen sich in riesigen **Pyramiden** bestatten, um 2600 v. Chr. zum Beispiel Cheops. Das Grab sollte den Körper schützen und den Weg ins Jenseits sichern. Damit ist das Merkmal **Religion** abgehakt.
+            Dieser Text ist eine Nacherzählung, kein wörtliches Zitat. Er zeigt: Der Glaube bestimmte, wie man leben sollte. Im Alten Reich ließen sich Pharaonen in riesigen **Pyramiden** bestatten, um 2600 v. Chr. zum Beispiel Cheops. Später baute man Felsgräber. Das Grab sollte den Körper schützen und den Weg ins Jenseits sichern. Damit ist das Merkmal **Religion** abgehakt.
           en: |
-            This text is a retelling, not a word-for-word quote. It shows that belief decided how you should live. Pharaohs had themselves buried in huge **pyramids**, for example Khufu around 2600 BC. The tomb was to protect the body and secure the way into the afterlife. With this the feature **religion** is ticked off.
-      - type: definition
-        term: { de: "Grabbeigaben", en: "Grave goods" }
-        explanation:
-          de: Dinge, die man einem Toten mit ins Grab legte, zum Beispiel Essen und Schmuck.
-          en: Things that were put into the tomb with a dead person, for example food and jewellery.
+            This text is a retelling, not a word-for-word quote. It shows that belief decided how you should live. In the Old Kingdom pharaohs had themselves buried in huge **pyramids**, for example Khufu around 2600 BC. Later, rock tombs were built. The tomb was to protect the body and secure the way into the afterlife. With this the feature **religion** is ticked off.
   - type: section
     id: uebung
     title:
@@ -149,6 +162,11 @@ blocks:
         explanation:
           de: Das Bild ist eine Quelle für den Jenseitsglauben der Ägypter.
           en: The picture is a source for the Egyptians' belief in the afterlife.
+      - type: definition
+        term: { de: "Grabbeigaben", en: "Grave goods" }
+        explanation:
+          de: Dinge, die man einem Toten mit ins Grab legte, zum Beispiel Essen und Schmuck.
+          en: Things that were put into the tomb with a dead person, for example food and jewellery.
       - type: matching
         id: religion-goetter
         text:
@@ -166,16 +184,19 @@ blocks:
       - type: ordering
         id: religion-weg
         text:
-          de: Der Weg eines Ägypters ins Jenseits. Bringe die Schritte in die richtige Reihenfolge, der erste Schritt zuerst.
-          en: The way of an Egyptian into the afterlife. Put the steps in the right order, the first step first.
+          de: "Wie die Ägypter es sich vorstellten: Ein Mensch ist gestorben. Was geschieht auf dem Weg ins Jenseits? Bringe die Schritte in die richtige Reihenfolge, den ersten Schritt zuerst."
+          en: "As the Egyptians imagined it: a person has died. What happens on the way into the afterlife? Put the steps in the right order, the first step first."
         items:
-          - { de: "Ein Mensch stirbt.", en: "A person dies." }
           - { de: "Der Körper wird zur Mumie gemacht.", en: "The body is made into a mummy." }
-          - { de: "Er wird mit Grabbeigaben im Grab beigesetzt.", en: "It is buried in the tomb with grave goods." }
-          - { de: "Im Totengericht wird sein Herz gewogen.", en: "In the judgement of the dead his heart is weighed." }
+          - {
+              de: "Der Tote wird mit Grabbeigaben im Grab beigesetzt.",
+              en: "The dead person is buried in the tomb with grave goods.",
+            }
+          - { de: "Im Totengericht wird sein Herz gewogen.", en: "In the judgement of the dead the heart is weighed." }
+          - { de: "Der Tote lebt im Jenseits weiter.", en: "The dead person lives on in the afterlife." }
         explanation:
-          de: Der Körper musste erhalten bleiben, damit der Tote im Jenseits weiterleben konnte. Das Gericht kam am Ende.
-          en: The body had to be preserved so that the dead person could live on in the afterlife. The judgement came at the end.
+          de: Der Körper musste erhalten bleiben, damit der Tote im Jenseits weiterleben konnte. Das Gericht entschied, ob er dort aufgenommen wurde.
+          en: The body had to be preserved so that the dead person could live on in the afterlife. The judgement decided whether they were admitted there.
       - type: true-false
         id: religion-pyramide
         text:

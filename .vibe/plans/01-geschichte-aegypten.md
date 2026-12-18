@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 2
 failedChecks: { app-content-guide: 2, checks-pass: 1 }
 ---
@@ -130,33 +130,34 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
+- [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
-- [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
+- [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Pyramiden-Vorlage (labelled-figure, SVG 3/4/5 Stufen) und Muster-Seite pharao/pharao-und-gesellschaft
+- [x] Pyramiden-Vorlage (labelled-figure, SVG 3/4/5 Stufen) und Muster-Seite pharao/pharao-und-gesellschaft
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-- [ ] Kapitel nil: Wiederholung, nil-und-hochkultur, merkmale-hochkultur
-- [ ] Kapitel nil: hieroglyphen, leistungen-aegypten mit Rückblick
-- [ ] Kapitel pharao: religion-aegypten, monarchie mit Gegenwartsbezug
-- [ ] G-01 ZeitstrahlAnzeige kopieren und je Kapitel einbauen
-- [ ] Zwei Prüfer (Lernende, Fach), Funde einarbeiten
+      Creator: Orchestrator: autonom, melden statt warten
+- [x] Kapitel nil: Wiederholung, nil-und-hochkultur, merkmale-hochkultur
+- [x] Kapitel nil: hieroglyphen, leistungen-aegypten mit Rückblick
+- [x] Kapitel pharao: religion-aegypten, monarchie mit Gegenwartsbezug
+- [x] G-01 ZeitstrahlAnzeige kopieren und je Kapitel einbauen
+- [x] Zwei Prüfer (Lernende, Fach), Funde einarbeiten
 <!-- tasks: pages (5 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 
@@ -168,7 +169,7 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+- [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
 - [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
@@ -197,12 +198,12 @@ page, which a link. -->
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Code; Recherche, Plan, Musterseite und Pyramide dem Orchestrator gemeldet, Vorschau-PR geöffnet, nicht veröffentlicht.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Keine; der Orchestrator gab Nachträge zu Quellenkärtchen und YAML-Fallen vor.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+Figur Sennu (erfunden); Zeitstrahl-Marke „Jungsteinzeit um 5500 v. Chr.“; Hieroglyphen-Zeichen nur als Bildnamen in einer Tabelle (keine Glyphen-Grafiken); das Totenbuch-Zitat ist eine eigene Nacherzählung. Prüfer-Funde (Lernende, Fach) sind im PR aufgeführt.

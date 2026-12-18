@@ -61,6 +61,11 @@ blocks:
             Eine **Gesellschaft** ist die Ordnung, in der Menschen zusammenleben: Wer hat welche Aufgabe, und wer darf was bestimmen? In Ägypten sah diese Ordnung aus wie eine Pyramide. Oben stehen wenige Menschen mit viel Macht, unten die meisten Menschen, die arbeiten.
           en: |
             A **society** is the order in which people live together: Who has which task, and who may decide what? In Egypt this order looked like a pyramid. At the top stand a few people with a lot of power. At the bottom stand most of the people, who do the work.
+      - type: definition
+        term: { de: "Abgaben", en: "Taxes" }
+        explanation:
+          de: Ein Teil der Ernte oder des Besitzes, den man dem Staat gibt.
+          en: A part of the harvest or of what you own that you give to the state.
       - type: labelled-figure
         image: images/gesellschaftspyramide-5.svg
         alt:
@@ -82,9 +87,9 @@ blocks:
       - type: text
         text:
           de: |
-            Der **Pharao** ist der König. Er gilt als Sohn der Götter und besitzt das ganze Land. Der **Wesir** ist sein erster Beamter. Er leitet die Verwaltung. **Beamte** sammeln Abgaben und führen Listen, **Schreiber** wie Sennu schreiben alles auf. Die Bauern bilden die breiteste Stufe. Sie liefern einen Teil der Ernte ab und müssen auch für den Pharao arbeiten, zum Beispiel an Bauwerken.
+            Der **Pharao** ist der König. Er gilt als Sohn der Götter und gilt als Besitzer des ganzen Landes. Der **Wesir** ist sein erster Beamter. Er leitet die Verwaltung. **Beamte** sammeln Abgaben und führen Listen, **Schreiber** wie Sennu schreiben alles auf. Die Bauern bilden die breiteste Stufe. Sie liefern einen Teil der Ernte ab und müssen auch für den Pharao arbeiten, zum Beispiel an Bauwerken.
           en: |
-            The **pharaoh** is the king. He counts as a son of the gods and owns the whole land. The **vizier** is his first official. He runs the administration. **Officials** collect taxes and keep lists, and **scribes** like Sennu write everything down. The farmers form the widest layer. They hand over a part of the harvest and must also work for the pharaoh, for example on buildings.
+            The **pharaoh** is the king. He counts as a son of the gods and counts as the owner of the whole land. The **vizier** is his first official. He runs the administration. **Officials** collect taxes and keep lists, and **scribes** like Sennu write everything down. The farmers form the widest layer. They hand over a part of the harvest and must also work for the pharaoh, for example on buildings.
       - type: definition
         term: { de: "Pharao", en: "Pharaoh" }
         explanation:
@@ -133,13 +138,6 @@ blocks:
         explanation:
           de: Oben steht der Pharao mit der meisten Macht. Je weiter unten, desto mehr Menschen gehören zur Stufe. Die Bauern sind die breiteste Stufe.
           en: At the top stands the pharaoh with the most power. The further down, the more people belong to the layer. The farmers are the widest layer.
-      - type: note
-        title: { de: "Merke", en: "Remember" }
-        blocks:
-          - type: text
-            text:
-              de: Die Pyramide ist ein Bild für die Ordnung der Gesellschaft. Sie sagt nichts über die Bauwerke. Die großen Pyramiden bauten vor allem Bauern, die dafür Dienst leisteten. Sklaven und Kriegsgefangene arbeiteten auch in Ägypten, aber es waren nicht die meisten.
-              en: The pyramid is a picture of the order of society. It says nothing about the buildings. The great pyramids were built mostly by farmers who did service for the pharaoh. Slaves and prisoners of war also worked in Egypt, but they were not the most.
       - type: single-choice
         id: pyramide-sennu
         text:
@@ -157,15 +155,15 @@ blocks:
             correct: false
             info:
               {
-                de: "Sennus Vater ist Bauer. Sennu wird aber Schreiber und steigt in der Ordnung auf.",
-                en: "Sennu's father is a farmer. But Sennu becomes a scribe and moves up in the order.",
+                de: "Sennus Vater ist Bauer. Sennu wird aber Schreiber, und das ist ein Beruf in der Verwaltung. Ein solcher Aufstieg war selten, und Sennu ist erfunden.",
+                en: "Sennu's father is a farmer. But Sennu becomes a scribe, and that is a job in the administration. Such a rise was rare, and Sennu is invented.",
               }
           - text: { de: "Zum Pharao", en: "To the pharaoh" }
             correct: false
             info:
               {
-                de: "Pharao wird man nur in der Familie des Königs, nicht durch Lernen.",
-                en: "You become pharaoh only in the family of the king, not by learning.",
+                de: "Pharao wird man meist in der Familie des Königs, nicht durch Lernen.",
+                en: "You usually become pharaoh in the family of the king, not by learning.",
               }
         explanation:
           de: Schreiber waren wichtig, denn ohne Listen konnte der Staat keine Abgaben einsammeln.
@@ -218,8 +216,15 @@ blocks:
           en: "The great pyramids were built mostly by slaves."
         answer: false
         explanation:
-          de: Falsch. Bauern leisteten Dienst für den Pharao, zum Beispiel in der Zeit der Nilflut, wenn die Felder unter Wasser standen. Sklaven gab es, aber nicht als Mehrheit.
-          en: False. Farmers did service for the pharaoh, for example when the Nile flood covered the fields. There were slaves, but they were not the majority.
+          de: Falsch. Bauern leisteten Dienst für den Pharao, vermutlich in der Zeit der Nilflut, wenn die Felder unter Wasser standen. Sklaven gab es, aber nicht als Mehrheit.
+          en: False. Farmers did service for the pharaoh, probably when the Nile flood covered the fields. There were slaves, but they were not the majority.
+      - type: note
+        title: { de: "Merke", en: "Remember" }
+        blocks:
+          - type: text
+            text:
+              de: Die Pyramide ist ein vereinfachtes Bild für die Ordnung der Gesellschaft. Sie sagt nichts über die Bauwerke. Die großen Pyramiden bauten vor allem Bauern, die dafür Dienst leisteten. Sklaven und Kriegsgefangene arbeiteten auch in Ägypten, aber es waren nicht die meisten.
+              en: The pyramid is a simplified picture of the order of society. It says nothing about the buildings. The great pyramids were built mostly by farmers who did service for the pharaoh. Slaves and prisoners of war also worked in Egypt, but they were not the most.
       - type: ordering
         id: pyramide-befehl
         text:

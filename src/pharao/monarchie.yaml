@@ -18,11 +18,11 @@ blocks:
           de: |
             **Leitfrage: Warum gehorchten die Ägypter dem Pharao?**
 
-            Sennu steht am Straßenrand. Der Pharao wird in einer Sänfte vorbeigetragen. Alle verneigen sich. Sennu fragt seinen Vater: „Warum darf er bestimmen, was wir tun?“ Der Vater sagt: „Weil er der Pharao ist. Sein Vater war es schon, und die Götter wollen es so.“
+            Sennu steht am Straßenrand. Der Pharao wird in einem Tragestuhl vorbeigetragen. Alle verneigen sich. Sennu fragt seinen Vater: „Warum darf er bestimmen, was wir tun?“ Der Vater sagt: „Weil er der Pharao ist. Sein Vater war es schon, und die Götter wollen es so.“
           en: |
             **Key question: Why did the Egyptians obey the pharaoh?**
 
-            Sennu stands by the roadside. The pharaoh is carried past in a litter. Everyone bows. Sennu asks his father: “Why may he decide what we do?” His father says: “Because he is the pharaoh. His father was one already, and the gods want it so.”
+            Sennu stands by the roadside. The pharaoh is carried past on a carrying chair. Everyone bows. Sennu asks his father: “Why may he decide what we do?” His father says: “Because he is the pharaoh. His father was one already, and the gods want it so.”
   - type: section
     id: erklaerung
     title:
@@ -114,22 +114,18 @@ blocks:
           de: Die Macht des Pharaos beruhte auf Erbe und auf dem Glauben an seine göttliche Herkunft.
           en: The pharaoh's power rested on inheritance and on the belief in his divine origin.
       - type: ordering
-        id: monarchie-wahl
+        id: monarchie-nachfolge
         text:
-          de: Der Pharao stirbt. Wie geht die Herrschaft weiter? Bringe die Schritte in die richtige Reihenfolge, den ersten Schritt zuerst.
-          en: The pharaoh dies. How does the rule go on? Put the steps in the right order, the first step first.
+          de: Der alte Pharao ist gestorben. Wie wird sein Sohn zum neuen Pharao? Bringe die Schritte in die richtige Reihenfolge, den ersten Schritt zuerst.
+          en: The old pharaoh has died. How does his son become the new pharaoh? Put the steps in the right order, the first step first.
         items:
-          - { de: "Der Pharao stirbt.", en: "The pharaoh dies." }
-          - {
-              de: "Sein Sohn oder ein naher Verwandter erbt die Macht.",
-              en: "His son or a close relative inherits the power.",
-            }
-          - { de: "Der neue Herrscher gilt als Sohn der Götter.", en: "The new ruler counts as a son of the gods." }
+          - { de: "Der Sohn erbt die Macht.", en: "The son inherits the power." }
+          - { de: "Er wird in einer Feier zum Pharao gekrönt.", en: "He is crowned pharaoh in a ceremony." }
+          - { de: "Er gilt nun als Sohn der Götter.", en: "He now counts as a son of the gods." }
           - { de: "Er schützt die Ordnung der Welt, die Maat.", en: "He protects the order of the world, the Maat." }
         explanation:
           de: Das Volk wählt nicht. In einer Monarchie erbt meist ein Kind oder Verwandter die Macht, und die Götter begründen sie.
           en: The people do not elect. In a monarchy a child or relative usually inherits the power, and the gods justify it.
-
       - type: matching
         id: monarchie-merkmale
         text:
@@ -162,16 +158,16 @@ blocks:
           de: |
             Alle sieben Merkmale der Checkliste sind abgehakt: Fluss und Landwirtschaft, Arbeitsteilung, Herrscher, Verwaltung, Schrift, Religion und Bauwerke. Das Kapitel fragte: **Wer herrschte in Ägypten, und wer arbeitete für wen?**
 
-            **Heute:** Auch heute gibt es Monarchien, zum Beispiel in Großbritannien und Spanien. Dort haben Königinnen und Könige kaum Macht. Das Parlament entscheidet. Der Pharao dagegen bestimmte fast alles allein.
+            **Heute:** Auch heute gibt es Monarchien, zum Beispiel im Vereinigten Königreich und in Spanien. Dort haben die Monarchen kaum Macht. Das Parlament entscheidet, eine Gruppe gewählter Menschen, die Gesetze beschließt. Der Pharao dagegen hatte die höchste Macht und entschied nach der Ordnung der Götter. Darum gehorchten ihm die Ägypter: Sie glaubten an seine göttliche Herkunft, sie sahen die Beamten, die seine Befehle ausführten, und die Macht ging in seiner Familie weiter.
           en: |
             All seven features of the checklist are ticked off: river and farming, division of labour, ruler, administration, writing, religion and great buildings. The chapter asked: **Who ruled in Egypt, and who worked for whom?**
 
-            **Today:** There are still monarchies today, for example in Great Britain and Spain. There, queens and kings have hardly any power. The parliament decides. The pharaoh, by contrast, decided almost everything alone.
+            **Today:** There are still monarchies today, for example in the United Kingdom and Spain. There, the monarchs have hardly any power. The parliament decides, a group of elected people who make laws. The pharaoh, by contrast, had the highest power and decided according to the order of the gods. This is why the Egyptians obeyed him: they believed in his divine origin, they saw the officials who carried out his orders, and the power stayed in his family.
       - type: multiple-choice
         id: urteil-belege-pharao
         text:
-          de: Was zeigt, dass der Pharao an der Spitze der Gesellschaft stand? Wähle alle Belege.
-          en: What shows that the pharaoh stood at the top of society? Choose all pieces of evidence.
+          de: Was zeigt, dass der Pharao an der Spitze der Gesellschaft stand? Wähle alle Gründe.
+          en: What shows that the pharaoh stood at the top of society? Choose all reasons.
         options:
           - text:
               {

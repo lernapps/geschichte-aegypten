@@ -32,13 +32,13 @@ blocks:
       - type: text
         text:
           de: |
-            Die ägyptische Schrift heißt **Hieroglyphen**. Das ist eine Bilderschrift. Ein Zeichen kann ein ganzes Wort sein, zum Beispiel ein Haus. Ein Zeichen kann auch nur einen Laut meinen. So wie in unserer Schrift ein Buchstabe. Vokale schrieben die Ägypter meist nicht.
+            Die ägyptische Schrift heißt **Hieroglyphen**. Das ist eine Bilderschrift. Ein Zeichen kann ein ganzes Wort sein, zum Beispiel ein Haus. Ein Zeichen kann auch nur einen Laut meinen. So wie in unserer Schrift ein Buchstabe. Die meisten Vokale schrieben die Ägypter nicht.
 
-            Der Name eines Pharaos stand in einem ovalen Ring, der **Kartusche**. Schreiber schrieben mit Tinte und Rohr auf Papyrus. Dieselben Zeichen meißelten Steinmetze in Tempelwände und Gräber.
+            Der Name eines Pharaos stand in einem ovalen Ring, der **Kartusche**. Schreiber schrieben mit Tinte und Rohr auf Papyrus. Steinmetze meißelten Hieroglyphen in Tempelwände und Gräber. Auf Papyrus schrieb man meist eine einfachere Schreibschrift mit denselben Grundzeichen.
           en: |
             The Egyptian script is called **hieroglyphs**. It is a picture script. A sign can be a whole word, for example a house. A sign can also stand for only one sound, like a letter in our script. The Egyptians mostly did not write vowels.
 
-            The name of a pharaoh stood in an oval ring, the **cartouche**. Scribes wrote with ink and a reed on papyrus. Stonemasons carved the same signs into temple walls and tombs.
+            The name of a pharaoh stood in an oval ring, the **cartouche**. Scribes wrote with ink and a reed on papyrus. Stonemasons carved hieroglyphs into temple walls and tombs. On papyrus people mostly wrote a simpler cursive script based on the same signs.
       - type: table
         caption: { de: "Zeichen für Laute und ihre Bilder", en: "Signs for sounds and their pictures" }
         header:
@@ -59,9 +59,9 @@ blocks:
       - type: text
         text:
           de: |
-            **Schreibe deinen Namen:** Suche für jeden Laut deines Namens das Bild in der Tabelle. Die Vokale lässt du weg. Der Name Dan, mit den Lauten D und N, wäre dann: Hand, Wasserlinie.
+            **Schreibe deinen Namen:** Suche für jeden Laut deines Namens das Bild in der Tabelle. Den Geier nimmst du für ein A. Die anderen Vokale lässt du weg. Der Name Dan mit den Lauten D, A und N wäre dann: Hand, Geier, Wasserlinie.
           en: |
-            **Write your name:** For each sound of your name, find the picture in the table. Leave out the vowels. The name Dan, with the sounds D and N, would be: hand, water ripple.
+            **Write your name:** For each sound of your name, find the picture in the table. Use the vulture for an A. Leave out the other vowels. The name Dan, with the sounds D, A and N, would be: hand, vulture, water ripple.
       - type: definition
         term: { de: "Hieroglyphen", en: "Hieroglyphs" }
         explanation:
@@ -83,11 +83,16 @@ blocks:
           de: "Ein dunkler Stein mit drei Streifen Schrift. Oben sind Bildzeichen, darunter eine geschwungene Schrift, ganz unten griechische Buchstaben."
           en: "A dark stone with three bands of writing. At the top are picture signs, below them a flowing script, at the bottom Greek letters."
         caption:
-          de: "Der Stein von Rosette. Quelle, ein Überrest aus der Zeit der Ägypter. Er trägt denselben Text in drei Schriften."
-          en: "The Rosetta Stone. A source, a remain from the time of the Egyptians. It carries the same text in three scripts."
+          de: "Der Stein von Rosette ist eine Quelle: ein Überrest aus der Zeit der Ägypter. Er trägt denselben Text in drei Schriften."
+          en: "The Rosetta Stone is a source: something left over from the time of the Egyptians. It carries the same text in three scripts."
         source: "https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG"
-        author: Hans Hillewaert
+        author: Hans Hillewaert (Bild verkleinert)
         licence: CC-BY-SA-4.0
+      - type: definition
+        term: { de: "Quelle", en: "Source" }
+        explanation:
+          de: Etwas aus der Zeit, über die man etwas wissen will. Ein Überrest ist ein Gegenstand oder Text aus jener Zeit. Eine Tradition ist eine Erzählung darüber, die später aufgeschrieben wurde.
+          en: Something from the time you want to know about. A remain is an object or text from that time. A tradition is a story about it that was written down later.
       - type: table
         caption: { de: "Quellenkärtchen zum Stein von Rosette", en: "Source card for the Rosetta Stone" }
         rowHeaders: true
@@ -119,9 +124,9 @@ blocks:
       - type: text
         text:
           de: |
-            Weil der Stein denselben Text auf Griechisch trägt, konnte man die Hieroglyphen nach 1799 wieder lesen. Das gelang 1822 dem Franzosen Jean-François Champollion.
+            Weil der Stein denselben Text auf Griechisch trägt, konnte man die Hieroglyphen nach 1799 wieder lesen. Das gelang erst 1822, mehr als 20 Jahre später, dem Franzosen Jean-François Champollion.
           en: |
-            Because the stone carries the same text in Greek, people could read hieroglyphs again after 1799. The Frenchman Jean-François Champollion managed this in 1822.
+            Because the stone carries the same text in Greek, people could read hieroglyphs again after 1799. The Frenchman Jean-François Champollion managed this only in 1822, more than 20 years later.
   - type: section
     id: uebung
     title:
@@ -131,16 +136,22 @@ blocks:
       - type: matching
         id: hiero-zeichen
         text:
-          de: Welcher Laut gehört zu welchem Bild? Ordne zu.
-          en: Which sound belongs to which picture? Match them.
+          de: Schreibe wie ein Schreiber. Welche Bilder gehören zu welchem Wort? Nimm den Geier für A und lass die anderen Vokale weg.
+          en: Write like a scribe. Which pictures belong to which word? Use the vulture for A and leave out the other vowels.
         pairs:
-          - { left: { de: "Hand", en: "Hand" }, right: { de: "D", en: "D" } }
-          - { left: { de: "Eule", en: "Owl" }, right: { de: "M", en: "M" } }
-          - { left: { de: "Mund", en: "Mouth" }, right: { de: "R", en: "R" } }
-          - { left: { de: "Hocker", en: "Stool" }, right: { de: "P", en: "P" } }
+          - {
+              left: { de: "Dan", en: "Dan" },
+              right: { de: "Hand, Geier, Wasserlinie", en: "Hand, vulture, water ripple" },
+            }
+          - { left: { de: "Bad", en: "Bad" }, right: { de: "Fuß, Geier, Hand", en: "Foot, vulture, hand" } }
+          - {
+              left: { de: "Rat", en: "Rat" },
+              right: { de: "Mund, Geier, Brotlaib", en: "Mouth, vulture, loaf of bread" },
+            }
+          - { left: { de: "Mar", en: "Mar" }, right: { de: "Eule, Geier, Mund", en: "Owl, vulture, mouth" } }
         explanation:
-          de: Jedes Bild steht für einen Laut. So konnte man Namen und Wörter schreiben.
-          en: Each picture stands for one sound. This is how names and words could be written.
+          de: Jeder Laut hat sein Bild. So konnte man Namen und Wörter Laut für Laut schreiben.
+          en: Every sound has its picture. This is how names and words could be written sound by sound.
       - type: single-choice
         id: hiero-warum
         text:

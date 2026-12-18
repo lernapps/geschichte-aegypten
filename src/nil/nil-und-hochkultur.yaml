@@ -44,24 +44,21 @@ blocks:
           de: |
             **Leitfrage: Warum entstand ausgerechnet am Nil eine Hochkultur?**
 
-            **Sennu** ist ein erfundener Junge in Ägypten. Er lebt mit seiner Familie am Nil. Ringsum ist Wüste, und es regnet fast nie. Trotzdem wächst auf den Feldern am Fluss Getreide. Wie geht das? Das Bild zeigt Ägypten aus dem Weltall.
+            **Sennu** ist ein erfundener Junge in Ägypten, der Schreiber werden will. Er lebt mit seiner Familie am Nil. Ringsum ist Wüste, und es regnet fast nie. Trotzdem wächst auf den Feldern am Fluss Getreide. Wie geht das? Das Bild zeigt Ägypten aus dem Weltall.
           en: |
             **Key question: Why did an advanced civilisation grow up on the Nile of all places?**
 
-            **Sennu** is an invented boy in Egypt. He lives with his family on the Nile. All around is desert, and it almost never rains. Still, grain grows in the fields by the river. How is that possible? The picture shows Egypt from space.
+            **Sennu** is an invented boy in Egypt who wants to become a scribe. He lives with his family on the Nile. All around is desert, and it almost never rains. Still, grain grows in the fields by the river. How is that possible? The picture shows Egypt from space.
       - type: labelled-figure
         image: images/nil-aus-dem-all.jpg
         alt:
-          de: "Satellitenbild von Ägypten. Oben dunkelblau 1 das Mittelmeer. Darunter 2 das grüne Nildelta, das sich wie ein Fächer öffnet. Von dort läuft 3 der Nil als schmaler grüner Streifen nach unten. Rechts und links davon ist 4 die gelbbraune Wüste."
+          de: "Satellitenbild von Ägypten. Oben dunkelblau 1 das Mittelmeer. Darunter 2 das grüne Nildelta, das sich wie ein Fächer öffnet. Von dort läuft 3 der Nil als schmaler grüner Streifen nach unten. Auf beiden Seiten davon ist 4 die gelbbraune Wüste."
           en: "Satellite picture of Egypt. At the top in dark blue is 1 the Mediterranean Sea. Below it is 2 the green Nile delta, which opens like a fan. From there 3 the Nile runs down as a narrow green strip. On both sides of it is 4 the yellow-brown desert."
         caption:
           de: "Ein schmaler grüner Streifen im Sand: Nur am Nil kann etwas wachsen. Satellitenbild von heute."
           en: "A narrow green strip in the sand: only on the Nile can anything grow. Satellite picture from today."
-        source:
-          {
-            de: "Jacques Descloitres, MODIS Rapid Response Team, NASA/GSFC, Wikimedia Commons",
-            en: "Jacques Descloitres, MODIS Rapid Response Team, NASA/GSFC, Wikimedia Commons",
-          }
+        source: "https://commons.wikimedia.org/wiki/File:Nile_River_and_delta_from_orbit.jpg"
+        author: "Jacques Descloitres, MODIS Rapid Response Team, NASA/GSFC"
         licence: gemeinfrei
         labels:
           - { marker: "1", x: 47, y: 7, text: { de: "Mittelmeer", en: "Mediterranean Sea" } }
@@ -89,8 +86,8 @@ blocks:
           - [
               { de: "Überschwemmung (Achet)", en: "Flood (Akhet)" },
               {
-                de: "Der Nil steigt und überflutet die Felder. Die Bauern warten und arbeiten für den Pharao.",
-                en: "The Nile rises and floods the fields. The farmers wait and work for the pharaoh.",
+                de: "Der Nil steigt und überflutet die Felder. Die Bauern warten und arbeiten für den Pharao, den König.",
+                en: "The Nile rises and floods the fields. The farmers wait and work for the pharaoh, the king.",
               },
             ]
           - [
@@ -110,9 +107,9 @@ blocks:
       - type: text
         text:
           de: |
-            So kam es zur Hochkultur: Die Ernten waren groß. Die Bauern hatten mehr Getreide, als sie selbst aßen. Das Getreide ließ sich lagern. Wer es verwaltete, musste planen und Listen führen. Damit beginnt die **Checkliste der Hochkultur**. Ein Merkmal ist schon abgehakt: **Fluss und Landwirtschaft**.
+            So kam es zur Hochkultur: Die Ernten waren groß. Die Bauern hatten mehr Getreide, als sie selbst aßen. Das Getreide ließ sich lagern. Wer es verwaltete, musste planen und Listen führen. Damit beginnt die **Checkliste der Hochkultur**. Eine Hochkultur ist eine frühe Gesellschaft mit Herrscher, Verwaltung, Schrift, Religion und großen Bauwerken. Ein Merkmal ist schon abgehakt: **Fluss und Landwirtschaft**.
           en: |
-            This is how the advanced civilisation began: the harvests were big. The farmers had more grain than they ate themselves. The grain could be stored. Whoever managed it had to plan and keep lists. This is where the **checklist of an advanced civilisation** begins. One feature is already ticked off: **river and farming**.
+            This is how the advanced civilisation began: the harvests were big. The farmers had more grain than they ate themselves. The grain could be stored. Whoever managed it had to plan and keep lists. This is where the **checklist of an advanced civilisation** begins. An advanced civilisation is an early society with a ruler, administration, writing, religion and great buildings. One feature is already ticked off: **river and farming**.
       - type: definition
         term: { de: "Nilflut", en: "Nile flood" }
         explanation:
@@ -161,8 +158,8 @@ blocks:
             correct: true
             info:
               {
-                de: "Der Fluss versorgte die Felder mit Wasser und mit Nährstoffen.",
-                en: "The river supplied the fields with water and nutrients.",
+                de: "Der Fluss versorgte die Felder mit Wasser und mit Stoffen, von denen Pflanzen wachsen.",
+                en: "The river supplied the fields with water and substances that plants need to grow.",
               }
           - text: { de: "Im Winter regnete es sehr viel.", en: "In winter it rained a lot." }
             correct: false
@@ -188,16 +185,13 @@ blocks:
             image: images/nil-aus-dem-all.jpg
             legend: false
             alt:
-              de: "Satellitenbild von Ägypten mit vier Zahlen. 1 steht im dunkelblauen Meer oben, 2 im grünen Fächer, 3 im grünen Streifen in der Mitte unten, 4 im gelbbraunen Sand links."
+              de: "Satellitenbild von Ägypten mit vier Zahlen. 1 steht im dunkelblauen Meer oben, 2 im grünen Fächer, 3 im grünen Streifen in der Mitte unten, 4 im gelbbraunen Sand auf der Seite."
               en: "Satellite picture of Egypt with four numbers. 1 stands in the dark blue sea at the top, 2 in the green fan, 3 in the green strip at the bottom centre, 4 in the yellow-brown sand on the left."
             caption:
               de: "Satellitenbild von Ägypten mit vier Zahlen."
               en: "Satellite picture of Egypt with four numbers."
-            source:
-              {
-                de: "Jacques Descloitres, MODIS Rapid Response Team, NASA/GSFC, Wikimedia Commons",
-                en: "Jacques Descloitres, MODIS Rapid Response Team, NASA/GSFC, Wikimedia Commons",
-              }
+            source: "https://commons.wikimedia.org/wiki/File:Nile_River_and_delta_from_orbit.jpg"
+            author: "Jacques Descloitres, MODIS Rapid Response Team, NASA/GSFC"
             licence: gemeinfrei
             labels:
               - { marker: "1", x: 47, y: 7, text: { de: "Mittelmeer", en: "Mediterranean Sea" } }

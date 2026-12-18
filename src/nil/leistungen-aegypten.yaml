@@ -32,17 +32,17 @@ blocks:
       - type: text
         text:
           de: |
-            **Kalender:** Die Priester beobachteten den Himmel und merkten sich, wann die Flut kam. So teilten sie das Jahr ein. Es hatte zwölf Monate zu je 30 Tagen. Dazu kamen fünf Zusatztage am Ende. Unser Kalender mit 365 Tagen geht auf dieses Vorbild zurück.
+            **Kalender:** Die Priester beobachteten den Himmel und merkten sich, wann die Flut kam. So teilten sie das Jahr ein. Es hatte zwölf Monate zu je 30 Tagen. Dazu kamen fünf Zusatztage am Ende. Unser Kalender geht über den römischen auf dieses Vorbild zurück. Die Römer fügten später den Schalttag hinzu.
 
-            **Landvermessung:** Feldmesser maßen die Felder nach jeder Flut neu mit Seilen und Pflöcken. Dafür rechneten sie mit Flächen und Längen. Das war der Anfang der Geometrie.
+            **Landvermessung:** Feldmesser maßen die Felder nach jeder Flut neu mit Seilen und Pflöcken. Dafür rechneten sie mit Flächen und Längen. Das war eine frühe Form der Geometrie.
 
-            **Baukunst:** Die Ägypter bauten Tempel und Pyramiden aus Stein. Die große Pyramide des Königs Cheops war ursprünglich rund 146 Meter hoch. Dafür mussten Beamte planen, Arbeiter organisieren und Steine messen. Damit ist das Merkmal **Bauwerke** abgehakt.
+            **Baukunst:** Die Ägypter bauten Tempel und Pyramiden aus Stein. Die große Pyramide des Königs Cheops war ursprünglich rund 146 Meter hoch, so hoch wie ein Hochhaus mit rund 40 Stockwerken. Dafür mussten Beamte planen, Arbeiter organisieren und Steine messen. Damit ist das Merkmal **Bauwerke** abgehakt.
           en: |
-            **Calendar:** The priests watched the sky and noted when the flood came. This is how they divided the year. It had twelve months of 30 days each. Five extra days came at the end. Our calendar with 365 days goes back to this model.
+            **Calendar:** The priests watched the sky and noted when the flood came. This is how they divided the year. It had twelve months of 30 days each. Five extra days came at the end. Our calendar goes back to this model by way of the Roman one. Later the Romans added the leap day.
 
-            **Land surveying:** Surveyors measured the fields again after every flood, with ropes and pegs. For this they calculated areas and lengths. This was the beginning of geometry.
+            **Land surveying:** Surveyors measured the fields again after every flood, with ropes and pegs. For this they calculated areas and lengths. This was an early form of geometry.
 
-            **Building:** The Egyptians built temples and pyramids of stone. The great pyramid of King Khufu was originally about 146 metres high. For this, officials had to plan, workers had to be organised and stones had to be measured. With this the feature **great buildings** is ticked off.
+            **Building:** The Egyptians built temples and pyramids of stone. The great pyramid of King Khufu was originally about 146 metres high, as tall as a tower block of about 40 floors. For this, officials had to plan, workers had to be organised and stones had to be measured. With this the feature **great buildings** is ticked off.
       - type: table
         caption: { de: "Das ägyptische Jahr", en: "The Egyptian year" }
         header:
@@ -94,8 +94,8 @@ blocks:
                 en: "You forgot the five extra days. Twelve times 30 is 360, and 5 are added.",
               }
         explanation:
-          de: "12 mal 30 sind 360. Mit den fünf Zusatztagen sind es 365 Tage, so viele wie in unserem Jahr."
-          en: "12 times 30 is 360. With the five extra days it is 365 days, as many as in our year."
+          de: "12 mal 30 sind 360. Mit den fünf Zusatztagen sind es 365 Tage, so viele wie in einem normalen Jahr bei uns."
+          en: "12 times 30 is 360. With the five extra days it is 365 days, as many as in a normal year of ours."
       - type: matching
         id: leistungen-anlass
         text:
@@ -103,7 +103,11 @@ blocks:
           en: Which achievement solved which problem?
         pairs:
           - {
-              left: { de: "Die Flut kommt, und niemand weiß, wann.", en: "The flood comes, and nobody knows when." },
+              left:
+                {
+                  de: "Die Menschen wollen wissen, wann die Flut kommt und wann man säen soll.",
+                  en: "People want to know when the flood comes and when to sow.",
+                },
               right: { de: "Kalender", en: "Calendar" },
             }
           - {
@@ -141,13 +145,13 @@ blocks:
                 de: "Die Römer übernahmen den ägyptischen Kalender und entwickelten ihn weiter.",
                 en: "The Romans took over the Egyptian calendar and developed it further.",
               }
-          - text: { de: "Wir schreiben noch heute mit Hieroglyphen.", en: "We still write with hieroglyphs today." }
-            correct: false
-            info:
+          - text:
               {
-                de: "Hieroglyphen sind lange vergessen. Wir schreiben mit Buchstaben.",
-                en: "Hieroglyphs were forgotten long ago. We write with letters.",
+                de: "Unsere Schulbücher sind noch heute aus Papyrus.",
+                en: "Our school books are still made of papyrus today.",
               }
+            correct: false
+            info: { de: "Papier hat den Papyrus längst ersetzt.", en: "Paper replaced papyrus long ago." }
           - text: { de: "Der Nil überschwemmt jedes Jahr unsere Felder.", en: "The Nile floods our fields every year." }
             correct: false
             info:
@@ -173,8 +177,8 @@ blocks:
       - type: multiple-choice
         id: urteil-belege
         text:
-          de: Was spricht dafür, dass der Nil die Hochkultur möglich machte? Wähle alle Belege.
-          en: What speaks for the Nile making the advanced civilisation possible? Choose all pieces of evidence.
+          de: Was spricht dafür, dass der Nil die Hochkultur möglich machte? Wähle alle Gründe.
+          en: What speaks for the Nile making the advanced civilisation possible? Choose all reasons.
         options:
           - text:
               {
@@ -201,7 +205,7 @@ blocks:
           - text:
               {
                 de: "Die Flut zwang zu Kalender und Landvermessung.",
-                en: "The flood forced the people to create a calendar and land surveying.",
+                en: "The flood forced people to invent a calendar and land surveying.",
               }
             correct: true
             info:
@@ -218,7 +222,7 @@ blocks:
               }
         explanation:
           de: Der Nil schuf die Voraussetzung. Die Hochkultur entstand aus der Kette von Ernte, Überschuss, Arbeitsteilung und Staat.
-          en: The Nile created the precondition. The advanced civilisation arose from the chain of harvest, surplus, division of labour and state.
+          en: The Nile made it possible. The advanced civilisation arose from the chain of harvest, surplus, division of labour and state.
       - type: single-choice
         id: urteil-antwort
         text:

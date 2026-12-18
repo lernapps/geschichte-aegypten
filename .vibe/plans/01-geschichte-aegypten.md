@@ -3,8 +3,8 @@
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
 phase: code
-prePushFailures: 0
-failedChecks: { checks-pass: 1 }
+prePushFailures: 2
+failedChecks: { app-content-guide: 2, checks-pass: 1 }
 ---
 
 # Plan: geschichte-aegypten, first version

@@ -57,3 +57,11 @@ Lernlandkarte (`map/geschichte.yaml`) und `.vibe/research-geschichte.md` in lern
 3. Seite nach dem Muster von `src/pharao/pharao-und-gesellschaft.yaml`; Zeitstrahl-Block aus `.vibe/sketches/zeit.yaml` (bei Bedarf Abschnitt anpassen) mit `python3 .vibe/sketches/assemble.py <datei>` einsetzen, das auch die Sprachfelder in Anführungszeichen setzt.
 4. Pyramide: siehe Abschnitt Figures.
 5. `npx vp check --fix`, `npx vp build`, `npx --no -- lernapps check`, Commit auf `work`.
+
+## Rules learned from mistakes
+
+- Ein Text mit „, “ oder „: “ in einer Sprachtabelle `{ de: …, en: … }` steht in Anführungszeichen; `.vibe/sketches/quote.py` setzt sie.
+- `source` einer Figur ist eine Sprachtabelle oder eine Adresse, nie ein einfacher Text bei zwei Sprachen. Laute oder Zahlen in Tabellenzellen brauchen ebenfalls `{ de, en }`.
+- Eine Tabelle mit drei Spalten läuft bei 360 px seitlich aus dem Bild: zwei Spalten nehmen.
+- Mehr als vier Text- oder Definitionsblöcke hintereinander meldet der Check: eine Figur, Tabelle oder Übung dazwischen setzen.
+- Eine Übung mit nur Auswahlfragen meldet der Check: Reihenfolge, Zuordnen oder Zahl dazu nehmen.

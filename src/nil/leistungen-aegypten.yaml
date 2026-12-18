@@ -43,6 +43,25 @@ blocks:
             **Land surveying:** Surveyors measured the fields again after every flood, with ropes and pegs. For this they calculated areas and lengths. This was the beginning of geometry.
 
             **Building:** The Egyptians built temples and pyramids of stone. The great pyramid of King Khufu was originally about 146 metres high. For this, officials had to plan, workers had to be organised and stones had to be measured. With this the feature **great buildings** is ticked off.
+      - type: table
+        caption: { de: "Das ägyptische Jahr", en: "The Egyptian year" }
+        header:
+          - { de: "Jahreszeit", en: "Season" }
+          - { de: "Monate", en: "Months" }
+        rows:
+          - [
+              { de: "Achet (Überschwemmung)", en: "Akhet (flood)" },
+              { de: "vier Monate zu je 30 Tagen", en: "four months of 30 days each" },
+            ]
+          - [
+              { de: "Peret (Aussaat)", en: "Peret (sowing)" },
+              { de: "vier Monate zu je 30 Tagen", en: "four months of 30 days each" },
+            ]
+          - [
+              { de: "Schemu (Ernte)", en: "Shemu (harvest)" },
+              { de: "vier Monate zu je 30 Tagen", en: "four months of 30 days each" },
+            ]
+          - [{ de: "Am Jahresende", en: "At the end of the year" }, { de: "fünf Zusatztage", en: "five extra days" }]
       - type: definition
         term: { de: "Kalender", en: "Calendar" }
         explanation:

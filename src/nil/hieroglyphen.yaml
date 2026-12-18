@@ -77,12 +77,6 @@ blocks:
         explanation:
           de: Ein ovaler Ring um den Namen eines Pharaos in Hieroglyphen.
           en: An oval ring around the name of a pharaoh in hieroglyphs.
-      - type: text
-        text:
-          de: |
-            Die Schrift brauchte der Staat. Beamte hielten Abgaben, Vorräte und Gesetze fest. Briefe reisten durchs Land. Wissen blieb erhalten, auch wenn die Menschen starben. Ohne Schrift hätte der Staat nicht über so ein großes Land herrschen können. Damit ist das Merkmal **Schrift** abgehakt.
-          en: |
-            The state needed writing. Officials recorded taxes, supplies and laws. Letters travelled through the land. Knowledge was kept even when people died. Without writing the state could not have ruled such a large land. With this the feature **writing** is ticked off.
       - type: figure
         image: images/rosetta-stein.jpg
         alt:
@@ -116,6 +110,12 @@ blocks:
               },
             ]
           - [{ de: "Überrest oder Tradition?", en: "Remain or tradition?" }, { de: "Überrest", en: "Remain" }]
+      - type: text
+        text:
+          de: |
+            Die Schrift brauchte der Staat. Beamte hielten Abgaben, Vorräte und Gesetze fest. Briefe reisten durchs Land. Wissen blieb erhalten, auch wenn die Menschen starben. Ohne Schrift hätte der Staat nicht über so ein großes Land herrschen können. Damit ist das Merkmal **Schrift** abgehakt.
+          en: |
+            The state needed writing. Officials recorded taxes, supplies and laws. Letters travelled through the land. Knowledge was kept even when people died. Without writing the state could not have ruled such a large land. With this the feature **writing** is ticked off.
       - type: text
         text:
           de: |
@@ -215,41 +215,22 @@ blocks:
         explanation:
           de: Eine Quelle stammt aus der Zeit, über die man etwas wissen will. Eine Darstellung entsteht später.
           en: A source comes from the time you want to know about. An account is made later.
-      - type: multiple-choice
+      - type: ordering
         id: hiero-rosette
         text:
-          de: Warum half der Stein von Rosette, die Hieroglyphen wieder zu lesen? Wähle alle richtigen Antworten.
-          en: Why did the Rosetta Stone help to read hieroglyphs again? Choose all correct answers.
-        options:
-          - text:
-              {
-                de: "Derselbe Text steht auch in griechischer Schrift.",
-                en: "The same text also stands in Greek script.",
-              }
-            correct: true
-            info:
-              {
-                de: "Griechisch konnte man lesen. So ließ sich der ägyptische Text vergleichen.",
-                en: "People could read Greek. So the Egyptian text could be compared.",
-              }
-          - text: { de: "Der Stein enthält drei Schriften.", en: "The stone contains three scripts." }
-            correct: true
-            info:
-              {
-                de: "Zwei davon sind ägyptische Schriften, die dritte ist Griechisch.",
-                en: "Two of them are Egyptian scripts, the third is Greek.",
-              }
-          - text:
-              {
-                de: "Der Stein enthält eine Übersetzung in unsere heutige Sprache.",
-                en: "The stone contains a translation into our language today.",
-              }
-            correct: false
-            info:
-              {
-                de: "Der Stein ist über 2000 Jahre alt. Er kennt unsere Sprache nicht.",
-                en: "The stone is more than 2000 years old. It does not know our language.",
-              }
+          de: Wie wurden die Hieroglyphen wieder lesbar? Bringe die Schritte in die richtige Reihenfolge, den ersten Schritt zuerst.
+          en: How did hieroglyphs become readable again? Put the steps in the right order, the first step first.
+        items:
+          - {
+              de: "Priester lassen einen Text in drei Schriften in Stein meißeln.",
+              en: "Priests have a text carved in stone in three scripts.",
+            }
+          - { de: "Soldaten finden den Stein bei Rosette.", en: "Soldiers find the stone near Rosetta." }
+          - {
+              de: "Forscher vergleichen den griechischen Text mit den Hieroglyphen.",
+              en: "Scholars compare the Greek text with the hieroglyphs.",
+            }
+          - { de: "Champollion kann die Hieroglyphen lesen.", en: "Champollion can read the hieroglyphs." }
         explanation:
-          de: Der griechische Text war der Schlüssel zu den Hieroglyphen.
-          en: The Greek text was the key to the hieroglyphs.
+          de: Der griechische Text war der Schlüssel. Den Stein meißelte man um 196 v. Chr., gefunden wurde er 1799, gelesen werden konnten die Hieroglyphen 1822.
+          en: The Greek text was the key. The stone was carved about 196 BC, found in 1799, and the hieroglyphs could be read in 1822.

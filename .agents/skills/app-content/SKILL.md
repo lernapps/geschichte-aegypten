@@ -5,43 +5,42 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+Explainer „Ägypten: eine Hochkultur am Nil“ (`strand: geschichte/urgeschichte`, issue lernapps/apps#501), Deutsch und Englisch, beide vollständig. Gemeinsame Regeln des Fachs: `docs/konzepte/epic/regeln.md` im Branch `konzepte/geschichte` von lernapps/app-templates.
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Lernlandkarte Geschichte (`map/geschichte.yaml` in lernapps/apps), Strang `urgeschichte`. Orientierung: Lehrpläne Hessen, Bayern, Nordrhein-Westfalen (siehe `.vibe/research-geschichte.md` in lernapps/apps). Keine Klassenstufe in Titeln und Texten.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+- Kapitel `nil` (Leben am Nil), recap `geschichte/neolithische-revolution` in `src/nil/wiederholung.yaml`:
+  - `nil-und-hochkultur`: Ich kann erklären, warum am Nil eine Hochkultur entstand und wie die Nilschwemme das Leben der Menschen bestimmte. Seite `src/nil/nil-und-hochkultur.yaml`; Übungen `nil-jahreslauf`, `nil-schlamm`, `nil-karte`, `nil-regen`, `nil-folgen`.
+  - `merkmale-hochkultur`: Ich kann die Merkmale einer Hochkultur nennen … Seite `src/nil/merkmale-hochkultur.yaml`; `merkmale-kette`, `merkmale-beispiele`, `merkmale-dorf`, `merkmale-arbeitsteilung`.
+  - `hieroglyphen`: Seite `src/nil/hieroglyphen.yaml`; `hiero-zeichen`, `hiero-warum`, `hiero-bilder`, `hiero-quelle`, `hiero-rosette`.
+  - `leistungen-aegypten`: Seite `src/nil/leistungen-aegypten.yaml`; `leistungen-tage`, `leistungen-anlass`, `leistungen-wirkung`, Urteil `urteil-belege`, `urteil-antwort`.
+- Kapitel `pharao` (Pharao, Götter und Gesellschaft):
+  - `pharao-und-gesellschaft`: `src/pharao/pharao-und-gesellschaft.yaml`; `pyramide-stufen`, `pyramide-sennu`, `pyramide-bauern`, `pyramide-sklaven`, `pyramide-befehl`.
+  - `religion-aegypten`: `src/pharao/religion-aegypten.yaml`; `religion-quelle`, `religion-goetter`, `religion-weg`, `religion-pyramide`, `religion-beigaben`.
+  - `monarchie`: `src/pharao/monarchie.yaml`; `monarchie-begriff`, `monarchie-wahl`, `monarchie-begruendung`, `monarchie-merkmale`, Urteil `urteil-belege-pharao`, `urteil-antwort-pharao`.
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+- Jede Seite: Abschnitte `einstieg` (Leitfrage fett am Anfang, Szene mit Sennu), `erklaerung` (Text, Figur oder Tabelle, `definition`), `uebung` (mindestens vier Übungen verschiedener Art). Letzte Seite eines Kapitels: Abschnitt `rueckblick` mit Urteil (Belege als `multiple-choice`, Antwort als `single-choice`).
+- Die erste inhaltliche Seite jedes Kapitels beginnt mit der `ZeitstrahlAnzeige` (G-01, `massstab: gross`, Abschnitt −3000 bis −30, früher: Jungsteinzeit). Ihr `texte`-Block steht in jeder Seite gleich.
+- Die Checkliste der Hochkultur (sieben Merkmale) ist eine `table` auf `merkmale-hochkultur`; jede Seite sagt am Ende des Erklärteils, welches Merkmal „abgehakt“ ist.
+- Länge: höchstens 350 Wörter Lesetext je Seite, Text-Blöcke nie mehr als vier hintereinander.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+„du“ (de) und „you“ (en). Figur **Sennu**, ein erfundener Schreiberlehrling (immer „erfunden“ genannt). „Pharao“ (pharaoh), „Wesir“ (vizier), „Nilflut“ (Nile flood), „Hochkultur“ (advanced civilisation). Jahreszahlen „3000 v. Chr.“ / „3000 BC“. Jeder Glossarbegriff (`definition`) steht nur einmal in der App. Keine Zahl in den Optionen eines `ordering`.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+- Reihenfolge (`ordering`): Kette von Ursache und Folge, ohne Zahlen (`merkmale-kette`, `pyramide-befehl`).
+- Zuordnen (`matching`): Beispiel zu Merkmal (`merkmale-beispiele`), Zahl am Bild zu Name (`pyramide-stufen`, `nil-karte`, mit `legend: false`).
+- Auswahl (`single-choice`, `multiple-choice`, `true-false`): immer mit `info` je Option; Fehlvorstellungen: Sklaven bauten die Pyramiden, Regen im Nilland, Monarchie wird gewählt.
+- Zahl (`number`): `leistungen-tage` mit Rückmeldung zur Fehlzahl 360.
+- Quelle oder Darstellung: `hiero-quelle`; Quellenkärtchen als `table` mit `rowHeaders` (Was? Wer? Wann? Für wen? Warum? Überrest oder Tradition?).
 
 ## Figures
 
@@ -49,14 +48,12 @@ one example (file, id), data file. -->
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Lernlandkarte (`map/geschichte.yaml`) und `.vibe/research-geschichte.md` in lernapps/apps; Fakten mit allgemein bekannter Fachliteratur geprüft (Kalender mit 12 mal 30 und 5 Tagen, Cheops-Pyramide um 2600 v. Chr. und rund 146 m, Stein von Rosette um 196 v. Chr., gefunden 1799, entziffert 1822, Totengericht mit Herzwägung). Bilder von Wikimedia Commons: Nil aus dem All (NASA, gemeinfrei), Totengericht aus dem Totenbuch des Hunefer (gemeinfrei), Stein von Rosette (Hans Hillewaert, CC BY-SA 4.0). Das Zitat aus dem Totenbuch ist eine eigene Nacherzählung und so gekennzeichnet. Nicht geprüft: Einzelheiten der Zuordnung des Hunefer-Bildes (Horus führt den Toten) gegen die Sammlung des British Museum.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
-
-## Rules learned from mistakes
-
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+1. Kapitelordner `src/<kapitel>/` mit `chapter.yaml` (Titel, `summary` mit Leitfrage, `pages`), Kapitel in `chapters` von `src/app.yaml`.
+2. Pro Kompetenz der Karte eine Seite mit `competencies: [id]`; Vorwissen von außerhalb auf einer Seite mit `recap`.
+3. Seite nach dem Muster von `src/pharao/pharao-und-gesellschaft.yaml`; Zeitstrahl-Block aus `.vibe/sketches/zeit.yaml` (bei Bedarf Abschnitt anpassen) mit `python3 .vibe/sketches/assemble.py <datei>` einsetzen, das auch die Sprachfelder in Anführungszeichen setzt.
+4. Pyramide: siehe Abschnitt Figures.
+5. `npx vp check --fix`, `npx vp build`, `npx --no -- lernapps check`, Commit auf `work`.

@@ -43,43 +43,56 @@ blocks:
           }
         header:
           - { de: "Merkmal", en: "Feature" }
-          - { de: "Das heißt", en: "It means" }
-          - { de: "In Ägypten", en: "In Egypt" }
+          - { de: "Das heißt, in Ägypten", en: "It means, in Egypt" }
         rows:
           - [
               { de: "Fluss und Landwirtschaft", en: "River and farming" },
-              { de: "Große Ernten sichern Nahrung.", en: "Big harvests secure food." },
-              { de: "Der Nil und seine Flut", en: "The Nile and its flood" },
+              {
+                de: "Große Ernten sichern Nahrung. In Ägypten: der Nil und seine Flut.",
+                en: "Big harvests secure food. In Egypt: the Nile and its flood.",
+              },
             ]
           - [
               { de: "Arbeitsteilung", en: "Division of labour" },
-              { de: "Nicht jeder macht alles.", en: "Not everyone does everything." },
-              { de: "Bauern, Handwerker, Schreiber", en: "Farmers, craftspeople, scribes" },
+              {
+                de: "Nicht jeder macht alles. In Ägypten: Bauern, Handwerker und Schreiber.",
+                en: "Not everyone does everything. In Egypt: farmers, craftspeople and scribes.",
+              },
             ]
           - [
               { de: "Herrscher", en: "Ruler" },
-              { de: "Einer lenkt den Staat.", en: "One person leads the state." },
-              { de: "Der Pharao", en: "The pharaoh" },
+              {
+                de: "Einer lenkt den Staat. In Ägypten: der Pharao.",
+                en: "One person leads the state. In Egypt: the pharaoh.",
+              },
             ]
           - [
               { de: "Verwaltung", en: "Administration" },
-              { de: "Beamte führen die Geschäfte des Staates.", en: "Officials run the business of the state." },
-              { de: "Wesir und Beamte", en: "Vizier and officials" },
+              {
+                de: "Beamte führen die Geschäfte des Staates. In Ägypten: Wesir und Beamte.",
+                en: "Officials run the business of the state. In Egypt: vizier and officials.",
+              },
             ]
           - [
               { de: "Schrift", en: "Writing" },
-              { de: "Man hält Wissen fest.", en: "Knowledge is recorded." },
-              { de: "Hieroglyphen", en: "Hieroglyphs" },
+              {
+                de: "Man hält Wissen fest. In Ägypten: Hieroglyphen.",
+                en: "Knowledge is recorded. In Egypt: hieroglyphs.",
+              },
             ]
           - [
               { de: "Religion", en: "Religion" },
-              { de: "Gemeinsamer Glaube an Götter.", en: "Shared belief in gods." },
-              { de: "Tempel und Gräber", en: "Temples and tombs" },
+              {
+                de: "Gemeinsamer Glaube an Götter. In Ägypten: Tempel und Gräber.",
+                en: "Shared belief in gods. In Egypt: temples and tombs.",
+              },
             ]
           - [
               { de: "Bauwerke", en: "Great buildings" },
-              { de: "Große Bauten für alle sichtbar.", en: "Large buildings that everyone can see." },
-              { de: "Pyramiden", en: "Pyramids" },
+              {
+                de: "Große Bauten, für alle sichtbar. In Ägypten: Pyramiden.",
+                en: "Large buildings that everyone can see. In Egypt: pyramids.",
+              },
             ]
       - type: text
         text:

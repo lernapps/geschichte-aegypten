@@ -55,8 +55,8 @@ blocks:
           de: "Satellitenbild von Ägypten. Oben dunkelblau 1 das Mittelmeer. Darunter 2 das grüne Nildelta, das sich wie ein Fächer öffnet. Von dort läuft 3 der Nil als schmaler grüner Streifen nach unten. Rechts und links davon ist 4 die gelbbraune Wüste."
           en: "Satellite picture of Egypt. At the top in dark blue is 1 the Mediterranean Sea. Below it is 2 the green Nile delta, which opens like a fan. From there 3 the Nile runs down as a narrow green strip. On both sides of it is 4 the yellow-brown desert."
         caption:
-          de: "Ein schmaler grüner Streifen im Sand: Nur am Nil kann etwas wachsen. Darstellung (Satellitenbild)."
-          en: "A narrow green strip in the sand: only on the Nile can anything grow. Representation (satellite picture)."
+          de: "Ein schmaler grüner Streifen im Sand: Nur am Nil kann etwas wachsen. Satellitenbild von heute."
+          en: "A narrow green strip in the sand: only on the Nile can anything grow. Satellite picture from today."
         source:
           {
             de: "Jacques Descloitres, MODIS Rapid Response Team, NASA/GSFC, Wikimedia Commons",
@@ -84,23 +84,28 @@ blocks:
         caption: { de: "Das Jahr am Nil in drei Zeiten", en: "The year on the Nile in three seasons" }
         header:
           - { de: "Zeit", en: "Season" }
-          - { de: "Was geschieht?", en: "What happens?" }
-          - { de: "Was tun die Bauern?", en: "What do the farmers do?" }
+          - { de: "Was geschieht, was tun die Bauern?", en: "What happens, what do the farmers do?" }
         rows:
           - [
               { de: "Überschwemmung (Achet)", en: "Flood (Akhet)" },
-              { de: "Der Nil steigt und überflutet die Felder.", en: "The Nile rises and floods the fields." },
-              { de: "Sie warten und arbeiten für den Pharao.", en: "They wait and work for the pharaoh." },
+              {
+                de: "Der Nil steigt und überflutet die Felder. Die Bauern warten und arbeiten für den Pharao.",
+                en: "The Nile rises and floods the fields. The farmers wait and work for the pharaoh.",
+              },
             ]
           - [
               { de: "Aussaat (Peret)", en: "Sowing (Peret)" },
-              { de: "Das Wasser sinkt, Schlamm bleibt.", en: "The water sinks, mud stays." },
-              { de: "Sie säen auf dem feuchten Boden.", en: "They sow on the damp ground." },
+              {
+                de: "Das Wasser sinkt, Schlamm bleibt. Die Bauern säen auf dem feuchten Boden.",
+                en: "The water sinks, mud stays. The farmers sow on the damp ground.",
+              },
             ]
           - [
               { de: "Ernte (Schemu)", en: "Harvest (Shemu)" },
-              { de: "Das Land ist trocken und heiß.", en: "The land is dry and hot." },
-              { de: "Sie ernten das Getreide.", en: "They harvest the grain." },
+              {
+                de: "Das Land ist trocken und heiß. Die Bauern ernten das Getreide.",
+                en: "The land is dry and hot. The farmers harvest the grain.",
+              },
             ]
       - type: text
         text:

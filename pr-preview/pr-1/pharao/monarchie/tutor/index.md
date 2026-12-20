@@ -53,6 +53,8 @@ In Ägypten herrschte **ein einziger Mensch**: der Pharao. Eine solche Herrschaf
 
 Wie begründete der Pharao seine Macht? Er galt als Sohn der Götter und als Gott in Menschengestalt. Er sollte die Ordnung der Welt, die **Maat**, schützen. Dazu gehörten gute Ernten, Gerechtigkeit und Schutz vor Feinden. Wer ihm widersprach, widersprach den Göttern. Damit sind die Merkmale **Herrscher** und **Verwaltung** abgehakt: Der Wesir und die Beamten führten die Befehle des Pharaos aus.
 
+Bild: Zwei Seiten einer Steinplatte mit Reliefs. Links ein König mit hoher weißer Krone, der mit erhobener Keule einen knienden Gegner schlägt. Rechts Tiere mit langen Hälsen, Männer und Zeichen. Bildunterschrift: Die Palette des Narmer, um 3100 v. Chr.: Der König ist größer als alle anderen und besiegt seinen Gegner. Sie ist eine Quelle für das Bild des Herrschers. Foto, Herkunft ungeprüft.
+
 - Aufgabe `monarchie-begriff` (unten)
 
 - **Monarchie**: Eine Herrschaftsform, in der ein einziger Mensch herrscht, meist auf Lebenszeit und durch Erbe, zum Beispiel ein König oder Pharao.

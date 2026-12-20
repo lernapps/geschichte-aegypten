@@ -61,6 +61,8 @@ Das Jahr am Nil in drei Zeiten:
 - Aussaat (Peret) | Das Wasser sinkt, Schlamm bleibt. Die Bauern säen auf dem feuchten Boden.
 - Ernte (Schemu) | Das Land ist trocken und heiß. Die Bauern ernten das Getreide.
 
+Bild: Ein buntes Wandbild in mehreren Streifen. Oben links stehen ein Mann und eine Frau mit Opfergaben. Unten pflügen Männer mit Rindern, andere säen und hacken Erde. Oben rechts schneiden Menschen Getreide und dreschen es. Bildunterschrift: Feldarbeit am Nil: Nachbildung eines Wandbilds aus dem Grab des Nacht, 1908 bis 1910 gemalt. Das Original ist um 1400 v. Chr. entstanden. Es ist eine Quelle für die Arbeit der Bauern.
+
 So kam es zur Hochkultur: Die Ernten waren groß. Die Bauern hatten mehr Getreide, als sie selbst aßen. Das Getreide ließ sich lagern. Wer es verwaltete, musste planen und Listen führen. Damit beginnt die **Checkliste der Hochkultur**. Eine Hochkultur ist eine frühe Gesellschaft mit Herrscher, Verwaltung, Schrift, Religion und großen Bauwerken. Ein Merkmal ist schon abgehakt: **Fluss und Landwirtschaft**.
 
 - **Nilflut**: Das jährliche Hochwasser des Nils. Es brachte fruchtbaren Schlamm auf die Felder.

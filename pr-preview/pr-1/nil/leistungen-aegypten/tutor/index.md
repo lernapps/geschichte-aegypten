@@ -62,6 +62,8 @@ Das ägyptische Jahr:
 - Schemu (Ernte) | vier Monate zu je 30 Tagen
 - Am Jahresende | fünf Zusatztage
 
+Bild: Foto der Cheops-Pyramide in Gizeh. Eine große Pyramide aus Stein steht im Sand vor blauem Himmel, im Vordergrund ist Wüstenboden. Bildunterschrift: Die Cheops-Pyramide bei Gizeh, um 2560 v. Chr. gebaut. Foto von 2005.
+
 - **Kalender**: Eine Einteilung des Jahres in Monate und Tage.
 
 - **Geometrie**: Die Lehre von Längen, Flächen und Formen. Das Wort bedeutet „Erdmessung“.

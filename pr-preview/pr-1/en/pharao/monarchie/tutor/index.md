@@ -53,6 +53,8 @@ In Egypt **one single person** ruled: the pharaoh. Such a form of government is 
 
 How did the pharaoh justify his power? He counted as a son of the gods and as a god in human form. He was to protect the order of the world, the **Maat**. This included good harvests, justice and protection from enemies. Whoever contradicted him contradicted the gods. With this the features **ruler** and **administration** are ticked off: the vizier and the officials carried out the orders of the pharaoh.
 
+Picture: Two sides of a stone slab with reliefs. On the left a king with a tall white crown who strikes a kneeling enemy with a raised mace. On the right animals with long necks, men and signs. Caption: The Narmer Palette, about 3100 BC: the king is bigger than everyone else and defeats his enemy. It is a source for the image of the ruler. Photo, origin not checked.
+
 - Exercise `monarchie-begriff` (below)
 
 - **Monarchy**: A form of government in which one single person rules, usually for life and by inheritance, for example a king or pharaoh.

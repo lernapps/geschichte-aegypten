@@ -62,6 +62,8 @@ The Egyptian year:
 - Shemu (harvest) | four months of 30 days each
 - At the end of the year | five extra days
 
+Picture: Photo of the Pyramid of Khufu at Giza. A large pyramid of stone stands in the sand against a blue sky, with desert ground in the foreground. Caption: The Pyramid of Khufu at Giza, built about 2560 BC. Photo from 2005.
+
 - **Calendar**: A division of the year into months and days.
 
 - **Geometry**: The study of lengths, areas and shapes. The word means “measuring the earth”.

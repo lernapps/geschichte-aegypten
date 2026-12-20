@@ -77,6 +77,8 @@ Das sagt der Tote vor dem Totengericht, in einer Nacherzählung der Sprüche des
 
 Dieser Text ist eine Nacherzählung, kein wörtliches Zitat. Er zeigt: Der Glaube bestimmte, wie man leben sollte. Im Alten Reich ließen sich Pharaonen in riesigen **Pyramiden** bestatten, um 2600 v. Chr. zum Beispiel Cheops. Später baute man Felsgräber. Das Grab sollte den Körper schützen und den Weg ins Jenseits sichern. Damit ist das Merkmal **Religion** abgehakt.
 
+Bild: Foto einer goldenen Totenmaske mit einem blau-gold gestreiften Kopftuch. Das Gesicht ist ruhig, die Augen sind dunkel umrandet. Bildunterschrift: Goldene Totenmaske des Tutanchamun, um 1323 v. Chr. Sie lag im Grab und ist eine Quelle für den Jenseitsglauben. Foto von 2002.
+
 ### Üben
 
 - Aufgabe `religion-quelle` (unten)

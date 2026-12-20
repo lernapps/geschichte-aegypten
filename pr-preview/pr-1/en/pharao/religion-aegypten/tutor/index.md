@@ -77,6 +77,8 @@ This is what the dead person says before the judgement of the dead, in a retelli
 
 This text is a retelling, not a word-for-word quote. It shows that belief decided how you should live. In the Old Kingdom pharaohs had themselves buried in huge **pyramids**, for example Khufu around 2600 BC. Later, rock tombs were built. The tomb was to protect the body and secure the way into the afterlife. With this the feature **religion** is ticked off.
 
+Picture: Photo of a golden death mask with a blue-and-gold striped head cloth. The face is calm, the eyes are outlined in dark. Caption: Golden death mask of Tutankhamun, about 1323 BC. It lay in the tomb and is a source for belief in the afterlife. Photo from 2002.
+
 ### Practise
 
 - Exercise `religion-quelle` (below)

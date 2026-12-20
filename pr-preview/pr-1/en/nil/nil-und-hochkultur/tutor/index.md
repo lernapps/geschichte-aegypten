@@ -61,6 +61,8 @@ The year on the Nile in three seasons:
 - Sowing (Peret) | The water sinks, mud stays. The farmers sow on the damp ground.
 - Harvest (Shemu) | The land is dry and hot. The farmers harvest the grain.
 
+Picture: A colourful wall painting in several bands. At the top left a man and a woman stand with offerings. At the bottom men plough with oxen while others sow and hoe the earth. At the top right people cut grain and thresh it. Caption: Work in the fields on the Nile: a copy of a wall painting from the tomb of Nakht, painted in 1908 to 1910. The original was made about 1400 BC. It is a source for the work of the farmers.
+
 This is how the advanced civilisation began: the harvests were big. The farmers had more grain than they ate themselves. The grain could be stored. Whoever managed it had to plan and keep lists. This is where the **checklist of an advanced civilisation** begins. An advanced civilisation is an early society with a ruler, administration, writing, religion and great buildings. One feature is already ticked off: **river and farming**.
 
 - **Nile flood**: The yearly high water of the Nile. It brought fertile mud onto the fields.

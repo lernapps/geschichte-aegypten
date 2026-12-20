@@ -87,32 +87,33 @@ Eine **Hochkultur** erfüllt viele dieser Merkmale zugleich. Ein Dorf mit Bauern
 
 ### Aufgabe merkmale-beispiele
 
-- Aufgabe: Welches Merkmal einer Hochkultur zeigt jedes Beispiel aus Ägypten?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Der Pharao lenkt das ganze Land. – Herrscher; Ein Beamter zählt die Getreidesäcke. – Verwaltung; Auf einer Wand stehen Hieroglyphen. – Schrift; Am Nil steht ein riesiges Grabmal aus Stein. – Bauwerke
-- Erklärung: Jedes Merkmal hat ein Beispiel in Ägypten. Die Überschwemmung ist kein Merkmal der Gesellschaft, sondern ein Vorgang der Natur.
+- Aufgabe: Drei Reiche aus der Frühzeit werden beschrieben. Welches ist eine Hochkultur?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Bauern und Handwerker, ein König, Beamte und Schreiber, Tempel und große Gräber. – Hier sind Arbeitsteilung, Herrscher, Verwaltung, Schrift, Religion und Bauwerke zusammen.
+  - ✗ Bauern am Fluss, ein Dorfältester, Tauschhandel und ein jährliches Erntefest. – Es fehlen Staat, Verwaltung, Schrift und Bauwerke.
+  - ✗ Jäger und Hirten, ein starker Anführer, Höhlenbilder und ein großes Lagerfeuer. – Ohne Ackerbau gibt es keinen Überschuss und keine Arbeitsteilung.
+- Lösung: Bauern und Handwerker, ein König, Beamte und Schreiber, Tempel und große Gräber.
+- Erklärung: Eine Hochkultur erkennt man an mehreren Merkmalen zugleich, nicht an einem einzigen.
 - Link: [../?via=tutor#merkmale-beispiele](../?via=tutor#merkmale-beispiele)
 
 ### Aufgabe merkmale-dorf
 
-- Aufgabe: Ein Dorf, in dem alle Bauern sind und niemand schreibt, hat keinen Herrscher und keine Beamten. Ist das eine Hochkultur?
+- Aufgabe: Ein Land hat große Ernten, Bauern, Handwerker und einen König. Beamte und Schrift gibt es nicht, der König merkt sich alles. Warum wird das bald schwierig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Nein, es fehlen viele Merkmale. – Landwirtschaft allein genügt nicht. Es braucht auch Herrscher, Verwaltung und Schrift.
-  - ✗ Ja, Bauern reichen aus. – Bauern gab es schon vor den Hochkulturen, in den Dörfern der Jungsteinzeit.
-  - ✗ Ja, wenn das Dorf am Fluss liegt. – Der Fluss ist nur ein Merkmal von vielen.
-- Lösung: Nein, es fehlen viele Merkmale.
-- Erklärung: Eine Hochkultur erkennt man an mehreren Merkmalen zugleich.
+  - ✓ Der König kann sich nicht alle Vorräte und Abgaben merken. – Ein großer Staat braucht Verwaltung und Schrift.
+  - ✗ Die Handwerker arbeiten ohne Beamte langsamer, weil Werkzeug fehlt. – Werkzeug hängt nicht von Beamten ab.
+  - ✗ Die Bauern ernten ohne Beamte weniger, weil keiner das Wetter vorhersagt. – Die Ernte hängt vom Nil ab, nicht von Beamten.
+  - ✗ Der König verliert seinen Titel, weil nur Beamte Könige ernennen. – Der König erbt sein Amt, Beamte ernennen ihn nicht.
+- Lösung: Der König kann sich nicht alle Vorräte und Abgaben merken.
+- Erklärung: Mit der Größe des Landes wächst die Arbeit des Staates. Darum entstehen Beamte und Schrift.
 - Link: [../?via=tutor#merkmale-dorf](../?via=tutor#merkmale-dorf)
 
 ### Aufgabe merkmale-arbeitsteilung
 
-- Aufgabe: Welche Berufe gibt es in einer Hochkultur, weil die Bauern einen Überschuss ernten? Wähle alle richtigen Antworten.
-- Antwortformat: alle richtigen Antworten wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Schreiber – Schreiber führen Listen über die Vorräte.
-  - ✓ Beamte – Beamte sammeln Abgaben und verteilen sie.
-  - ✗ Jäger und Sammler – Jäger und Sammler lebten vor dem Ackerbau, in der Altsteinzeit.
-- Lösung: Schreiber; Beamte
-- Erklärung: Der Überschuss ernährt Menschen, die nicht selbst Felder bestellen.
+- Aufgabe: Wer macht in Ägypten welche Aufgabe? Ordne zu, woran man die Arbeitsteilung erkennt.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Schreiber – Hält Abgaben und Vorräte in Listen fest; Priester – Pflegt den Tempel und bringt den Göttern Opfer dar; Bauer – Erzeugt das Getreide, von dem alle leben; Handwerker – Stellt Werkzeug, Gefäße und Schmuck her
+- Erklärung: Jeder macht eine andere Aufgabe. Das ist Arbeitsteilung, und sie lebt vom Überschuss der Bauern.
 - Link: [../?via=tutor#merkmale-arbeitsteilung](../?via=tutor#merkmale-arbeitsteilung)

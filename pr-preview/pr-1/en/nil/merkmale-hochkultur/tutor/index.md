@@ -87,32 +87,33 @@ An **advanced civilisation** meets many of these features at the same time. A vi
 
 ### Exercise merkmale-beispiele
 
-- Task: Which feature of an advanced civilisation does each example from Egypt show?
-- Answer format: match each item on the left with one on the right
-- Solution: The pharaoh leads the whole land. – Ruler; An official counts the sacks of grain. – Administration; Hieroglyphs stand on a wall. – Writing; On the Nile stands a huge tomb of stone. – Great buildings
-- Explanation: Each feature has an example in Egypt. Flooding is not a feature of society but a process of nature.
+- Task: Three early realms are described. Which one is an advanced civilisation?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ Farmers and craftspeople, a king, officials and scribes, temples and great tombs. – Here division of labour, ruler, administration, writing, religion and great buildings come together.
+  - ✗ Farmers by a river, a village elder, barter trade and a yearly harvest festival. – State, administration, writing and great buildings are missing.
+  - ✗ Hunters and herders, a strong leader, cave paintings and a big campfire. – Without farming there is no surplus and no division of labour.
+- Solution: Farmers and craftspeople, a king, officials and scribes, temples and great tombs.
+- Explanation: You recognise an advanced civilisation by several features at once, not by a single one.
 - Link: [../?via=tutor#merkmale-beispiele](../?via=tutor#merkmale-beispiele)
 
 ### Exercise merkmale-dorf
 
-- Task: In a village everyone is a farmer, nobody writes, and there is no ruler and no officials. Is that an advanced civilisation?
+- Task: A land has big harvests, farmers, craftspeople and a king. There are no officials and no writing, the king remembers everything. Why will this soon become difficult?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ No, many features are missing. – Farming alone is not enough. It also needs a ruler, administration and writing.
-  - ✗ Yes, farmers are enough. – There were farmers before the advanced civilisations, in the villages of the New Stone Age.
-  - ✗ Yes, if the village is on a river. – The river is only one feature of many.
-- Solution: No, many features are missing.
-- Explanation: You recognise an advanced civilisation by several features at the same time.
+  - ✓ The king cannot remember all supplies and taxes. – A large state needs administration and writing.
+  - ✗ The craftspeople work more slowly without officials because tools are missing. – Tools do not depend on officials.
+  - ✗ The farmers harvest less without officials because nobody predicts the weather. – The harvest depends on the Nile, not on officials.
+  - ✗ The king loses his title because only officials appoint kings. – The king inherits his office, officials do not appoint him.
+- Solution: The king cannot remember all supplies and taxes.
+- Explanation: As the land grows, so does the work of the state. That is why officials and writing appear.
 - Link: [../?via=tutor#merkmale-dorf](../?via=tutor#merkmale-dorf)
 
 ### Exercise merkmale-arbeitsteilung
 
-- Task: Which jobs exist in an advanced civilisation because the farmers harvest a surplus? Choose all correct answers.
-- Answer format: choose all right answers
-- Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Scribes – Scribes keep lists of the supplies.
-  - ✓ Officials – Officials collect taxes and distribute them.
-  - ✗ Hunter-gatherers – Hunter-gatherers lived before farming, in the Old Stone Age.
-- Solution: Scribes; Officials
-- Explanation: The surplus feeds people who do not work the fields themselves.
+- Task: Who does which task in Egypt? Match them to see the division of labour.
+- Answer format: match each item on the left with one on the right
+- Solution: Scribe – Records taxes and supplies in lists; Priest – Looks after the temple and makes offerings to the gods; Farmer – Grows the grain that everyone lives on; Craftsperson – Makes tools, vessels and jewellery
+- Explanation: Everyone does a different task. This is division of labour, and it lives on the surplus of the farmers.
 - Link: [../?via=tutor#merkmale-arbeitsteilung](../?via=tutor#merkmale-arbeitsteilung)

@@ -93,13 +93,14 @@ This text is a retelling, not a word-for-word quote. It shows that belief decide
 
 ### Exercise religion-quelle
 
-- Task: What does the picture from the Book of the Dead show? Choose all correct statements.
+- Task: Which conclusions may you draw from this picture? Choose all correct answers.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Egyptians believed in a life after death. – The dead man stands before the god of the afterlife.
-  - ✓ A god leads the dead man to Osiris. – The god Horus leads the dead man.
-  - ✗ The Egyptians had only one god. – Several gods can be seen in the picture.
-- Solution: The Egyptians believed in a life after death.; A god leads the dead man to Osiris.
+  - ✓ The Egyptians imagined some gods with animal heads. – The figure with the falcon head is a god.
+  - ✓ A dead person is led before a god after death. – The man in white stands before the god in the shrine.
+  - ✗ The Egyptians thought the dead only sleep in the tomb without dreams. – The picture shows living on and being judged, not sleeping.
+  - ✗ The picture shows an everyday scene at the court of the pharaoh. – The figures are gods, and the writing is a spell.
+- Solution: The Egyptians imagined some gods with animal heads.; A dead person is led before a god after death.
 - Explanation: The picture is a source for the Egyptians' belief in the afterlife.
 - Link: [../?via=tutor#religion-quelle](../?via=tutor#religion-quelle)
 
@@ -121,20 +122,26 @@ This text is a retelling, not a word-for-word quote. It shows that belief decide
 
 ### Exercise religion-pyramide
 
-- Task: The pyramids were houses where the pharaohs lived during their lifetime.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: False. The pyramids were tombs. The pharaohs lived in palaces.
+- Task: What did pharaohs in the Old Kingdom have pyramids built for?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ As a tomb meant to protect the body and secure the way to the afterlife – The pyramid was a tomb, not a house.
+  - ✗ As a home in which the pharaoh lived as a god above the people – The pharaohs lived in palaces.
+  - ✗ As a fortress meant to protect the land on the Nile from enemies – Pyramids had no gates and no walls for defence.
+  - ✗ As a temple in which the people prayed to the gods every day – The people were not allowed into the pyramid, temples were something else.
+- Solution: As a tomb meant to protect the body and secure the way to the afterlife
+- Explanation: The belief in the afterlife explains the pyramids.
 - Link: [../?via=tutor#religion-pyramide](../?via=tutor#religion-pyramide)
 
 ### Exercise religion-beigaben
 
-- Task: Why did people put food and jewellery into the tomb?
+- Task: Archaeologists find bread, beer and a mirror in a tomb. What do they conclude from this?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The dead person should have everything they needed in the afterlife. – The Egyptians imagined the afterlife as being like life here.
-  - ✗ Tomb robbers were meant to find something to take. – Tomb robbers were a problem. People wanted to keep them away.
-  - ✗ It was a present for the farmers. – The grave goods stayed in the tomb.
-- Solution: The dead person should have everything they needed in the afterlife.
-- Explanation: Grave goods are a source. They show what the Egyptians believed.
+  - ✓ The Egyptians thought the dead person needs these things in the afterlife. – Grave goods show the belief in a life after death.
+  - ✗ The dead person was a farmer who had made bread and beer himself. – Bread and beer were grave goods, no sign of the profession.
+  - ✗ Robbers emptied the tomb and later filled it again. – Robbers take things, they do not put things in.
+  - ✗ The gods preferred to eat bread and beer rather than sacrificial animals. – Grave goods were meant for the dead person, not for the gods.
+- Solution: The Egyptians thought the dead person needs these things in the afterlife.
+- Explanation: Grave goods are a source. From them you can conclude what people believed.
 - Link: [../?via=tutor#religion-beigaben](../?via=tutor#religion-beigaben)

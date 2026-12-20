@@ -67,7 +67,7 @@ Monarchy does not automatically mean that the ruler is cruel. It only means that
 
 - Exercise `monarchie-begruendung` (below)
 
-- Exercise `monarchie-nachfolge` (below)
+- Exercise `monarchie-gehorsam` (below)
 
 - Exercise `monarchie-merkmale` (below)
 
@@ -83,41 +83,42 @@ All seven features of the checklist are ticked off: river and farming, division 
 
 ### Exercise monarchie-begriff
 
-- Task: What is a monarchy?
+- Task: Which of these rulers governs in a monarchy?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ One single person rules, usually for life. – That is the mark of a monarchy.
-  - ✗ The people elect a new ruler every year. – If the people elect, it is not a monarchy.
-  - ✗ All citizens decide together. – That would be a different form of government.
-- Solution: One single person rules, usually for life.
+  - ✓ A king who inherits the power from his father and rules until his death – One person rules, usually for life and by inheritance.
+  - ✗ A man whom the citizens elect for five years and can vote out again – Whoever is elected and voted out is not a monarch.
+  - ✗ All the men of the city who vote together on every law – Here many rule, not one.
+- Solution: A king who inherits the power from his father and rules until his death
 - Explanation: Monarchy comes from Greek and means “rule of one”.
 - Link: [../?via=tutor#monarchie-begriff](../?via=tutor#monarchie-begriff)
 
 ### Exercise monarchie-begruendung
 
-- Task: How did the pharaoh justify his power? Choose all correct answers.
+- Task: An Egyptian says: “The pharaoh may give orders because …” How can he justify this? Choose all correct answers.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ He counted as a son of the gods. – That made his rule sacred.
-  - ✓ He protected the order of the world, the Maat. – Good harvests and justice belonged to it.
-  - ✗ The people had elected him. – The pharaoh was not elected, he inherited the office.
-- Solution: He counted as a son of the gods.; He protected the order of the world, the Maat.
+  - ✓ as a son of the gods he stands close to the gods. – That made his rule sacred.
+  - ✓ he protects the Maat, the good order of harvest and justice. – This included harvests, justice and protection.
+  - ✗ he beat all other candidates in a contest. – The pharaoh inherited his office, he did not fight for it.
+  - ✗ the priests drew him by lot from all citizens. – The pharaoh came from the royal family, there was no lot.
+- Solution: as a son of the gods he stands close to the gods.; he protects the Maat, the good order of harvest and justice.
 - Explanation: The pharaoh's power rested on inheritance and on the belief in his divine origin.
 - Link: [../?via=tutor#monarchie-begruendung](../?via=tutor#monarchie-begruendung)
 
-### Exercise monarchie-nachfolge
+### Exercise monarchie-gehorsam
 
-- Task: The old pharaoh has died. How does his son become the new pharaoh? Put the steps in the right order, the first step first.
+- Task: Why do the Egyptians obey the pharaoh? Put the justification in an order, the foundation first.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. The son inherits the power., 2. He is crowned pharaoh in a ceremony., 3. He now counts as a son of the gods., 4. He protects the order of the world, the Maat.
-- Explanation: The people do not elect. In a monarchy a child or relative usually inherits the power, and the gods justify it.
-- Link: [../?via=tutor#monarchie-nachfolge](../?via=tutor#monarchie-nachfolge)
+- Solution: 1. The gods have created the just order of the world., 2. The pharaoh counts as a son of the gods and is to protect this order., 3. Officials carry out his orders throughout the land., 4. So even the farmers in the last village obey.
+- Explanation: Belief justifies the power, the administration enforces it. Both together hold the monarchy up.
+- Link: [../?via=tutor#monarchie-gehorsam](../?via=tutor#monarchie-gehorsam)
 
 ### Exercise monarchie-merkmale
 
 - Task: Which feature of monarchy does each example of the pharaoh show?
 - Answer format: match each item on the left with one on the right
-- Solution: The pharaoh rules until he dies. – Rule for life; His son becomes pharaoh after him. – Power is inherited; He counts as a son of the gods. – Divine justification
+- Solution: No pharaoh gave up his office after a few years. – Rule for life; When Ramesses dies, his eldest son rules. – Power is inherited; The priests call him “son of Ra”. – Divine justification
 - Explanation: These three features often belong to a monarchy.
 - Link: [../?via=tutor#monarchie-merkmale](../?via=tutor#monarchie-merkmale)
 
@@ -129,7 +130,7 @@ All seven features of the checklist are ticked off: river and farming, division 
   - ✓ He stood at the top of the pyramid of society. – Below him came the vizier, the officials and the other layers.
   - ✓ He counted as a son of the gods. – That justified his power.
   - ✓ Officials carried out his orders. – The administration passed orders on down to the village.
-  - ✗ The farmers had a say. – The farmers had no power over the pharaoh.
+  - ✗ The officials re-elected him regularly. – He inherited his office and ruled for life.
 - Solution: He stood at the top of the pyramid of society.; He counted as a son of the gods.; Officials carried out his orders.
 - Explanation: Pyramid, belief and administration together show that the pharaoh stood at the top.
 - Link: [../?via=tutor#urteil-belege-pharao](../?via=tutor#urteil-belege-pharao)
@@ -139,9 +140,9 @@ All seven features of the checklist are ticked off: river and farming, division 
 - Task: Who ruled in Egypt, and who worked for whom? Which answer is best supported?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The pharaoh ruled, officials carried out his orders, and the farmers worked for the state. – This answer names all the layers of the pyramid and who worked for whom.
-  - ✗ The farmers ruled, and the pharaoh worked for them. – That is the wrong way round. The farmers had the least power.
-  - ✗ All Egyptians ruled together. – Then it would not have been a monarchy.
-- Solution: The pharaoh ruled, officials carried out his orders, and the farmers worked for the state.
+  - ✓ The pharaoh ruled, officials carried out, the farmers worked for the state. – This answer names the layers and tasks.
+  - ✗ The priests ruled alone, the pharaoh only carried out their orders. – The pharaoh stood at the top, not the priests.
+  - ✗ The vizier was elected and decided who became pharaoh under him. – The pharaoh inherited his office, the vizier served him.
+- Solution: The pharaoh ruled, officials carried out, the farmers worked for the state.
 - Explanation: Society was a pyramid. At the top stood the pharaoh as monarch, at the bottom most people worked.
 - Link: [../?via=tutor#urteil-antwort-pharao](../?via=tutor#urteil-antwort-pharao)

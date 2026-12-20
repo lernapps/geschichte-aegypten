@@ -67,7 +67,7 @@ Monarchie heißt nicht automatisch, dass der Herrscher grausam ist. Es heißt nu
 
 - Aufgabe `monarchie-begruendung` (unten)
 
-- Aufgabe `monarchie-nachfolge` (unten)
+- Aufgabe `monarchie-gehorsam` (unten)
 
 - Aufgabe `monarchie-merkmale` (unten)
 
@@ -83,41 +83,42 @@ Alle sieben Merkmale der Checkliste sind abgehakt: Fluss und Landwirtschaft, Arb
 
 ### Aufgabe monarchie-begriff
 
-- Aufgabe: Was ist eine Monarchie?
+- Aufgabe: Welcher dieser Herrscher regiert in einer Monarchie?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ein einziger Mensch herrscht, meist auf Lebenszeit. – Das ist das Kennzeichen einer Monarchie.
-  - ✗ Das Volk wählt jedes Jahr einen neuen Herrscher. – Wenn das Volk wählt, ist es keine Monarchie.
-  - ✗ Alle Bürger entscheiden gemeinsam. – Das wäre eine andere Herrschaftsform.
-- Lösung: Ein einziger Mensch herrscht, meist auf Lebenszeit.
+  - ✓ Ein König, der die Macht von seinem Vater erbt und bis zum Tod regiert – Einer herrscht, meist auf Lebenszeit und durch Erbe.
+  - ✗ Ein Mann, den die Bürger für fünf Jahre wählen und wieder abwählen – Wer gewählt und abgewählt wird, ist kein Monarch.
+  - ✗ Alle Männer der Stadt, die gemeinsam über jedes Gesetz abstimmen – Hier herrschen viele, nicht einer.
+- Lösung: Ein König, der die Macht von seinem Vater erbt und bis zum Tod regiert
 - Erklärung: Monarchie kommt aus dem Griechischen und heißt „Herrschaft eines Einzelnen“.
 - Link: [../?via=tutor#monarchie-begriff](../?via=tutor#monarchie-begriff)
 
 ### Aufgabe monarchie-begruendung
 
-- Aufgabe: Wie begründete der Pharao seine Macht? Wähle alle richtigen Antworten.
+- Aufgabe: Ein Ägypter sagt: „Der Pharao darf befehlen, weil …“ Wie kann er das begründen? Wähle alle richtigen Antworten.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er galt als Sohn der Götter. – Das machte seine Herrschaft heilig.
-  - ✓ Er schützte die Ordnung der Welt, die Maat. – Gute Ernten und Gerechtigkeit gehörten dazu.
-  - ✗ Das Volk hatte ihn gewählt. – Der Pharao wurde nicht gewählt, er erbte das Amt.
-- Lösung: Er galt als Sohn der Götter.; Er schützte die Ordnung der Welt, die Maat.
+  - ✓ er als Sohn der Götter den Göttern nahe steht. – Das machte seine Herrschaft heilig.
+  - ✓ er die Maat schützt, die gute Ordnung aus Ernte und Recht. – Dazu gehörten Ernten, Gerechtigkeit und Schutz.
+  - ✗ er in einem Wettkampf alle anderen Bewerber besiegt hat. – Der Pharao erbte sein Amt, er kämpfte nicht darum.
+  - ✗ die Priester ihn aus allen Bürgern ausgelost haben. – Der Pharao kam aus der Königsfamilie, ein Los gab es nicht.
+- Lösung: er als Sohn der Götter den Göttern nahe steht.; er die Maat schützt, die gute Ordnung aus Ernte und Recht.
 - Erklärung: Die Macht des Pharaos beruhte auf Erbe und auf dem Glauben an seine göttliche Herkunft.
 - Link: [../?via=tutor#monarchie-begruendung](../?via=tutor#monarchie-begruendung)
 
-### Aufgabe monarchie-nachfolge
+### Aufgabe monarchie-gehorsam
 
-- Aufgabe: Der alte Pharao ist gestorben. Wie wird sein Sohn zum neuen Pharao? Bringe die Schritte in die richtige Reihenfolge, den ersten Schritt zuerst.
+- Aufgabe: Warum gehorchen die Ägypter dem Pharao? Bringe die Begründung in eine Reihenfolge, die Grundlage zuerst.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Der Sohn erbt die Macht., 2. Er wird in einer Feier zum Pharao gekrönt., 3. Er gilt nun als Sohn der Götter., 4. Er schützt die Ordnung der Welt, die Maat.
-- Erklärung: Das Volk wählt nicht. In einer Monarchie erbt meist ein Kind oder Verwandter die Macht, und die Götter begründen sie.
-- Link: [../?via=tutor#monarchie-nachfolge](../?via=tutor#monarchie-nachfolge)
+- Lösung: 1. Die Götter haben die gerechte Ordnung der Welt geschaffen., 2. Der Pharao gilt als Sohn der Götter und soll diese Ordnung schützen., 3. Beamte führen seine Befehle im ganzen Land aus., 4. Darum gehorchen auch die Bauern im letzten Dorf.
+- Erklärung: Der Glaube begründet die Macht, die Verwaltung setzt sie durch. Beides zusammen hält die Monarchie.
+- Link: [../?via=tutor#monarchie-gehorsam](../?via=tutor#monarchie-gehorsam)
 
 ### Aufgabe monarchie-merkmale
 
 - Aufgabe: Welches Merkmal der Monarchie zeigt jedes Beispiel vom Pharao?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Der Pharao herrscht, bis er stirbt. – Herrschaft auf Lebenszeit; Sein Sohn wird nach ihm Pharao. – Macht wird vererbt; Er gilt als Sohn der Götter. – Göttliche Begründung
+- Lösung: Kein Pharao gab sein Amt nach einigen Jahren ab. – Herrschaft auf Lebenszeit; Als Ramses stirbt, regiert sein ältester Sohn. – Macht wird vererbt; Die Priester nennen ihn „Sohn des Re“. – Göttliche Begründung
 - Erklärung: Diese drei Merkmale gehören oft zur Monarchie.
 - Link: [../?via=tutor#monarchie-merkmale](../?via=tutor#monarchie-merkmale)
 
@@ -129,7 +130,7 @@ Alle sieben Merkmale der Checkliste sind abgehakt: Fluss und Landwirtschaft, Arb
   - ✓ Er stand an der Spitze der Pyramide der Gesellschaft. – Unter ihm kamen Wesir, Beamte und die übrigen Stufen.
   - ✓ Er galt als Sohn der Götter. – Das begründete seine Macht.
   - ✓ Beamte führten seine Befehle aus. – Die Verwaltung gab Befehle bis ins Dorf weiter.
-  - ✗ Die Bauern bestimmten mit. – Die Bauern hatten keine Macht über den Pharao.
+  - ✗ Die Beamten wählten ihn regelmäßig neu. – Er erbte sein Amt und regierte auf Lebenszeit.
 - Lösung: Er stand an der Spitze der Pyramide der Gesellschaft.; Er galt als Sohn der Götter.; Beamte führten seine Befehle aus.
 - Erklärung: Pyramide, Glaube und Verwaltung zeigen zusammen, dass der Pharao oben stand.
 - Link: [../?via=tutor#urteil-belege-pharao](../?via=tutor#urteil-belege-pharao)
@@ -139,9 +140,9 @@ Alle sieben Merkmale der Checkliste sind abgehakt: Fluss und Landwirtschaft, Arb
 - Aufgabe: Wer herrschte in Ägypten, und wer arbeitete für wen? Welche Antwort ist am besten begründet?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Pharao herrschte, Beamte führten seine Befehle aus, und die Bauern arbeiteten für den Staat. – Diese Antwort nennt alle Stufen der Pyramide und wer für wen arbeitete.
-  - ✗ Die Bauern herrschten, und der Pharao arbeitete für sie. – Das ist umgekehrt. Die Bauern hatten die wenigste Macht.
-  - ✗ Alle Ägypter herrschten gemeinsam. – Dann wäre es keine Monarchie gewesen.
-- Lösung: Der Pharao herrschte, Beamte führten seine Befehle aus, und die Bauern arbeiteten für den Staat.
+  - ✓ Der Pharao herrschte, Beamte führten aus, die Bauern arbeiteten für den Staat. – Diese Antwort nennt Stufen und Aufgaben.
+  - ✗ Die Priester herrschten allein, der Pharao führte nur ihre Befehle aus. – Der Pharao stand an der Spitze, nicht die Priester.
+  - ✗ Der Wesir wurde gewählt und bestimmte, wer unter ihm Pharao wurde. – Der Pharao erbte sein Amt, der Wesir diente ihm.
+- Lösung: Der Pharao herrschte, Beamte führten aus, die Bauern arbeiteten für den Staat.
 - Erklärung: Die Gesellschaft war eine Pyramide. Oben stand der Pharao als Monarch, unten arbeiteten die meisten Menschen.
 - Link: [../?via=tutor#urteil-antwort-pharao](../?via=tutor#urteil-antwort-pharao)

@@ -93,13 +93,14 @@ Dieser Text ist eine Nacherzählung, kein wörtliches Zitat. Er zeigt: Der Glaub
 
 ### Aufgabe religion-quelle
 
-- Aufgabe: Was zeigt das Bild aus dem Totenbuch? Wähle alle richtigen Aussagen.
+- Aufgabe: Welche Schlüsse darf man aus diesem Bild ziehen? Wähle alle richtigen Antworten.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Ägypter glaubten an ein Leben nach dem Tod. – Der Tote steht vor dem Gott des Jenseits.
-  - ✓ Ein Gott führt den Toten zu Osiris. – Der Gott Horus führt den Toten.
-  - ✗ Die Ägypter hatten nur einen einzigen Gott. – Auf dem Bild sind mehrere Götter zu sehen.
-- Lösung: Die Ägypter glaubten an ein Leben nach dem Tod.; Ein Gott führt den Toten zu Osiris.
+  - ✓ Die Ägypter dachten sich manche Götter mit Tierköpfen. – Die Gestalt mit dem Falkenkopf ist ein Gott.
+  - ✓ Ein Toter wird nach dem Tod vor einen Gott geführt. – Der Mann in Weiß steht vor dem Gott im Schrein.
+  - ✗ Die Ägypter dachten, dass Tote im Grab nur ohne Träume schlafen. – Das Bild zeigt ein Weiterleben und Prüfen, kein Schlafen.
+  - ✗ Das Bild zeigt eine Szene aus dem Alltag am Hof des Pharaos. – Die Gestalten sind Götter, und die Schrift ist ein Spruch.
+- Lösung: Die Ägypter dachten sich manche Götter mit Tierköpfen.; Ein Toter wird nach dem Tod vor einen Gott geführt.
 - Erklärung: Das Bild ist eine Quelle für den Jenseitsglauben der Ägypter.
 - Link: [../?via=tutor#religion-quelle](../?via=tutor#religion-quelle)
 
@@ -121,20 +122,26 @@ Dieser Text ist eine Nacherzählung, kein wörtliches Zitat. Er zeigt: Der Glaub
 
 ### Aufgabe religion-pyramide
 
-- Aufgabe: Die Pyramiden waren Wohnhäuser der Pharaonen, in denen sie zu Lebzeiten wohnten.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Falsch. Die Pyramiden waren Gräber. Die Pharaonen wohnten in Palästen.
+- Aufgabe: Wozu ließen sich Pharaonen im Alten Reich Pyramiden bauen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Als Grab, das den Körper schützen und den Weg ins Jenseits sichern sollte – Die Pyramide war ein Grab, kein Haus.
+  - ✗ Als Wohnung, in der der Pharao als Gott über dem Volk lebte – Die Pharaonen wohnten in Palästen.
+  - ✗ Als Festung, die das Land am Nil vor Feinden schützen sollte – Pyramiden hatten keine Tore und keine Mauern zur Verteidigung.
+  - ✗ Als Tempel, in dem das Volk täglich zu den Göttern betete – Das Volk durfte die Pyramide nicht betreten, Tempel waren etwas anderes.
+- Lösung: Als Grab, das den Körper schützen und den Weg ins Jenseits sichern sollte
+- Erklärung: Der Glaube an das Jenseits erklärt die Pyramiden.
 - Link: [../?via=tutor#religion-pyramide](../?via=tutor#religion-pyramide)
 
 ### Aufgabe religion-beigaben
 
-- Aufgabe: Warum legte man Essen und Schmuck mit ins Grab?
+- Aufgabe: Archäologen finden in einem Grab Brot, Bier und einen Spiegel. Was schließen sie daraus?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Tote sollte im Jenseits alles haben, was er brauchte. – Die Ägypter stellten sich das Jenseits wie das Leben hier vor.
-  - ✗ Die Grabräuber sollten etwas zum Mitnehmen finden. – Grabräuber waren ein Problem. Man wollte sie fernhalten.
-  - ✗ Es war ein Geschenk an die Bauern. – Die Beigaben blieben im Grab.
-- Lösung: Der Tote sollte im Jenseits alles haben, was er brauchte.
-- Erklärung: Grabbeigaben sind eine Quelle. Sie zeigen, woran die Ägypter glaubten.
+  - ✓ Die Ägypter dachten, der Tote braucht diese Dinge im Jenseits. – Grabbeigaben zeigen den Glauben an ein Leben nach dem Tod.
+  - ✗ Der Tote war ein Bauer, der Brot und Bier selbst gemacht hatte. – Brot und Bier waren Beigaben, kein Hinweis auf den Beruf.
+  - ✗ Räuber haben das Grab ausgeräumt und es später wieder gefüllt. – Räuber nehmen Dinge, sie legen keine Dinge hinein.
+  - ✗ Die Götter aßen lieber Brot und Bier als Opfertiere. – Beigaben waren für den Toten bestimmt, nicht für die Götter.
+- Lösung: Die Ägypter dachten, der Tote braucht diese Dinge im Jenseits.
+- Erklärung: Grabbeigaben sind eine Quelle. Aus ihnen kann man auf den Glauben schließen.
 - Link: [../?via=tutor#religion-beigaben](../?via=tutor#religion-beigaben)

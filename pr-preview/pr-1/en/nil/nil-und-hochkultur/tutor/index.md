@@ -83,22 +83,28 @@ This is how the advanced civilisation began: the harvests were big. The farmers 
 
 ### Exercise nil-jahreslauf
 
-- Task: Sennu's father lives through a year on the Nile. Put it in the right order, the first thing first.
-- Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. The Nile rises and floods the fields., 2. The water sinks and leaves mud behind., 3. The farmers sow on the damp ground., 4. The farmers harvest the grain.
-- Explanation: The year begins with the flood. Sowing and harvest follow. Then the Nile rises again.
+- Task: The field of Sennu's father is under water because the Nile has burst its banks. When can he sow, and why?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ When the water has sunk, because then damp mud lies on the ground. – Only after the flood is the ground reachable and fertile.
+  - ✗ Straight away, because the plentiful water makes the seed grow especially fast. – The seed would float away and rot in the water.
+  - ✗ Only after the harvest, because seed grows best on dry ground. – Without the flood the ground would be dry and hard. The seed needs the mud.
+  - ✗ Not at all, because the flood washes the fertile soil away every year. – The flood brings mud and does not take it away.
+- Solution: When the water has sunk, because then damp mud lies on the ground.
+- Explanation: The farmers followed the river: flood, then sowing, then harvest.
 - Link: [../?via=tutor#nil-jahreslauf](../?via=tutor#nil-jahreslauf)
 
 ### Exercise nil-schlamm
 
-- Task: Why did grain grow in Egypt although it almost never rains there?
+- Task: Two villages lie in Egypt: one on the Nile, one twenty kilometres away in the desert. Why does grain grow only at the village on the Nile?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Nile flood brought water and fertile mud onto the fields. – The river supplied the fields with water and substances that plants need to grow.
-  - ✗ In winter it rained a lot. – In Egypt it hardly ever rains all year.
-  - ✗ The desert was fertile by nature. – Almost nothing grows in the desert. Only the strip by the river is green.
-- Solution: The Nile flood brought water and fertile mud onto the fields.
-- Explanation: The Egyptians lived from the Nile. Without the flood there would have been no harvest.
+  - ✓ Only there does water with fertile mud reach the fields. – The river delivers both, water and mud.
+  - ✗ Only there does it rain enough in summer for the grain. – It hardly ever rains anywhere in Egypt.
+  - ✗ Only there is the sun warm enough for the grain. – The sun shines in the desert too, usually even hotter.
+  - ✗ Only there do people already have ploughs for the grain. – Tools alone do not help if water and soil are missing.
+- Solution: Only there does water with fertile mud reach the fields.
+- Explanation: Without the Nile there would be no fields. That is why the villages lay on the river.
 - Link: [../?via=tutor#nil-schlamm](../?via=tutor#nil-schlamm)
 
 ### Exercise nil-karte
@@ -111,20 +117,26 @@ This is how the advanced civilisation began: the harvests were big. The farmers 
 
 ### Exercise nil-regen
 
-- Task: The farmers in Egypt waited for the rain so that their seed would grow.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: False. They waited for the Nile flood. It came almost at the same time every year, and the farmers could prepare for it.
+- Task: The Nile flood fails for several years. What follows from this? Choose all correct answers.
+- Answer format: choose all right answers
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ The fertile mud no longer reaches the fields. – No flood, no new mud.
+  - ✓ The grain becomes scarce and the supplies shrink. – That is why supplies were important.
+  - ✗ The land turns greener because the desert now gets rain. – In Egypt the rain does not come from the river.
+  - ✗ The harvests get bigger because the fields stay dry. – Dry fields bear nothing.
+- Solution: The fertile mud no longer reaches the fields.; The grain becomes scarce and the supplies shrink.
+- Explanation: The whole harvest depended on the flood. If it failed, hunger threatened.
 - Link: [../?via=tutor#nil-regen](../?via=tutor#nil-regen)
 
 ### Exercise nil-folgen
 
-- Task: The Nile flood comes every year. What did people make of it? Choose all correct answers.
+- Task: The Nile flood comes every year, but not equally strong every year. What did people do? Choose all correct answers.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ They stored supplies. – A part of the harvest was stored, also for bad years.
-  - ✓ They built canals for the water. – Canals brought the water to more fields.
-  - ✗ They moved away as soon as the river rose. – They stayed. After all, the flood brought the fertile mud.
-- Solution: They stored supplies.; They built canals for the water.
-- Explanation: Because the flood came regularly, people could plan, store supplies and build canals.
+  - ✓ They stored supplies for bad years. – The surplus of good years helped in bad ones.
+  - ✓ They built canals that kept the water longer. – Canals brought the water to more fields.
+  - ✗ They moved on after the harvest like hunter-gatherers. – The farmers stayed by their fields.
+  - ✗ They left the water unused because the mud does harm. – The mud was the gain of the flood.
+- Solution: They stored supplies for bad years.; They built canals that kept the water longer.
+- Explanation: Because the flood came regularly but not always equally, people planned: supplies and canals.
 - Link: [../?via=tutor#nil-folgen](../?via=tutor#nil-folgen)

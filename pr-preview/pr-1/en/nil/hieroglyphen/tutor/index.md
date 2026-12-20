@@ -113,32 +113,40 @@ Because the stone carries the same text in Greek, people could read hieroglyphs 
 
 ### Exercise hiero-warum
 
-- Task: Why was writing so important for the state of the pharaohs?
+- Task: An official says: “Without writing the pharaoh could not rule the land.” Why is that true?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Officials could record taxes, supplies and laws. – A large state needs lists and orders that can be passed on.
-  - ✗ All children in Egypt went to school. – Only a few learned to write. Mostly they were sons of officials and scribes.
-  - ✗ Writing replaced speech. – People went on speaking. Writing recorded what was spoken.
-- Solution: Officials could record taxes, supplies and laws.
-- Explanation: Writing recorded what the state needed to know and to order.
+  - ✓ Orders and taxes can be written down and passed on to the last village. – Writing carries orders and lists over long distances.
+  - ✗ Through writing the farmers learn how to grow their grain better. – Most farmers could not read at all.
+  - ✗ Only with writing can you worship gods and build temples. – Belief and buildings existed without writing too.
+  - ✗ With writing the pharaoh can visit every village himself. – Writing does not replace a journey, it replaces remembering.
+- Solution: Orders and taxes can be written down and passed on to the last village.
+- Explanation: A large land needs lists and orders that can be passed on and kept.
 - Link: [../?via=tutor#hiero-warum](../?via=tutor#hiero-warum)
 
 ### Exercise hiero-bilder
 
-- Task: Hieroglyphs are only pictures. No sign stands for a sound.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: False. Many signs stand for sounds, like the letters of our script. Others stand for whole words.
+- Task: Three signs stand on a stone: owl, vulture, mouth. What can that mean?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ A name read with the sounds M, A and R. – Many signs stand for sounds, not for the picture.
+  - ✗ Three words: owl, vulture and mouth, in this order. – Only some signs mean the thing they show.
+  - ✗ A saying about three animals that hunt at night. – A mouth is no animal, and the signs are sounds.
+  - ✗ A pattern without meaning, only as decoration for the wall. – Hieroglyphs were writing, not just decoration.
+- Solution: A name read with the sounds M, A and R.
+- Explanation: Hieroglyphs are pictures that often stand for sounds. You read them, you do not just look at them.
 - Link: [../?via=tutor#hiero-bilder](../?via=tutor#hiero-bilder)
 
 ### Exercise hiero-quelle
 
-- Task: The Rosetta Stone was ordered by Egyptian priests. Is it a source or a later account?
-- Answer format: choose one answer
+- Task: Which of these things are sources for life in Egypt? Choose all correct answers.
+- Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ A source, because it comes from the time itself. – A remain from the time of the Egyptians is a source.
-  - ✗ An account, because it was found only in 1799. – The time of the find does not matter. What counts is when the stone was made.
-- Solution: A source, because it comes from the time itself.
+  - ✓ A letter of an official on papyrus, written in the time of the pharaohs. – It comes from the time itself.
+  - ✓ A stone with a decree of the priests, carved in Egypt. – It too is a remain from the time.
+  - ✗ A school-book text about Egypt, written in the year 2026. – It tells about the time later. It is an account.
+  - ✗ A film about the pharaohs, made a few years ago. – A film too is a later account.
+- Solution: A letter of an official on papyrus, written in the time of the pharaohs.; A stone with a decree of the priests, carved in Egypt.
 - Explanation: A source comes from the time you want to know about. An account is made later.
 - Link: [../?via=tutor#hiero-quelle](../?via=tutor#hiero-quelle)
 

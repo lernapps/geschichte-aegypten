@@ -102,14 +102,15 @@ Am Anfang stand die Leitfrage: **Warum entstand ausgerechnet am Nil eine Hochkul
 
 ### Aufgabe leistungen-wirkung
 
-- Aufgabe: Was von den Leistungen der Ägypter wirkt bis heute?
+- Aufgabe: Was haben wir von den Ägyptern bis heute übernommen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Unser Jahr mit 365 Tagen geht auf den ägyptischen Kalender zurück. – Die Römer übernahmen den ägyptischen Kalender und entwickelten ihn weiter.
-  - ✗ Unsere Schulbücher sind noch heute aus Papyrus. – Papier hat den Papyrus längst ersetzt.
-  - ✗ Der Nil überschwemmt jedes Jahr unsere Felder. – Der Nil ist ein Fluss in Ägypten, kein Teil unseres Landes.
-- Lösung: Unser Jahr mit 365 Tagen geht auf den ägyptischen Kalender zurück.
-- Erklärung: Der Kalender zeigt, dass Ideen der Ägypter weitergewirkt haben.
+  - ✓ Ein Sonnenjahr mit zwölf Monaten, das über die Römer zu uns kam. – Die Römer übernahmen es und fügten den Schalttag hinzu.
+  - ✗ Ein Mondjahr mit dreizehn Monaten, das erst die Römer abschafften. – Das ägyptische Jahr richtete sich nach Nil und Sonne.
+  - ✗ Drei Jahreszeiten namens Achet, Peret und Schemu, die wir noch zählen. – Wir kennen vier Jahreszeiten. Die Namen blieben in Ägypten.
+  - ✗ Eine Schrift aus Bildzeichen, die heute jedes Kind in der Schule lernt. – Wir schreiben mit Buchstaben, die über andere Völker kamen.
+- Lösung: Ein Sonnenjahr mit zwölf Monaten, das über die Römer zu uns kam.
+- Erklärung: Der Kalender zeigt, wie Ideen der Ägypter weiterwirkten.
 - Link: [../?via=tutor#leistungen-wirkung](../?via=tutor#leistungen-wirkung)
 
 ### Aufgabe urteil-belege
@@ -118,9 +119,9 @@ Am Anfang stand die Leitfrage: **Warum entstand ausgerechnet am Nil eine Hochkul
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Die Nilflut brachte Wasser und Schlamm für große Ernten. – Ohne große Ernten gäbe es keinen Überschuss.
-  - ✓ Der Überschuss machte Arbeitsteilung möglich. – Schreiber, Beamte und Baumeister brauchten Nahrung, die andere erzeugten.
+  - ✓ Der Überschuss machte Arbeitsteilung möglich. – Schreiber, Beamte und Baumeister brauchten Nahrung von anderen.
   - ✓ Die Flut zwang zu Kalender und Landvermessung. – Aus den Problemen am Fluss wurden Leistungen.
-  - ✗ In Ägypten regnete es viel. – Es regnete fast nie. Das Wasser kam vom Nil.
+  - ✗ Der Nil war lang genug, um die ganze Wüste zu bewässern. – Nur ein schmaler Streifen am Fluss war fruchtbar.
 - Lösung: Die Nilflut brachte Wasser und Schlamm für große Ernten.; Der Überschuss machte Arbeitsteilung möglich.; Die Flut zwang zu Kalender und Landvermessung.
 - Erklärung: Der Nil schuf die Voraussetzung. Die Hochkultur entstand aus der Kette von Ernte, Überschuss, Arbeitsteilung und Staat.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
@@ -130,9 +131,9 @@ Am Anfang stand die Leitfrage: **Warum entstand ausgerechnet am Nil eine Hochkul
 - Aufgabe: Welche Antwort auf die Leitfrage ist am besten begründet?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Nil sicherte große Ernten. Der Überschuss ermöglichte Arbeitsteilung, Schrift und Bauwerke. – Diese Antwort nennt die Ursache und die Folgen.
-  - ✗ Die Ägypter waren klüger als andere Völker. – Dafür gibt es keinen Beleg. Die Landschaft schuf besondere Bedingungen.
-  - ✗ Der Pharao befahl, dass eine Hochkultur entsteht. – Der Staat wuchs über lange Zeit. Er war auch eine Folge der Ernten.
-- Lösung: Der Nil sicherte große Ernten. Der Überschuss ermöglichte Arbeitsteilung, Schrift und Bauwerke.
+  - ✓ Der Nil brachte große Ernten, daraus wuchsen Arbeitsteilung, Schrift und Staat. – Diese Antwort nennt Ursache und Folgen.
+  - ✗ Die Ägypter hatten klügere Herrscher, die Schrift und Staat zuerst erfanden. – Dafür gibt es keinen Beleg. Die Bedingungen am Fluss waren besonders.
+  - ✗ Der Pharao ließ Kanäle graben, und erst danach gab es Ernten und Dörfer. – Dörfer und Ernten waren früher da als der Staat.
+- Lösung: Der Nil brachte große Ernten, daraus wuchsen Arbeitsteilung, Schrift und Staat.
 - Erklärung: Eine gute Antwort nennt Gründe und zeigt, wie sie zusammenhängen.
 - Link: [../?via=tutor#urteil-antwort](../?via=tutor#urteil-antwort)

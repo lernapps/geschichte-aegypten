@@ -91,12 +91,13 @@ The pyramid is a simplified picture of the order of society. It says nothing abo
 
 ### Exercise pyramide-sennu
 
-- Task: Sennu learns to read and write and later keeps lists for the vizier. Which layer of the pyramid will he then belong to?
+- Task: A man writes lists for the vizier, gets his grain from the state and does not work fields himself. Which layer of the pyramid does he belong to?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ To the officials and scribes – Whoever writes and keeps lists works in the administration. That is the layer of the officials and scribes.
-  - ✗ To the farmers – Sennu's father is a farmer. But Sennu becomes a scribe, and that is a job in the administration. Such a rise was rare, and Sennu is invented.
-  - ✗ To the pharaoh – You usually become pharaoh in the family of the king, not by learning.
+  - ✓ To the officials and scribes – Whoever writes and keeps lists works in the administration. Sennu becomes one, but a rise from farmer was rare.
+  - ✗ To the vizier and the high priests – The vizier runs the administration. The man only works for him.
+  - ✗ To the craftspeople and traders – Craftspeople make things. He writes lists.
+  - ✗ To the farmers and workers – Farmers work fields. He does not.
 - Solution: To the officials and scribes
 - Explanation: Scribes were important, because without lists the state could not collect taxes.
 - Link: [../?via=tutor#pyramide-sennu](../?via=tutor#pyramide-sennu)
@@ -106,20 +107,26 @@ The pyramid is a simplified picture of the order of society. It says nothing abo
 - Task: What is true about the farmers in Egypt? Choose all correct statements.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ They formed the widest layer of society. – Most people in Egypt were farmers.
-  - ✓ They handed over a part of the harvest as tax. – The officials collected the taxes for the pharaoh.
-  - ✗ They decided who became pharaoh. – The pharaoh came from the royal family and was not chosen by the farmers.
-  - ✓ They also worked for the pharaoh, for example on buildings. – This service for the state was compulsory.
-- Solution: They formed the widest layer of society.; They handed over a part of the harvest as tax.; They also worked for the pharaoh, for example on buildings.
-- Explanation: The farmers fed the land and did service for the pharaoh. But they had no power over him.
+  - ✓ They were most of the people and therefore stood at the bottom. – The pyramid is widest at the bottom.
+  - ✓ They gave the state a part of their harvest as taxes. – Officials collected the taxes.
+  - ✓ They did service for a time on building temples and tombs. – This service for the state was compulsory.
+  - ✗ They elected the vizier, who spoke in their name. – The pharaoh appointed the vizier, the farmers had no voice.
+  - ✗ They received their land from the pharaoh as a gift and gave nothing back. – The land counted as the pharaoh's, and they paid taxes.
+- Solution: They were most of the people and therefore stood at the bottom.; They gave the state a part of their harvest as taxes.; They did service for a time on building temples and tombs.
+- Explanation: The farmers fed the land and served the pharaoh. They had no power over him.
 - Link: [../?via=tutor#pyramide-bauern](../?via=tutor#pyramide-bauern)
 
 ### Exercise pyramide-sklaven
 
-- Task: The great pyramids were built mostly by slaves.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: False. Farmers did service for the pharaoh, probably when the Nile flood covered the fields. There were slaves, but they were not the majority.
+- Task: Who mostly built the great pyramids?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ Farmers who did service for the pharaoh for a time – Scholars think so, also because workers' settlements have been found.
+  - ✗ Slaves who were carried off from foreign lands – There were slaves, but not as the majority at the building.
+  - ✗ Soldiers whom the pharaoh took prisoner in war – Prisoners of war worked too, but did not build alone.
+  - ✗ Foreign master builders who were paid well for it – The building managers were Egyptians in the service of the pharaoh.
+- Solution: Farmers who did service for the pharaoh for a time
+- Explanation: The pyramid as a picture of society and the pyramid as a building are two different things.
 - Link: [../?via=tutor#pyramide-sklaven](../?via=tutor#pyramide-sklaven)
 
 ### Exercise pyramide-befehl

@@ -83,22 +83,28 @@ So kam es zur Hochkultur: Die Ernten waren groß. Die Bauern hatten mehr Getreid
 
 ### Aufgabe nil-jahreslauf
 
-- Aufgabe: Sennus Vater erlebt ein Jahr am Nil. Bringe es in die richtige Reihenfolge, das Erste zuerst.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Der Nil steigt und überflutet die Felder., 2. Das Wasser sinkt und lässt Schlamm zurück., 3. Die Bauern säen auf dem feuchten Boden., 4. Die Bauern ernten das Getreide.
-- Erklärung: Das Jahr beginnt mit der Flut. Danach folgen Aussaat und Ernte. Dann steigt der Nil wieder.
+- Aufgabe: Das Feld von Sennus Vater steht unter Wasser, weil der Nil über die Ufer getreten ist. Wann kann er säen, und warum?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Wenn das Wasser gesunken ist, denn dann liegt feuchter Schlamm auf dem Boden. – Erst nach der Flut ist der Boden zugänglich und fruchtbar.
+  - ✗ Sofort, denn das viele Wasser lässt die Saat besonders schnell wachsen. – Die Saat würde im Wasser treiben und verfaulen.
+  - ✗ Erst nach der Ernte, denn auf trockenem Boden wächst die Saat am besten. – Ohne die Flut wäre der Boden trocken und hart. Die Saat braucht den Schlamm.
+  - ✗ Gar nicht, denn die Flut spült den fruchtbaren Boden jedes Jahr weg. – Die Flut bringt Schlamm und nimmt ihn nicht weg.
+- Lösung: Wenn das Wasser gesunken ist, denn dann liegt feuchter Schlamm auf dem Boden.
+- Erklärung: Die Bauern richteten sich nach dem Fluss: Flut, dann Aussaat, dann Ernte.
 - Link: [../?via=tutor#nil-jahreslauf](../?via=tutor#nil-jahreslauf)
 
 ### Aufgabe nil-schlamm
 
-- Aufgabe: Warum wuchs in Ägypten Getreide, obwohl es dort fast nie regnet?
+- Aufgabe: Zwei Dörfer liegen in Ägypten: eines am Nil, eines zwanzig Kilometer entfernt in der Wüste. Warum wächst nur beim Dorf am Nil Getreide?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Nilflut brachte Wasser und fruchtbaren Schlamm auf die Felder. – Der Fluss versorgte die Felder mit Wasser und mit Stoffen, von denen Pflanzen wachsen.
-  - ✗ Im Winter regnete es sehr viel. – In Ägypten regnet es das ganze Jahr fast nie.
-  - ✗ Die Wüste war von Natur aus fruchtbar. – In der Wüste wächst fast nichts. Nur der Streifen am Fluss ist grün.
-- Lösung: Die Nilflut brachte Wasser und fruchtbaren Schlamm auf die Felder.
-- Erklärung: Die Ägypter lebten vom Nil. Ohne Flut hätte es keine Ernte gegeben.
+  - ✓ Nur dort kommt Wasser mit fruchtbarem Schlamm auf die Felder. – Der Fluss liefert beides, Wasser und Schlamm.
+  - ✗ Nur dort regnet es im Sommer genug für das Getreide. – In ganz Ägypten regnet es fast nie.
+  - ✗ Nur dort scheint die Sonne warm genug für das Getreide. – Die Sonne scheint auch in der Wüste, meist sogar heißer.
+  - ✗ Nur dort haben die Menschen schon Pflüge für das Getreide. – Werkzeug allein hilft nicht, wenn Wasser und Boden fehlen.
+- Lösung: Nur dort kommt Wasser mit fruchtbarem Schlamm auf die Felder.
+- Erklärung: Ohne den Nil gäbe es keine Felder. Darum lagen die Dörfer am Fluss.
 - Link: [../?via=tutor#nil-schlamm](../?via=tutor#nil-schlamm)
 
 ### Aufgabe nil-karte
@@ -111,20 +117,26 @@ So kam es zur Hochkultur: Die Ernten waren groß. Die Bauern hatten mehr Getreid
 
 ### Aufgabe nil-regen
 
-- Aufgabe: Die Bauern in Ägypten warteten auf den Regen, damit ihre Saat wuchs.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Falsch. Sie warteten auf die Nilflut. Sie kam jedes Jahr fast zur selben Zeit, und die Bauern konnten sich darauf einstellen.
+- Aufgabe: Die Nilflut bleibt mehrere Jahre aus. Was folgt daraus? Wähle alle richtigen Antworten.
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Der fruchtbare Schlamm erreicht die Felder nicht mehr. – Ohne Flut kein neuer Schlamm.
+  - ✓ Das Getreide wird knapp und die Vorräte schrumpfen. – Darum waren Vorräte wichtig.
+  - ✗ Das Land wird grüner, weil die Wüste nun Regen bekommt. – Der Regen kommt in Ägypten nicht vom Fluss.
+  - ✗ Die Ernten werden größer, weil die Felder trocken bleiben. – Trockene Felder tragen nichts.
+- Lösung: Der fruchtbare Schlamm erreicht die Felder nicht mehr.; Das Getreide wird knapp und die Vorräte schrumpfen.
+- Erklärung: Die ganze Ernte hing an der Flut. Fiel sie aus, drohte Hunger.
 - Link: [../?via=tutor#nil-regen](../?via=tutor#nil-regen)
 
 ### Aufgabe nil-folgen
 
-- Aufgabe: Die Nilflut kommt jedes Jahr. Was haben die Menschen daraus gemacht? Wähle alle richtigen Antworten.
+- Aufgabe: Die Nilflut kommt jedes Jahr, aber nicht jedes Jahr gleich stark. Was taten die Menschen? Wähle alle richtigen Antworten.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie legten Vorräte an. – Ein Teil der Ernte wurde gelagert, auch für schlechte Jahre.
-  - ✓ Sie bauten Kanäle für das Wasser. – Kanäle brachten das Wasser auf mehr Felder.
-  - ✗ Sie zogen weg, sobald der Fluss stieg. – Sie blieben. Das Hochwasser brachte ja den fruchtbaren Schlamm.
-- Lösung: Sie legten Vorräte an.; Sie bauten Kanäle für das Wasser.
-- Erklärung: Weil die Flut regelmäßig kam, konnten die Menschen planen, Vorräte anlegen und Kanäle bauen.
+  - ✓ Sie legten Vorräte für schlechte Jahre an. – Der Überschuss guter Jahre half in schlechten.
+  - ✓ Sie bauten Kanäle, die das Wasser länger hielten. – Kanäle brachten das Wasser auf mehr Felder.
+  - ✗ Sie zogen nach der Ernte weiter wie Jäger und Sammler. – Die Bauern blieben bei ihren Feldern.
+  - ✗ Sie ließen das Wasser ungenutzt, weil der Schlamm schadet. – Der Schlamm war ja der Gewinn der Flut.
+- Lösung: Sie legten Vorräte für schlechte Jahre an.; Sie bauten Kanäle, die das Wasser länger hielten.
+- Erklärung: Weil die Flut regelmäßig, aber nicht immer gleich kam, planten die Menschen: Vorräte und Kanäle.
 - Link: [../?via=tutor#nil-folgen](../?via=tutor#nil-folgen)

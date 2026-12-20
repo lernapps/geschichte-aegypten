@@ -113,32 +113,40 @@ Weil der Stein denselben Text auf Griechisch trägt, konnte man die Hieroglyphen
 
 ### Aufgabe hiero-warum
 
-- Aufgabe: Warum war die Schrift für den Staat der Pharaonen so wichtig?
+- Aufgabe: Ein Beamter sagt: „Ohne Schrift könnte der Pharao das Land nicht regieren.“ Warum stimmt das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Beamte konnten Abgaben, Vorräte und Gesetze festhalten. – Ein großer Staat braucht Listen und Befehle, die man weitergeben kann.
-  - ✗ Alle Kinder in Ägypten gingen zur Schule. – Nur wenige lernten schreiben. Meist waren es Söhne von Beamten und Schreibern.
-  - ✗ Die Schrift ersetzte die Sprache. – Die Menschen sprachen weiter. Die Schrift hielt das Gesprochene fest.
-- Lösung: Beamte konnten Abgaben, Vorräte und Gesetze festhalten.
-- Erklärung: Die Schrift hielt fest, was der Staat wissen und befehlen musste.
+  - ✓ Befehle und Abgaben lassen sich aufschreiben und bis ins letzte Dorf weitergeben. – Schrift trägt Befehle und Listen über weite Strecken.
+  - ✗ Die Bauern lernen durch die Schrift, wie sie ihr Getreide besser anbauen. – Die meisten Bauern konnten gar nicht lesen.
+  - ✗ Nur mit Schrift kann man Götter anbeten und Tempel bauen. – Glaube und Bauwerke gab es auch ohne Schrift.
+  - ✗ Mit Schrift kann der Pharao jedes Dorf selbst besuchen. – Schrift ersetzt keine Reise, sie ersetzt das Merken.
+- Lösung: Befehle und Abgaben lassen sich aufschreiben und bis ins letzte Dorf weitergeben.
+- Erklärung: Ein großes Land braucht Listen und Befehle, die man weitergeben und aufbewahren kann.
 - Link: [../?via=tutor#hiero-warum](../?via=tutor#hiero-warum)
 
 ### Aufgabe hiero-bilder
 
-- Aufgabe: Hieroglyphen sind nur Bilder. Kein Zeichen steht für einen Laut.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Falsch. Viele Zeichen stehen für Laute, wie die Buchstaben unserer Schrift. Andere stehen für ganze Wörter.
+- Aufgabe: Auf einem Stein stehen drei Zeichen: Eule, Geier, Mund. Was kann das bedeuten?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Ein Name, der mit den Lauten M, A und R gelesen wird. – Viele Zeichen stehen für Laute, nicht für das Bild.
+  - ✗ Drei Wörter: Eule, Geier und Mund, in dieser Reihe. – Nur manche Zeichen meinen das Ding, das sie zeigen.
+  - ✗ Ein Spruch über drei Tiere, die in der Nacht jagen. – Ein Mund ist kein Tier, und die Zeichen sind Laute.
+  - ✗ Ein Muster ohne Bedeutung, nur als Schmuck für die Wand. – Hieroglyphen waren Schrift, nicht nur Schmuck.
+- Lösung: Ein Name, der mit den Lauten M, A und R gelesen wird.
+- Erklärung: Hieroglyphen sind Bilder, die oft für Laute stehen. Man liest sie, man sieht sie nicht nur an.
 - Link: [../?via=tutor#hiero-bilder](../?via=tutor#hiero-bilder)
 
 ### Aufgabe hiero-quelle
 
-- Aufgabe: Der Stein von Rosette wurde von ägyptischen Priestern in Auftrag gegeben. Ist er eine Quelle oder eine spätere Darstellung?
-- Antwortformat: eine Antwort wählen
+- Aufgabe: Welche dieser Dinge sind Quellen für das Leben in Ägypten? Wähle alle richtigen Antworten.
+- Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Eine Quelle, denn er stammt aus der Zeit selbst. – Ein Überrest aus der Zeit der Ägypter ist eine Quelle.
-  - ✗ Eine Darstellung, denn man fand ihn erst 1799. – Der Fundzeitpunkt ändert nichts. Entscheidend ist, wann der Stein entstand.
-- Lösung: Eine Quelle, denn er stammt aus der Zeit selbst.
+  - ✓ Ein Brief eines Beamten auf Papyrus, geschrieben zur Zeit der Pharaonen. – Er stammt aus der Zeit selbst.
+  - ✓ Ein Stein mit einem Beschluss der Priester, in Ägypten gemeißelt. – Auch er ist ein Überrest aus der Zeit.
+  - ✗ Ein Schulbuchtext über Ägypten, geschrieben im Jahr 2026. – Er erzählt später über die Zeit. Er ist eine Darstellung.
+  - ✗ Ein Film über die Pharaonen, gedreht vor wenigen Jahren. – Auch ein Film ist eine spätere Darstellung.
+- Lösung: Ein Brief eines Beamten auf Papyrus, geschrieben zur Zeit der Pharaonen.; Ein Stein mit einem Beschluss der Priester, in Ägypten gemeißelt.
 - Erklärung: Eine Quelle stammt aus der Zeit, über die man etwas wissen will. Eine Darstellung entsteht später.
 - Link: [../?via=tutor#hiero-quelle](../?via=tutor#hiero-quelle)
 

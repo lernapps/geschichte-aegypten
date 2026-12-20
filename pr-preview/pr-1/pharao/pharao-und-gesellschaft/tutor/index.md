@@ -91,12 +91,13 @@ Die Pyramide ist ein vereinfachtes Bild für die Ordnung der Gesellschaft. Sie s
 
 ### Aufgabe pyramide-sennu
 
-- Aufgabe: Sennu lernt lesen und schreiben und führt später Listen für den Wesir. Zu welcher Stufe der Pyramide wird er dann gehören?
+- Aufgabe: Ein Mann schreibt Listen für den Wesir, bekommt sein Getreide vom Staat und bestellt selbst keine Felder. Zu welcher Stufe der Pyramide gehört er?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Zu den Beamten und Schreibern – Wer schreibt und Listen führt, arbeitet in der Verwaltung. Das ist die Stufe der Beamten und Schreiber.
-  - ✗ Zu den Bauern – Sennus Vater ist Bauer. Sennu wird aber Schreiber, und das ist ein Beruf in der Verwaltung. Ein solcher Aufstieg war selten, und Sennu ist erfunden.
-  - ✗ Zum Pharao – Pharao wird man meist in der Familie des Königs, nicht durch Lernen.
+  - ✓ Zu den Beamten und Schreibern – Wer schreibt und Listen führt, arbeitet in der Verwaltung. Sennu wird so einer, aber ein Aufstieg vom Bauern war selten.
+  - ✗ Zu Wesir und Oberpriestern – Der Wesir leitet die Verwaltung. Der Mann arbeitet ihm nur zu.
+  - ✗ Zu den Handwerkern und Händlern – Handwerker stellen Dinge her. Er schreibt Listen.
+  - ✗ Zu den Bauern und Arbeitern – Bauern bestellen Felder. Er tut das nicht.
 - Lösung: Zu den Beamten und Schreibern
 - Erklärung: Schreiber waren wichtig, denn ohne Listen konnte der Staat keine Abgaben einsammeln.
 - Link: [../?via=tutor#pyramide-sennu](../?via=tutor#pyramide-sennu)
@@ -106,20 +107,26 @@ Die Pyramide ist ein vereinfachtes Bild für die Ordnung der Gesellschaft. Sie s
 - Aufgabe: Was stimmt über die Bauern in Ägypten? Wähle alle richtigen Aussagen.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie bildeten die breiteste Stufe der Gesellschaft. – Die meisten Menschen in Ägypten waren Bauern.
-  - ✓ Sie gaben einen Teil der Ernte als Abgabe ab. – Die Beamten sammelten die Abgaben für den Pharao ein.
-  - ✗ Sie bestimmten, wer Pharao wird. – Der Pharao wurde aus der Königsfamilie bestimmt, nicht von den Bauern.
-  - ✓ Sie arbeiteten auch für den Pharao, zum Beispiel an Bauwerken. – Dieser Dienst für den Staat war Pflicht.
-- Lösung: Sie bildeten die breiteste Stufe der Gesellschaft.; Sie gaben einen Teil der Ernte als Abgabe ab.; Sie arbeiteten auch für den Pharao, zum Beispiel an Bauwerken.
-- Erklärung: Die Bauern ernährten das Land und leisteten Dienst für den Pharao. Sie hatten aber keine Macht über ihn.
+  - ✓ Sie waren die meisten Menschen und standen darum unten. – Die Pyramide ist unten am breitesten.
+  - ✓ Sie gaben dem Staat einen Teil ihrer Ernte als Abgaben. – Beamte sammelten die Abgaben ein.
+  - ✓ Sie leisteten zeitweise Dienst am Bau von Tempeln und Gräbern. – Dieser Dienst für den Staat war Pflicht.
+  - ✗ Sie wählten den Wesir, der in ihrem Namen sprach. – Der Pharao ernannte den Wesir, die Bauern hatten keine Stimme.
+  - ✗ Sie bekamen ihr Land vom Pharao geschenkt und gaben nichts ab. – Das Land galt als das des Pharaos, und sie gaben Abgaben.
+- Lösung: Sie waren die meisten Menschen und standen darum unten.; Sie gaben dem Staat einen Teil ihrer Ernte als Abgaben.; Sie leisteten zeitweise Dienst am Bau von Tempeln und Gräbern.
+- Erklärung: Die Bauern ernährten das Land und dienten dem Pharao. Macht über ihn hatten sie nicht.
 - Link: [../?via=tutor#pyramide-bauern](../?via=tutor#pyramide-bauern)
 
 ### Aufgabe pyramide-sklaven
 
-- Aufgabe: Die großen Pyramiden wurden vor allem von Sklaven gebaut.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Falsch. Bauern leisteten Dienst für den Pharao, vermutlich in der Zeit der Nilflut, wenn die Felder unter Wasser standen. Sklaven gab es, aber nicht als Mehrheit.
+- Aufgabe: Wer baute vor allem die großen Pyramiden?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Bauern, die zeitweise Dienst für den Pharao leisteten – Forscher nehmen das an, auch weil man Arbeitersiedlungen fand.
+  - ✗ Sklaven, die aus fremden Ländern verschleppt wurden – Es gab Sklaven, aber nicht als Mehrheit am Bau.
+  - ✗ Soldaten, die der Pharao im Krieg gefangen nahm – Kriegsgefangene arbeiteten auch, bauten aber nicht allein.
+  - ✗ Fremde Baumeister, die dafür gut bezahlt wurden – Die Bauleiter waren Ägypter im Dienst des Pharaos.
+- Lösung: Bauern, die zeitweise Dienst für den Pharao leisteten
+- Erklärung: Die Pyramide als Bild der Gesellschaft und die Pyramide als Bauwerk sind zwei verschiedene Dinge.
 - Link: [../?via=tutor#pyramide-sklaven](../?via=tutor#pyramide-sklaven)
 
 ### Aufgabe pyramide-befehl

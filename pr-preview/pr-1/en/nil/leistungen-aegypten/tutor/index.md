@@ -102,14 +102,15 @@ At the start stood the key question: **Why did an advanced civilisation grow up 
 
 ### Exercise leistungen-wirkung
 
-- Task: Which of the achievements of the Egyptians still matters today?
+- Task: What have we taken over from the Egyptians up to today?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Our year of 365 days goes back to the Egyptian calendar. – The Romans took over the Egyptian calendar and developed it further.
-  - ✗ Our school books are still made of papyrus today. – Paper replaced papyrus long ago.
-  - ✗ The Nile floods our fields every year. – The Nile is a river in Egypt, not part of our country.
-- Solution: Our year of 365 days goes back to the Egyptian calendar.
-- Explanation: The calendar shows that ideas of the Egyptians lived on.
+  - ✓ A solar year of twelve months that reached us by way of the Romans. – The Romans took it over and added the leap day.
+  - ✗ A lunar year of thirteen months that only the Romans abolished. – The Egyptian year followed the Nile and the sun.
+  - ✗ Three seasons called Akhet, Peret and Shemu that we still count. – We know four seasons. The names stayed in Egypt.
+  - ✗ A script of picture signs that every child learns in school today. – We write with letters that reached us by way of other peoples.
+- Solution: A solar year of twelve months that reached us by way of the Romans.
+- Explanation: The calendar shows how ideas of the Egyptians lived on.
 - Link: [../?via=tutor#leistungen-wirkung](../?via=tutor#leistungen-wirkung)
 
 ### Exercise urteil-belege
@@ -118,10 +119,10 @@ At the start stood the key question: **Why did an advanced civilisation grow up 
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ The Nile flood brought water and mud for big harvests. – Without big harvests there would be no surplus.
-  - ✓ The surplus made division of labour possible. – Scribes, officials and builders needed food that others produced.
-  - ✓ The flood forced people to invent a calendar and land surveying. – The problems by the river turned into achievements.
-  - ✗ It rained a lot in Egypt. – It hardly ever rained. The water came from the Nile.
-- Solution: The Nile flood brought water and mud for big harvests.; The surplus made division of labour possible.; The flood forced people to invent a calendar and land surveying.
+  - ✓ The surplus made division of labour possible. – Scribes, officials and builders needed food from others.
+  - ✓ The flood forced the people to create a calendar and land surveying. – The problems by the river turned into achievements.
+  - ✗ The Nile was long enough to water the whole desert. – Only a narrow strip along the river was fertile.
+- Solution: The Nile flood brought water and mud for big harvests.; The surplus made division of labour possible.; The flood forced the people to create a calendar and land surveying.
 - Explanation: The Nile made it possible. The advanced civilisation arose from the chain of harvest, surplus, division of labour and state.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
 
@@ -130,9 +131,9 @@ At the start stood the key question: **Why did an advanced civilisation grow up 
 - Task: Which answer to the key question is best supported?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Nile secured big harvests. The surplus made division of labour, writing and great buildings possible. – This answer names the cause and the consequences.
-  - ✗ The Egyptians were cleverer than other peoples. – There is no evidence for this. The landscape created special conditions.
-  - ✗ The pharaoh ordered that an advanced civilisation arise. – The state grew over a long time. It was also a result of the harvests.
-- Solution: The Nile secured big harvests. The surplus made division of labour, writing and great buildings possible.
+  - ✓ The Nile brought big harvests, from which division of labour, writing and state grew. – This answer names the cause and the consequences.
+  - ✗ The Egyptians had cleverer rulers who invented writing and state first. – There is no evidence for this. The conditions by the river were special.
+  - ✗ The pharaoh had canals dug, and only after that were there harvests and villages. – Villages and harvests were there before the state.
+- Solution: The Nile brought big harvests, from which division of labour, writing and state grew.
 - Explanation: A good answer gives reasons and shows how they are connected.
 - Link: [../?via=tutor#urteil-antwort](../?via=tutor#urteil-antwort)

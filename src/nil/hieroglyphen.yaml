@@ -155,74 +155,111 @@ blocks:
       - type: single-choice
         id: hiero-warum
         text:
-          de: Warum war die Schrift für den Staat der Pharaonen so wichtig?
-          en: Why was writing so important for the state of the pharaohs?
+          de: "Ein Beamter sagt: „Ohne Schrift könnte der Pharao das Land nicht regieren.“ Warum stimmt das?"
+          en: "An official says: “Without writing the pharaoh could not rule the land.” Why is that true?"
         options:
           - text:
-              {
-                de: "Beamte konnten Abgaben, Vorräte und Gesetze festhalten.",
-                en: "Officials could record taxes, supplies and laws.",
-              }
+              de: Befehle und Abgaben lassen sich aufschreiben und bis ins letzte Dorf weitergeben.
+              en: Orders and taxes can be written down and passed on to the last village.
             correct: true
             info:
-              {
-                de: "Ein großer Staat braucht Listen und Befehle, die man weitergeben kann.",
-                en: "A large state needs lists and orders that can be passed on.",
-              }
-          - text: { de: "Alle Kinder in Ägypten gingen zur Schule.", en: "All children in Egypt went to school." }
+              de: Schrift trägt Befehle und Listen über weite Strecken.
+              en: Writing carries orders and lists over long distances.
+          - text:
+              de: Die Bauern lernen durch die Schrift, wie sie ihr Getreide besser anbauen.
+              en: Through writing the farmers learn how to grow their grain better.
             correct: false
             info:
-              {
-                de: "Nur wenige lernten schreiben. Meist waren es Söhne von Beamten und Schreibern.",
-                en: "Only a few learned to write. Mostly they were sons of officials and scribes.",
-              }
-          - text: { de: "Die Schrift ersetzte die Sprache.", en: "Writing replaced speech." }
+              de: Die meisten Bauern konnten gar nicht lesen.
+              en: Most farmers could not read at all.
+          - text:
+              de: Nur mit Schrift kann man Götter anbeten und Tempel bauen.
+              en: Only with writing can you worship gods and build temples.
             correct: false
             info:
-              {
-                de: "Die Menschen sprachen weiter. Die Schrift hielt das Gesprochene fest.",
-                en: "People went on speaking. Writing recorded what was spoken.",
-              }
+              de: Glaube und Bauwerke gab es auch ohne Schrift.
+              en: Belief and buildings existed without writing too.
+          - text:
+              de: Mit Schrift kann der Pharao jedes Dorf selbst besuchen.
+              en: With writing the pharaoh can visit every village himself.
+            correct: false
+            info:
+              de: Schrift ersetzt keine Reise, sie ersetzt das Merken.
+              en: Writing does not replace a journey, it replaces remembering.
         explanation:
-          de: Die Schrift hielt fest, was der Staat wissen und befehlen musste.
-          en: Writing recorded what the state needed to know and to order.
-      - type: true-false
+          de: Ein großes Land braucht Listen und Befehle, die man weitergeben und aufbewahren kann.
+          en: A large land needs lists and orders that can be passed on and kept.
+      - type: single-choice
         id: hiero-bilder
         text:
-          de: "Hieroglyphen sind nur Bilder. Kein Zeichen steht für einen Laut."
-          en: "Hieroglyphs are only pictures. No sign stands for a sound."
-        answer: false
-        explanation:
-          de: Falsch. Viele Zeichen stehen für Laute, wie die Buchstaben unserer Schrift. Andere stehen für ganze Wörter.
-          en: False. Many signs stand for sounds, like the letters of our script. Others stand for whole words.
-      - type: single-choice
-        id: hiero-quelle
-        text:
-          de: Der Stein von Rosette wurde von ägyptischen Priestern in Auftrag gegeben. Ist er eine Quelle oder eine spätere Darstellung?
-          en: The Rosetta Stone was ordered by Egyptian priests. Is it a source or a later account?
+          de: "Auf einem Stein stehen drei Zeichen: Eule, Geier, Mund. Was kann das bedeuten?"
+          en: "Three signs stand on a stone: owl, vulture, mouth. What can that mean?"
         options:
           - text:
-              {
-                de: "Eine Quelle, denn er stammt aus der Zeit selbst.",
-                en: "A source, because it comes from the time itself.",
-              }
+              de: Ein Name, der mit den Lauten M, A und R gelesen wird.
+              en: A name read with the sounds M, A and R.
             correct: true
             info:
-              {
-                de: "Ein Überrest aus der Zeit der Ägypter ist eine Quelle.",
-                en: "A remain from the time of the Egyptians is a source.",
-              }
+              de: Viele Zeichen stehen für Laute, nicht für das Bild.
+              en: Many signs stand for sounds, not for the picture.
           - text:
-              {
-                de: "Eine Darstellung, denn man fand ihn erst 1799.",
-                en: "An account, because it was found only in 1799.",
-              }
+              de: "Drei Wörter: Eule, Geier und Mund, in dieser Reihe."
+              en: "Three words: owl, vulture and mouth, in this order."
             correct: false
             info:
-              {
-                de: "Der Fundzeitpunkt ändert nichts. Entscheidend ist, wann der Stein entstand.",
-                en: "The time of the find does not matter. What counts is when the stone was made.",
-              }
+              de: Nur manche Zeichen meinen das Ding, das sie zeigen.
+              en: Only some signs mean the thing they show.
+          - text:
+              de: Ein Spruch über drei Tiere, die in der Nacht jagen.
+              en: A saying about three animals that hunt at night.
+            correct: false
+            info:
+              de: Ein Mund ist kein Tier, und die Zeichen sind Laute.
+              en: A mouth is no animal, and the signs are sounds.
+          - text:
+              de: Ein Muster ohne Bedeutung, nur als Schmuck für die Wand.
+              en: A pattern without meaning, only as decoration for the wall.
+            correct: false
+            info:
+              de: Hieroglyphen waren Schrift, nicht nur Schmuck.
+              en: Hieroglyphs were writing, not just decoration.
+        explanation:
+          de: Hieroglyphen sind Bilder, die oft für Laute stehen. Man liest sie, man sieht sie nicht nur an.
+          en: Hieroglyphs are pictures that often stand for sounds. You read them, you do not just look at them.
+      - type: multiple-choice
+        id: hiero-quelle
+        text:
+          de: Welche dieser Dinge sind Quellen für das Leben in Ägypten? Wähle alle richtigen Antworten.
+          en: Which of these things are sources for life in Egypt? Choose all correct answers.
+        options:
+          - text:
+              de: Ein Brief eines Beamten auf Papyrus, geschrieben zur Zeit der Pharaonen.
+              en: A letter of an official on papyrus, written in the time of the pharaohs.
+            correct: true
+            info:
+              de: Er stammt aus der Zeit selbst.
+              en: It comes from the time itself.
+          - text:
+              de: Ein Stein mit einem Beschluss der Priester, in Ägypten gemeißelt.
+              en: A stone with a decree of the priests, carved in Egypt.
+            correct: true
+            info:
+              de: Auch er ist ein Überrest aus der Zeit.
+              en: It too is a remain from the time.
+          - text:
+              de: Ein Schulbuchtext über Ägypten, geschrieben im Jahr 2026.
+              en: A school-book text about Egypt, written in the year 2026.
+            correct: false
+            info:
+              de: Er erzählt später über die Zeit. Er ist eine Darstellung.
+              en: It tells about the time later. It is an account.
+          - text:
+              de: Ein Film über die Pharaonen, gedreht vor wenigen Jahren.
+              en: A film about the pharaohs, made a few years ago.
+            correct: false
+            info:
+              de: Auch ein Film ist eine spätere Darstellung.
+              en: A film too is a later account.
         explanation:
           de: Eine Quelle stammt aus der Zeit, über die man etwas wissen will. Eine Darstellung entsteht später.
           en: A source comes from the time you want to know about. An account is made later.

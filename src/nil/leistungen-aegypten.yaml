@@ -131,37 +131,40 @@ blocks:
       - type: single-choice
         id: leistungen-wirkung
         text:
-          de: Was von den Leistungen der Ägypter wirkt bis heute?
-          en: Which of the achievements of the Egyptians still matters today?
+          de: Was haben wir von den Ägyptern bis heute übernommen?
+          en: What have we taken over from the Egyptians up to today?
         options:
           - text:
-              {
-                de: "Unser Jahr mit 365 Tagen geht auf den ägyptischen Kalender zurück.",
-                en: "Our year of 365 days goes back to the Egyptian calendar.",
-              }
+              de: Ein Sonnenjahr mit zwölf Monaten, das über die Römer zu uns kam.
+              en: A solar year of twelve months that reached us by way of the Romans.
             correct: true
             info:
-              {
-                de: "Die Römer übernahmen den ägyptischen Kalender und entwickelten ihn weiter.",
-                en: "The Romans took over the Egyptian calendar and developed it further.",
-              }
+              de: Die Römer übernahmen es und fügten den Schalttag hinzu.
+              en: The Romans took it over and added the leap day.
           - text:
-              {
-                de: "Unsere Schulbücher sind noch heute aus Papyrus.",
-                en: "Our school books are still made of papyrus today.",
-              }
-            correct: false
-            info: { de: "Papier hat den Papyrus längst ersetzt.", en: "Paper replaced papyrus long ago." }
-          - text: { de: "Der Nil überschwemmt jedes Jahr unsere Felder.", en: "The Nile floods our fields every year." }
+              de: Ein Mondjahr mit dreizehn Monaten, das erst die Römer abschafften.
+              en: A lunar year of thirteen months that only the Romans abolished.
             correct: false
             info:
-              {
-                de: "Der Nil ist ein Fluss in Ägypten, kein Teil unseres Landes.",
-                en: "The Nile is a river in Egypt, not part of our country.",
-              }
+              de: Das ägyptische Jahr richtete sich nach Nil und Sonne.
+              en: The Egyptian year followed the Nile and the sun.
+          - text:
+              de: Drei Jahreszeiten namens Achet, Peret und Schemu, die wir noch zählen.
+              en: Three seasons called Akhet, Peret and Shemu that we still count.
+            correct: false
+            info:
+              de: Wir kennen vier Jahreszeiten. Die Namen blieben in Ägypten.
+              en: We know four seasons. The names stayed in Egypt.
+          - text:
+              de: Eine Schrift aus Bildzeichen, die heute jedes Kind in der Schule lernt.
+              en: A script of picture signs that every child learns in school today.
+            correct: false
+            info:
+              de: Wir schreiben mit Buchstaben, die über andere Völker kamen.
+              en: We write with letters that reached us by way of other peoples.
         explanation:
-          de: Der Kalender zeigt, dass Ideen der Ägypter weitergewirkt haben.
-          en: The calendar shows that ideas of the Egyptians lived on.
+          de: Der Kalender zeigt, wie Ideen der Ägypter weiterwirkten.
+          en: The calendar shows how ideas of the Egyptians lived on.
   - type: section
     id: rueckblick
     title:
@@ -181,45 +184,33 @@ blocks:
           en: What speaks for the Nile making the advanced civilisation possible? Choose all reasons.
         options:
           - text:
-              {
-                de: "Die Nilflut brachte Wasser und Schlamm für große Ernten.",
-                en: "The Nile flood brought water and mud for big harvests.",
-              }
+              de: Die Nilflut brachte Wasser und Schlamm für große Ernten.
+              en: The Nile flood brought water and mud for big harvests.
             correct: true
             info:
-              {
-                de: "Ohne große Ernten gäbe es keinen Überschuss.",
-                en: "Without big harvests there would be no surplus.",
-              }
+              de: Ohne große Ernten gäbe es keinen Überschuss.
+              en: Without big harvests there would be no surplus.
           - text:
-              {
-                de: "Der Überschuss machte Arbeitsteilung möglich.",
-                en: "The surplus made division of labour possible.",
-              }
+              de: Der Überschuss machte Arbeitsteilung möglich.
+              en: The surplus made division of labour possible.
             correct: true
             info:
-              {
-                de: "Schreiber, Beamte und Baumeister brauchten Nahrung, die andere erzeugten.",
-                en: "Scribes, officials and builders needed food that others produced.",
-              }
+              de: Schreiber, Beamte und Baumeister brauchten Nahrung von anderen.
+              en: Scribes, officials and builders needed food from others.
           - text:
-              {
-                de: "Die Flut zwang zu Kalender und Landvermessung.",
-                en: "The flood forced people to invent a calendar and land surveying.",
-              }
+              de: Die Flut zwang zu Kalender und Landvermessung.
+              en: The flood forced the people to create a calendar and land surveying.
             correct: true
             info:
-              {
-                de: "Aus den Problemen am Fluss wurden Leistungen.",
-                en: "The problems by the river turned into achievements.",
-              }
-          - text: { de: "In Ägypten regnete es viel.", en: "It rained a lot in Egypt." }
+              de: Aus den Problemen am Fluss wurden Leistungen.
+              en: The problems by the river turned into achievements.
+          - text:
+              de: Der Nil war lang genug, um die ganze Wüste zu bewässern.
+              en: The Nile was long enough to water the whole desert.
             correct: false
             info:
-              {
-                de: "Es regnete fast nie. Das Wasser kam vom Nil.",
-                en: "It hardly ever rained. The water came from the Nile.",
-              }
+              de: Nur ein schmaler Streifen am Fluss war fruchtbar.
+              en: Only a narrow strip along the river was fertile.
         explanation:
           de: Der Nil schuf die Voraussetzung. Die Hochkultur entstand aus der Kette von Ernte, Überschuss, Arbeitsteilung und Staat.
           en: The Nile made it possible. The advanced civilisation arose from the chain of harvest, surplus, division of labour and state.
@@ -230,38 +221,26 @@ blocks:
           en: Which answer to the key question is best supported?
         options:
           - text:
-              {
-                de: "Der Nil sicherte große Ernten. Der Überschuss ermöglichte Arbeitsteilung, Schrift und Bauwerke.",
-                en: "The Nile secured big harvests. The surplus made division of labour, writing and great buildings possible.",
-              }
+              de: Der Nil brachte große Ernten, daraus wuchsen Arbeitsteilung, Schrift und Staat.
+              en: The Nile brought big harvests, from which division of labour, writing and state grew.
             correct: true
             info:
-              {
-                de: "Diese Antwort nennt die Ursache und die Folgen.",
-                en: "This answer names the cause and the consequences.",
-              }
+              de: Diese Antwort nennt Ursache und Folgen.
+              en: This answer names the cause and the consequences.
           - text:
-              {
-                de: "Die Ägypter waren klüger als andere Völker.",
-                en: "The Egyptians were cleverer than other peoples.",
-              }
+              de: Die Ägypter hatten klügere Herrscher, die Schrift und Staat zuerst erfanden.
+              en: The Egyptians had cleverer rulers who invented writing and state first.
             correct: false
             info:
-              {
-                de: "Dafür gibt es keinen Beleg. Die Landschaft schuf besondere Bedingungen.",
-                en: "There is no evidence for this. The landscape created special conditions.",
-              }
+              de: Dafür gibt es keinen Beleg. Die Bedingungen am Fluss waren besonders.
+              en: There is no evidence for this. The conditions by the river were special.
           - text:
-              {
-                de: "Der Pharao befahl, dass eine Hochkultur entsteht.",
-                en: "The pharaoh ordered that an advanced civilisation arise.",
-              }
+              de: Der Pharao ließ Kanäle graben, und erst danach gab es Ernten und Dörfer.
+              en: The pharaoh had canals dug, and only after that were there harvests and villages.
             correct: false
             info:
-              {
-                de: "Der Staat wuchs über lange Zeit. Er war auch eine Folge der Ernten.",
-                en: "The state grew over a long time. It was also a result of the harvests.",
-              }
+              de: Dörfer und Ernten waren früher da als der Staat.
+              en: Villages and harvests were there before the state.
         explanation:
           de: Eine gute Antwort nennt Gründe und zeigt, wie sie zusammenhängen.
           en: A good answer gives reasons and shows how they are connected.

@@ -139,26 +139,51 @@ blocks:
       - type: multiple-choice
         id: religion-quelle
         text:
-          de: Was zeigt das Bild aus dem Totenbuch? Wähle alle richtigen Aussagen.
-          en: What does the picture from the Book of the Dead show? Choose all correct statements.
+          de: Welche Schlüsse darf man aus diesem Bild ziehen? Wähle alle richtigen Antworten.
+          en: Which conclusions may you draw from this picture? Choose all correct answers.
+        material:
+          - type: figure
+            image: images/totengericht-hunefer.jpg
+            alt:
+              de: Ein bemalter Papyrus. Links geht ein Mann in einem weißen Kleid hinter einer falkenköpfigen Gestalt. Rechts sitzt in einem Schrein ein grünhäutiger Gott mit weißer Krone, hinter ihm stehen zwei Göttinnen.
+              en: A painted papyrus. On the left a man in a white robe walks behind a falcon-headed figure. On the right, in a shrine, sits a green-skinned god with a white crown, with two goddesses standing behind him.
+            caption:
+              de: Szene aus dem Totenbuch des Hunefer.
+              en: Scene from the Book of the Dead of Hunefer.
+            source: https://commons.wikimedia.org/wiki/File:The_judgement_of_the_dead_in_the_presence_of_Osiris_(crop2).jpg
+            author:
+              de: Hunefer, Totenbuch im British Museum (EA 9901), Ausschnitt
+              en: Hunefer, Book of the Dead in the British Museum (EA 9901), detail
+            licence: gemeinfrei
         options:
           - text:
-              {
-                de: "Die Ägypter glaubten an ein Leben nach dem Tod.",
-                en: "The Egyptians believed in a life after death.",
-              }
+              de: Die Ägypter dachten sich manche Götter mit Tierköpfen.
+              en: The Egyptians imagined some gods with animal heads.
             correct: true
             info:
-              {
-                de: "Der Tote steht vor dem Gott des Jenseits.",
-                en: "The dead man stands before the god of the afterlife.",
-              }
-          - text: { de: "Ein Gott führt den Toten zu Osiris.", en: "A god leads the dead man to Osiris." }
+              de: Die Gestalt mit dem Falkenkopf ist ein Gott.
+              en: The figure with the falcon head is a god.
+          - text:
+              de: Ein Toter wird nach dem Tod vor einen Gott geführt.
+              en: A dead person is led before a god after death.
             correct: true
-            info: { de: "Der Gott Horus führt den Toten.", en: "The god Horus leads the dead man." }
-          - text: { de: "Die Ägypter hatten nur einen einzigen Gott.", en: "The Egyptians had only one god." }
+            info:
+              de: Der Mann in Weiß steht vor dem Gott im Schrein.
+              en: The man in white stands before the god in the shrine.
+          - text:
+              de: Die Ägypter dachten, dass Tote im Grab nur ohne Träume schlafen.
+              en: The Egyptians thought the dead only sleep in the tomb without dreams.
             correct: false
-            info: { de: "Auf dem Bild sind mehrere Götter zu sehen.", en: "Several gods can be seen in the picture." }
+            info:
+              de: Das Bild zeigt ein Weiterleben und Prüfen, kein Schlafen.
+              en: The picture shows living on and being judged, not sleeping.
+          - text:
+              de: Das Bild zeigt eine Szene aus dem Alltag am Hof des Pharaos.
+              en: The picture shows an everyday scene at the court of the pharaoh.
+            correct: false
+            info:
+              de: Die Gestalten sind Götter, und die Schrift ist ein Spruch.
+              en: The figures are gods, and the writing is a spell.
         explanation:
           de: Das Bild ist eine Quelle für den Jenseitsglauben der Ägypter.
           en: The picture is a source for the Egyptians' belief in the afterlife.
@@ -177,7 +202,7 @@ blocks:
           - { left: { de: "Osiris", en: "Osiris" }, right: { de: "Herr der Toten", en: "Lord of the dead" } }
           - { left: { de: "Horus", en: "Horus" }, right: { de: "Schützer des Königs", en: "Protector of the king" } }
         distractors:
-          - { de: "Gott des Handels", en: "God of trade" }
+          - { de: "Gott der Nilflut", en: "God of the Nile flood" }
         explanation:
           de: Jeder Gott hatte seinen Bereich. Re stand für die Sonne, Osiris für das Totenreich, Horus für den König.
           en: Each god had a realm. Ra stood for the sun, Osiris for the realm of the dead, Horus for the king.
@@ -197,46 +222,77 @@ blocks:
         explanation:
           de: Der Körper musste erhalten bleiben, damit der Tote im Jenseits weiterleben konnte. Das Gericht entschied, ob er dort aufgenommen wurde.
           en: The body had to be preserved so that the dead person could live on in the afterlife. The judgement decided whether they were admitted there.
-      - type: true-false
+      - type: single-choice
         id: religion-pyramide
         text:
-          de: "Die Pyramiden waren Wohnhäuser der Pharaonen, in denen sie zu Lebzeiten wohnten."
-          en: "The pyramids were houses where the pharaohs lived during their lifetime."
-        answer: false
+          de: Wozu ließen sich Pharaonen im Alten Reich Pyramiden bauen?
+          en: What did pharaohs in the Old Kingdom have pyramids built for?
+        options:
+          - text:
+              de: Als Grab, das den Körper schützen und den Weg ins Jenseits sichern sollte
+              en: As a tomb meant to protect the body and secure the way to the afterlife
+            correct: true
+            info:
+              de: Die Pyramide war ein Grab, kein Haus.
+              en: The pyramid was a tomb, not a house.
+          - text:
+              de: Als Wohnung, in der der Pharao als Gott über dem Volk lebte
+              en: As a home in which the pharaoh lived as a god above the people
+            correct: false
+            info:
+              de: Die Pharaonen wohnten in Palästen.
+              en: The pharaohs lived in palaces.
+          - text:
+              de: Als Festung, die das Land am Nil vor Feinden schützen sollte
+              en: As a fortress meant to protect the land on the Nile from enemies
+            correct: false
+            info:
+              de: Pyramiden hatten keine Tore und keine Mauern zur Verteidigung.
+              en: Pyramids had no gates and no walls for defence.
+          - text:
+              de: Als Tempel, in dem das Volk täglich zu den Göttern betete
+              en: As a temple in which the people prayed to the gods every day
+            correct: false
+            info:
+              de: Das Volk durfte die Pyramide nicht betreten, Tempel waren etwas anderes.
+              en: The people were not allowed into the pyramid, temples were something else.
         explanation:
-          de: Falsch. Die Pyramiden waren Gräber. Die Pharaonen wohnten in Palästen.
-          en: False. The pyramids were tombs. The pharaohs lived in palaces.
+          de: Der Glaube an das Jenseits erklärt die Pyramiden.
+          en: The belief in the afterlife explains the pyramids.
       - type: single-choice
         id: religion-beigaben
         text:
-          de: Warum legte man Essen und Schmuck mit ins Grab?
-          en: Why did people put food and jewellery into the tomb?
+          de: Archäologen finden in einem Grab Brot, Bier und einen Spiegel. Was schließen sie daraus?
+          en: Archaeologists find bread, beer and a mirror in a tomb. What do they conclude from this?
         options:
           - text:
-              {
-                de: "Der Tote sollte im Jenseits alles haben, was er brauchte.",
-                en: "The dead person should have everything they needed in the afterlife.",
-              }
+              de: Die Ägypter dachten, der Tote braucht diese Dinge im Jenseits.
+              en: The Egyptians thought the dead person needs these things in the afterlife.
             correct: true
             info:
-              {
-                de: "Die Ägypter stellten sich das Jenseits wie das Leben hier vor.",
-                en: "The Egyptians imagined the afterlife as being like life here.",
-              }
+              de: Grabbeigaben zeigen den Glauben an ein Leben nach dem Tod.
+              en: Grave goods show the belief in a life after death.
           - text:
-              {
-                de: "Die Grabräuber sollten etwas zum Mitnehmen finden.",
-                en: "Tomb robbers were meant to find something to take.",
-              }
+              de: Der Tote war ein Bauer, der Brot und Bier selbst gemacht hatte.
+              en: The dead person was a farmer who had made bread and beer himself.
             correct: false
             info:
-              {
-                de: "Grabräuber waren ein Problem. Man wollte sie fernhalten.",
-                en: "Tomb robbers were a problem. People wanted to keep them away.",
-              }
-          - text: { de: "Es war ein Geschenk an die Bauern.", en: "It was a present for the farmers." }
+              de: Brot und Bier waren Beigaben, kein Hinweis auf den Beruf.
+              en: Bread and beer were grave goods, no sign of the profession.
+          - text:
+              de: Räuber haben das Grab ausgeräumt und es später wieder gefüllt.
+              en: Robbers emptied the tomb and later filled it again.
             correct: false
-            info: { de: "Die Beigaben blieben im Grab.", en: "The grave goods stayed in the tomb." }
+            info:
+              de: Räuber nehmen Dinge, sie legen keine Dinge hinein.
+              en: Robbers take things, they do not put things in.
+          - text:
+              de: Die Götter aßen lieber Brot und Bier als Opfertiere.
+              en: The gods preferred to eat bread and beer rather than sacrificial animals.
+            correct: false
+            info:
+              de: Beigaben waren für den Toten bestimmt, nicht für die Götter.
+              en: Grave goods were meant for the dead person, not for the gods.
         explanation:
-          de: Grabbeigaben sind eine Quelle. Sie zeigen, woran die Ägypter glaubten.
-          en: Grave goods are a source. They show what the Egyptians believed.
+          de: Grabbeigaben sind eine Quelle. Aus ihnen kann man auf den Glauben schließen.
+          en: Grave goods are a source. From them you can conclude what people believed.

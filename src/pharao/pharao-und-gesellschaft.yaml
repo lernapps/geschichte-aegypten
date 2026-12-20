@@ -141,30 +141,37 @@ blocks:
       - type: single-choice
         id: pyramide-sennu
         text:
-          de: Sennu lernt lesen und schreiben und führt später Listen für den Wesir. Zu welcher Stufe der Pyramide wird er dann gehören?
-          en: Sennu learns to read and write and later keeps lists for the vizier. Which layer of the pyramid will he then belong to?
+          de: Ein Mann schreibt Listen für den Wesir, bekommt sein Getreide vom Staat und bestellt selbst keine Felder. Zu welcher Stufe der Pyramide gehört er?
+          en: A man writes lists for the vizier, gets his grain from the state and does not work fields himself. Which layer of the pyramid does he belong to?
         options:
-          - text: { de: "Zu den Beamten und Schreibern", en: "To the officials and scribes" }
+          - text:
+              de: Zu den Beamten und Schreibern
+              en: To the officials and scribes
             correct: true
             info:
-              {
-                de: "Wer schreibt und Listen führt, arbeitet in der Verwaltung. Das ist die Stufe der Beamten und Schreiber.",
-                en: "Whoever writes and keeps lists works in the administration. That is the layer of the officials and scribes.",
-              }
-          - text: { de: "Zu den Bauern", en: "To the farmers" }
+              de: Wer schreibt und Listen führt, arbeitet in der Verwaltung. Sennu wird so einer, aber ein Aufstieg vom Bauern war selten.
+              en: Whoever writes and keeps lists works in the administration. Sennu becomes one, but a rise from farmer was rare.
+          - text:
+              de: Zu Wesir und Oberpriestern
+              en: To the vizier and the high priests
             correct: false
             info:
-              {
-                de: "Sennus Vater ist Bauer. Sennu wird aber Schreiber, und das ist ein Beruf in der Verwaltung. Ein solcher Aufstieg war selten, und Sennu ist erfunden.",
-                en: "Sennu's father is a farmer. But Sennu becomes a scribe, and that is a job in the administration. Such a rise was rare, and Sennu is invented.",
-              }
-          - text: { de: "Zum Pharao", en: "To the pharaoh" }
+              de: Der Wesir leitet die Verwaltung. Der Mann arbeitet ihm nur zu.
+              en: The vizier runs the administration. The man only works for him.
+          - text:
+              de: Zu den Handwerkern und Händlern
+              en: To the craftspeople and traders
             correct: false
             info:
-              {
-                de: "Pharao wird man meist in der Familie des Königs, nicht durch Lernen.",
-                en: "You usually become pharaoh in the family of the king, not by learning.",
-              }
+              de: Handwerker stellen Dinge her. Er schreibt Listen.
+              en: Craftspeople make things. He writes lists.
+          - text:
+              de: Zu den Bauern und Arbeitern
+              en: To the farmers and workers
+            correct: false
+            info:
+              de: Bauern bestellen Felder. Er tut das nicht.
+              en: Farmers work fields. He does not.
         explanation:
           de: Schreiber waren wichtig, denn ohne Listen konnte der Staat keine Abgaben einsammeln.
           en: Scribes were important, because without lists the state could not collect taxes.
@@ -175,49 +182,80 @@ blocks:
           en: What is true about the farmers in Egypt? Choose all correct statements.
         options:
           - text:
-              {
-                de: "Sie bildeten die breiteste Stufe der Gesellschaft.",
-                en: "They formed the widest layer of society.",
-              }
-            correct: true
-            info: { de: "Die meisten Menschen in Ägypten waren Bauern.", en: "Most people in Egypt were farmers." }
-          - text:
-              {
-                de: "Sie gaben einen Teil der Ernte als Abgabe ab.",
-                en: "They handed over a part of the harvest as tax.",
-              }
+              de: Sie waren die meisten Menschen und standen darum unten.
+              en: They were most of the people and therefore stood at the bottom.
             correct: true
             info:
-              {
-                de: "Die Beamten sammelten die Abgaben für den Pharao ein.",
-                en: "The officials collected the taxes for the pharaoh.",
-              }
-          - text: { de: "Sie bestimmten, wer Pharao wird.", en: "They decided who became pharaoh." }
+              de: Die Pyramide ist unten am breitesten.
+              en: The pyramid is widest at the bottom.
+          - text:
+              de: Sie gaben dem Staat einen Teil ihrer Ernte als Abgaben.
+              en: They gave the state a part of their harvest as taxes.
+            correct: true
+            info:
+              de: Beamte sammelten die Abgaben ein.
+              en: Officials collected the taxes.
+          - text:
+              de: Sie leisteten zeitweise Dienst am Bau von Tempeln und Gräbern.
+              en: They did service for a time on building temples and tombs.
+            correct: true
+            info:
+              de: Dieser Dienst für den Staat war Pflicht.
+              en: This service for the state was compulsory.
+          - text:
+              de: Sie wählten den Wesir, der in ihrem Namen sprach.
+              en: They elected the vizier, who spoke in their name.
             correct: false
             info:
-              {
-                de: "Der Pharao wurde aus der Königsfamilie bestimmt, nicht von den Bauern.",
-                en: "The pharaoh came from the royal family and was not chosen by the farmers.",
-              }
+              de: Der Pharao ernannte den Wesir, die Bauern hatten keine Stimme.
+              en: The pharaoh appointed the vizier, the farmers had no voice.
           - text:
-              {
-                de: "Sie arbeiteten auch für den Pharao, zum Beispiel an Bauwerken.",
-                en: "They also worked for the pharaoh, for example on buildings.",
-              }
-            correct: true
-            info: { de: "Dieser Dienst für den Staat war Pflicht.", en: "This service for the state was compulsory." }
+              de: Sie bekamen ihr Land vom Pharao geschenkt und gaben nichts ab.
+              en: They received their land from the pharaoh as a gift and gave nothing back.
+            correct: false
+            info:
+              de: Das Land galt als das des Pharaos, und sie gaben Abgaben.
+              en: The land counted as the pharaoh's, and they paid taxes.
         explanation:
-          de: Die Bauern ernährten das Land und leisteten Dienst für den Pharao. Sie hatten aber keine Macht über ihn.
-          en: The farmers fed the land and did service for the pharaoh. But they had no power over him.
-      - type: true-false
+          de: Die Bauern ernährten das Land und dienten dem Pharao. Macht über ihn hatten sie nicht.
+          en: The farmers fed the land and served the pharaoh. They had no power over him.
+      - type: single-choice
         id: pyramide-sklaven
         text:
-          de: "Die großen Pyramiden wurden vor allem von Sklaven gebaut."
-          en: "The great pyramids were built mostly by slaves."
-        answer: false
+          de: Wer baute vor allem die großen Pyramiden?
+          en: Who mostly built the great pyramids?
+        options:
+          - text:
+              de: Bauern, die zeitweise Dienst für den Pharao leisteten
+              en: Farmers who did service for the pharaoh for a time
+            correct: true
+            info:
+              de: Forscher nehmen das an, auch weil man Arbeitersiedlungen fand.
+              en: Scholars think so, also because workers' settlements have been found.
+          - text:
+              de: Sklaven, die aus fremden Ländern verschleppt wurden
+              en: Slaves who were carried off from foreign lands
+            correct: false
+            info:
+              de: Es gab Sklaven, aber nicht als Mehrheit am Bau.
+              en: There were slaves, but not as the majority at the building.
+          - text:
+              de: Soldaten, die der Pharao im Krieg gefangen nahm
+              en: Soldiers whom the pharaoh took prisoner in war
+            correct: false
+            info:
+              de: Kriegsgefangene arbeiteten auch, bauten aber nicht allein.
+              en: Prisoners of war worked too, but did not build alone.
+          - text:
+              de: Fremde Baumeister, die dafür gut bezahlt wurden
+              en: Foreign master builders who were paid well for it
+            correct: false
+            info:
+              de: Die Bauleiter waren Ägypter im Dienst des Pharaos.
+              en: The building managers were Egyptians in the service of the pharaoh.
         explanation:
-          de: Falsch. Bauern leisteten Dienst für den Pharao, vermutlich in der Zeit der Nilflut, wenn die Felder unter Wasser standen. Sklaven gab es, aber nicht als Mehrheit.
-          en: False. Farmers did service for the pharaoh, probably when the Nile flood covered the fields. There were slaves, but they were not the majority.
+          de: Die Pyramide als Bild der Gesellschaft und die Pyramide als Bauwerk sind zwei verschiedene Dinge.
+          en: The pyramid as a picture of society and the pyramid as a building are two different things.
       - type: note
         title: { de: "Merke", en: "Remember" }
         blocks:

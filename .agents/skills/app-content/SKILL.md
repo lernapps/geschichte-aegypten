@@ -21,7 +21,7 @@ Lernlandkarte Geschichte (`map/geschichte.yaml` in lernapps/apps), Strang `urges
 - Kapitel `pharao` (Pharao, Götter und Gesellschaft):
   - `pharao-und-gesellschaft`: `src/pharao/pharao-und-gesellschaft.yaml`; `pyramide-stufen`, `pyramide-sennu`, `pyramide-bauern`, `pyramide-sklaven`, `pyramide-befehl`.
   - `religion-aegypten`: `src/pharao/religion-aegypten.yaml`; `religion-quelle`, `religion-goetter`, `religion-weg`, `religion-pyramide`, `religion-beigaben`.
-  - `monarchie`: `src/pharao/monarchie.yaml`; `monarchie-begriff`, `monarchie-nachfolge`, `monarchie-begruendung`, `monarchie-merkmale`, Urteil `urteil-belege-pharao`, `urteil-antwort-pharao`.
+  - `monarchie`: `src/pharao/monarchie.yaml`; `monarchie-begriff`, `monarchie-gehorsam`, `monarchie-begruendung`, `monarchie-merkmale`, Urteil `urteil-belege-pharao`, `urteil-antwort-pharao`.
 
 ## Content structure
 

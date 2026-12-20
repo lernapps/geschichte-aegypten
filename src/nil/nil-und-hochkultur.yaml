@@ -104,6 +104,17 @@ blocks:
                 en: "The land is dry and hot. The farmers harvest the grain.",
               },
             ]
+      - type: figure
+        image: images/nacht-grab-ernte.jpg
+        alt:
+          de: Ein buntes Wandbild in mehreren Streifen. Oben links stehen ein Mann und eine Frau mit Opfergaben. Unten pflügen Männer mit Rindern, andere säen und hacken Erde. Oben rechts schneiden Menschen Getreide und dreschen es.
+          en: A colourful wall painting in several bands. At the top left a man and a woman stand with offerings. At the bottom men plough with oxen while others sow and hoe the earth. At the top right people cut grain and thresh it.
+        caption:
+          de: "Feldarbeit am Nil: Nachbildung eines Wandbilds aus dem Grab des Nacht, 1908 bis 1910 gemalt. Das Original ist um 1400 v. Chr. entstanden. Es ist eine Quelle für die Arbeit der Bauern."
+          en: "Work in the fields on the Nile: a copy of a wall painting from the tomb of Nakht, painted in 1908 to 1910. The original was made about 1400 BC. It is a source for the work of the farmers."
+        source: https://www.metmuseum.org/art/collection/search/548438
+        author: Norman de Garis Davies (Nachbildung des Wandbilds)
+        licence: CC0-1.0
       - type: text
         text:
           de: |

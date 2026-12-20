@@ -39,6 +39,17 @@ blocks:
             In Egypt **one single person** ruled: the pharaoh. Such a form of government is called a **monarchy**. The ruler usually rules until their death. Their power is usually inherited by a child or a relative. The people do not elect them.
 
             How did the pharaoh justify his power? He counted as a son of the gods and as a god in human form. He was to protect the order of the world, the **Maat**. This included good harvests, justice and protection from enemies. Whoever contradicted him contradicted the gods. With this the features **ruler** and **administration** are ticked off: the vizier and the officials carried out the orders of the pharaoh.
+      - type: figure
+        image: images/narmer-palette.jpg
+        alt:
+          de: Zwei Seiten einer Steinplatte mit Reliefs. Links ein König mit hoher weißer Krone, der mit erhobener Keule einen knienden Gegner schlägt. Rechts Tiere mit langen Hälsen, Männer und Zeichen.
+          en: Two sides of a stone slab with reliefs. On the left a king with a tall white crown who strikes a kneeling enemy with a raised mace. On the right animals with long necks, men and signs.
+        caption:
+          de: "Die Palette des Narmer, um 3100 v. Chr.: Der König ist größer als alle anderen und besiegt seinen Gegner. Sie ist eine Quelle für das Bild des Herrschers. Foto, Herkunft ungeprüft."
+          en: "The Narmer Palette, about 3100 BC: the king is bigger than everyone else and defeats his enemy. It is a source for the image of the ruler. Photo, origin not checked."
+        source: https://commons.wikimedia.org/wiki/File:Narmer_Palette.jpg
+        author: unbekannt
+        licence: gemeinfrei
       - type: single-choice
         id: monarchie-begriff
         text:

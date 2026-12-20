@@ -27,6 +27,7 @@ Lernlandkarte Geschichte (`map/geschichte.yaml` in lernapps/apps), Strang `urges
 
 - Jede Seite: Abschnitte `einstieg` (Leitfrage fett am Anfang, Szene mit Sennu), `erklaerung` (Text, Figur oder Tabelle, `definition`), `uebung` (mindestens vier Übungen verschiedener Art). Letzte Seite eines Kapitels: Abschnitt `rueckblick` mit Urteil (Belege als `multiple-choice`, Antwort als `single-choice`).
 - Die erste inhaltliche Seite jedes Kapitels beginnt mit der `ZeitstrahlAnzeige` (G-01, `massstab: gross`, Abschnitt −3000 bis −30, früher: Jungsteinzeit). Ihr `texte`-Block steht in jeder Seite gleich.
+- Bilder: ausser dem Pyramiden-Schaubild nur Originale (NASA, Hunefer, Rosette, Nachbildung des Nacht-Wandbilds, Cheops, Tutanchamun, Narmer, Nachweise in den figure-Blöcken).
 - Die Checkliste der Hochkultur (sieben Merkmale) ist eine `table` auf `merkmale-hochkultur`; jede Seite sagt am Ende des Erklärteils, welches Merkmal „abgehakt“ ist.
 - Länge: höchstens 350 Wörter Lesetext je Seite, Text-Blöcke nie mehr als vier hintereinander.
 

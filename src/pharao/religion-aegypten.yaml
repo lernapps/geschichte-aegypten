@@ -130,6 +130,17 @@ blocks:
             Dieser Text ist eine Nacherzählung, kein wörtliches Zitat. Er zeigt: Der Glaube bestimmte, wie man leben sollte. Im Alten Reich ließen sich Pharaonen in riesigen **Pyramiden** bestatten, um 2600 v. Chr. zum Beispiel Cheops. Später baute man Felsgräber. Das Grab sollte den Körper schützen und den Weg ins Jenseits sichern. Damit ist das Merkmal **Religion** abgehakt.
           en: |
             This text is a retelling, not a word-for-word quote. It shows that belief decided how you should live. In the Old Kingdom pharaohs had themselves buried in huge **pyramids**, for example Khufu around 2600 BC. Later, rock tombs were built. The tomb was to protect the body and secure the way into the afterlife. With this the feature **religion** is ticked off.
+      - type: figure
+        image: images/tutanchamun-maske.jpg
+        alt:
+          de: Foto einer goldenen Totenmaske mit einem blau-gold gestreiften Kopftuch. Das Gesicht ist ruhig, die Augen sind dunkel umrandet.
+          en: Photo of a golden death mask with a blue-and-gold striped head cloth. The face is calm, the eyes are outlined in dark.
+        caption:
+          de: Goldene Totenmaske des Tutanchamun, um 1323 v. Chr. Sie lag im Grab und ist eine Quelle für den Jenseitsglauben. Foto von 2002.
+          en: Golden death mask of Tutankhamun, about 1323 BC. It lay in the tomb and is a source for belief in the afterlife. Photo from 2002.
+        source: https://commons.wikimedia.org/wiki/File:Tutanchamun_Maske.jpg
+        author: MykReeve
+        licence: CC-BY-SA-3.0
   - type: section
     id: uebung
     title:

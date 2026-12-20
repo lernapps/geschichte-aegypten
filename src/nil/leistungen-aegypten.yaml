@@ -62,6 +62,17 @@ blocks:
               { de: "vier Monate zu je 30 Tagen", en: "four months of 30 days each" },
             ]
           - [{ de: "Am Jahresende", en: "At the end of the year" }, { de: "fünf Zusatztage", en: "five extra days" }]
+      - type: figure
+        image: images/cheops-pyramide.jpg
+        alt:
+          de: Foto der Cheops-Pyramide in Gizeh. Eine große Pyramide aus Stein steht im Sand vor blauem Himmel, im Vordergrund ist Wüstenboden.
+          en: Photo of the Pyramid of Khufu at Giza. A large pyramid of stone stands in the sand against a blue sky, with desert ground in the foreground.
+        caption:
+          de: Die Cheops-Pyramide bei Gizeh, um 2560 v. Chr. gebaut. Foto von 2005.
+          en: The Pyramid of Khufu at Giza, built about 2560 BC. Photo from 2005.
+        source: https://commons.wikimedia.org/wiki/File:Kheops-Pyramid.jpg
+        author: Nina Aldin Thune
+        licence: CC-BY-2.5
       - type: definition
         term: { de: "Kalender", en: "Calendar" }
         explanation:

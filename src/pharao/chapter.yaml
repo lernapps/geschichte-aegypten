@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Pharao, Götter und Gesellschaft
+  en: Pharaoh, gods and society
+summary:
+  de: "Leitfrage: Wer herrschte in Ägypten, und wer arbeitete für wen?"
+  en: "Key question: Who ruled in Egypt, and who worked for whom?"
+pages: [pharao-und-gesellschaft, religion-aegypten, monarchie]

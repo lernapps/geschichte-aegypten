@@ -1,0 +1,263 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Merkmale einer Hochkultur
+  en: Features of an advanced civilisation
+description:
+  de: Die Merkmale einer Hochkultur nennen und am alten Ägypten zeigen.
+  en: Name the features of an advanced civilisation and show them in ancient Egypt.
+competencies: [merkmale-hochkultur]
+scope:
+  de: "Die Bauern ernten mehr, als sie selbst essen. Dieser Überschuss macht Arbeitsteilung möglich: Es gibt Herrscher, Beamte, Priester, Schreiber und Handwerker. Eine Hochkultur erkennt man an mehreren Merkmalen zugleich; ein Dorf mit Bauern hat nur Fluss und Landwirtschaft. Ein großer Staat braucht Verwaltung und Schrift, weil niemand alle Vorräte und Abgaben im Kopf behalten kann."
+  en: "The farmers harvest more than they eat. This surplus makes division of labour possible: there are rulers, officials, priests, scribes and craftspeople. An advanced civilisation is recognised by several features together; a village of farmers has only river and farming. A large state needs administration and writing because no one can keep all stores and taxes in mind."
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Mehr als ein Dorf
+      en: More than a village
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Woran erkennt man eine Hochkultur?**
+
+            Nach der Ernte steht Sennu vor den Getreidespeichern. Sein Vater hat viele Säcke gebracht, denn die Bauern müssen dem Staat Getreide abgeben. Ein Beamter prüft die Säcke, ein Schreiber schreibt die Zahl auf.
+
+            Beamter und Schreiber ernten nicht selbst. Trotzdem haben sie genug zu essen. Das geht, weil die Bauern **mehr ernten, als sie selbst essen**.
+          en: |
+            **Key question: How do you recognise an advanced civilisation?**
+
+            After the harvest Sennu stands in front of the granaries. His father has brought many sacks, because the farmers have to hand over grain to the state. An official checks the sacks, a scribe writes down the number.
+
+            The official and the scribe do not harvest themselves. Still, they have enough to eat. This works because the farmers **harvest more than they eat themselves**.
+      - type: text
+        text:
+          de: |
+            Damit beginnt eine Kette: Die Bauern haben einen **Überschuss**. Deshalb müssen nicht mehr alle Menschen Felder bestellen. Manche können andere Aufgaben übernehmen.
+
+            Das nennt man **Arbeitsteilung**. So entstehen Herrscher, Beamte, Priester, Schreiber und Handwerker.
+
+            Welche Merkmale hat eine Hochkultur, und wie sahen sie in Ägypten aus? Das zeigt die Tabelle.
+          en: |
+            This starts a chain: the farmers have a **surplus**. So not everyone has to work the fields any more. Some people can take on other tasks.
+
+            This is called **division of labour**. This is how rulers, officials, priests, scribes and craftspeople come about.
+
+            Which features does an advanced civilisation have, and what did they look like in Egypt? The table shows it.
+  - type: section
+    id: erklaerung
+    title:
+      de: Die Checkliste der Hochkultur
+      en: The checklist of an advanced civilisation
+    blocks:
+      - type: table
+        caption:
+          {
+            de: "Sieben Merkmale einer Hochkultur, also einer frühen Gesellschaft mit Staat",
+            en: "Seven features of an advanced civilisation, that is, an early society with a state",
+          }
+        header:
+          - { de: "Merkmal", en: "Feature" }
+          - { de: "Was heißt das, und wie war es in Ägypten?", en: "What does it mean, and what was it like in Egypt?" }
+        rows:
+          - [
+              { de: "Fluss und Landwirtschaft", en: "River and farming" },
+              {
+                de: "Große Ernten sichern die Nahrung. In Ägypten sorgte dafür die Nilflut.",
+                en: "Big harvests secure food. In Egypt the Nile flood made them possible.",
+              },
+            ]
+          - [
+              { de: "Arbeitsteilung", en: "Division of labour" },
+              {
+                de: "Nicht jeder macht alles. In Ägypten: Bauern, Handwerker und Schreiber.",
+                en: "Not everyone does everything. In Egypt: farmers, craftspeople and scribes.",
+              },
+            ]
+          - [
+              { de: "Herrscher", en: "Ruler" },
+              {
+                de: "Einer lenkt den Staat. In Ägypten: der Pharao.",
+                en: "One person leads the state. In Egypt: the pharaoh.",
+              },
+            ]
+          - [
+              { de: "Verwaltung", en: "Administration" },
+              {
+                de: "Beamte führen die Geschäfte des Staates. In Ägypten: Wesir und Beamte.",
+                en: "Officials run the business of the state. In Egypt: vizier and officials.",
+              },
+            ]
+          - [
+              { de: "Schrift", en: "Writing" },
+              {
+                de: "Man hält Wissen fest. In Ägypten: Hieroglyphen.",
+                en: "Knowledge is recorded. In Egypt: hieroglyphs.",
+              },
+            ]
+          - [
+              { de: "Religion", en: "Religion" },
+              {
+                de: "Gemeinsamer Glaube an Götter. In Ägypten: Tempel und Gräber.",
+                en: "Shared belief in gods. In Egypt: temples and tombs.",
+              },
+            ]
+          - [
+              { de: "Große Bauwerke", en: "Great buildings" },
+              {
+                de: "Riesige Bauten, für alle sichtbar. In Ägypten: Pyramiden.",
+                en: "Large buildings that everyone can see. In Egypt: pyramids.",
+              },
+            ]
+      - type: text
+        text:
+          de: |
+            Eine **Hochkultur** hat viele dieser Merkmale zugleich. Ein Dorf mit Bauern hat nur das erste.
+
+            Je größer ein Staat ist, desto mehr Vorräte und Abgaben gibt es. Niemand kann sie alle im Kopf behalten. Deshalb braucht er Verwaltung und Schrift.
+
+            In diesem Kapitel findest du vier Merkmale in Ägypten und hakst sie im Kopf ab: **Fluss und Landwirtschaft**, **Arbeitsteilung**, **Schrift** und **große Bauwerke**. Herrscher, Verwaltung und Religion folgen im nächsten Kapitel.
+          en: |
+            An **advanced civilisation** has many of these features at the same time. A village of farmers has only the first.
+
+            The larger a state is, the more stores and taxes there are. Nobody can keep them all in their head. So it needs administration and writing.
+
+            In this chapter you find four features in Egypt and tick them off in your head: **river and farming**, **division of labour**, **writing** and **great buildings**. Ruler, administration and religion follow in the next chapter.
+      - type: definition
+        term: { de: "Überschuss", en: "Surplus" }
+        explanation:
+          de: Mehr, als man selbst braucht, zum Beispiel mehr Getreide, als die Bauern essen.
+          en: More than you need yourself, for example more grain than the farmers eat.
+      - type: definition
+        term: { de: "Arbeitsteilung", en: "Division of labour" }
+        explanation:
+          de: "Die Menschen teilen die Arbeit unter sich auf: Die einen bestellen Felder, andere schreiben oder bauen."
+          en: "People share out the work: some work the fields, others write or build."
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - type: ordering
+        id: merkmale-kette
+        text:
+          de: Wie führt der Nil zur Arbeitsteilung? Bringe die Kette in die richtige Reihenfolge, der Anfang zuerst.
+          en: How does the Nile lead to division of labour? Put the chain in the right order, the start first.
+        items:
+          - {
+              de: "Der Nil bringt Wasser und Schlamm auf die Felder.",
+              en: "The Nile brings water and mud onto the fields.",
+            }
+          - {
+              de: "Die Bauern ernten mehr, als sie selbst essen.",
+              en: "The farmers harvest more than they eat themselves.",
+            }
+          - {
+              de: "Ein Teil der Menschen muss nicht mehr nur Felder bestellen.",
+              en: "Some people no longer have to work the fields all the time.",
+            }
+          - { de: "Es entstehen Schreiber, Beamte und Handwerker.", en: "Scribes, officials and craftspeople appear." }
+        explanation:
+          de: Erst der Überschuss macht Arbeitsteilung möglich, weil dann nicht mehr alle für das Essen arbeiten müssen.
+          en: Only the surplus makes division of labour possible, because then not everyone has to work for food.
+      - type: single-choice
+        id: merkmale-beispiele
+        text:
+          de: Hier werden drei Länder aus sehr alter Zeit beschrieben. Welches ist eine Hochkultur?
+          en: Here are three lands from a very long time ago. Which one is an advanced civilisation?
+        options:
+          - text:
+              de: Bauern am Fluss, ein Dorfältester, Tauschhandel und ein jährliches Erntefest.
+              en: Farmers by a river, a village elder, barter trade and a yearly harvest festival.
+            correct: false
+            info:
+              de: Es fehlen Herrscher, Verwaltung, Schrift und große Bauwerke.
+              en: Ruler, administration, writing and great buildings are missing.
+          - text:
+              de: Jäger und Hirten, ein starker Anführer, Höhlenbilder und ein großes Lagerfeuer.
+              en: Hunters and herders, a strong leader, cave paintings and a big campfire.
+            correct: false
+            info:
+              de: Ohne Ackerbau gibt es keinen Überschuss und keine Arbeitsteilung.
+              en: Without farming there is no surplus and no division of labour.
+          - text:
+              de: Bauern und Handwerker, ein König, Beamte und Schreiber, Tempel und große Gräber.
+              en: Farmers and craftspeople, a king, officials and scribes, temples and great tombs.
+            correct: true
+            info:
+              de: Hier kommen Arbeitsteilung, Herrscher, Verwaltung, Schrift, Religion und große Bauwerke zusammen.
+              en: Here division of labour, ruler, administration, writing, religion and great buildings come together.
+        explanation:
+          de: Eine Hochkultur erkennt man an mehreren Merkmalen zugleich, nicht an einem einzigen.
+          en: You recognise an advanced civilisation by several features at once, not by a single one.
+      - type: single-choice
+        id: merkmale-dorf
+        text:
+          de: Ein Land hat große Ernten, Bauern, Handwerker und einen König. Beamte und Schrift gibt es nicht, der König merkt sich alles. Warum wird das bald schwierig?
+          en: A land has big harvests, farmers, craftspeople and a king. There are no officials and no writing, the king remembers everything. Why will this soon become difficult?
+        options:
+          - text:
+              de: Die Handwerker arbeiten ohne Beamte langsamer, weil Werkzeug fehlt.
+              en: The craftspeople work more slowly without officials because tools are missing.
+            correct: false
+            info:
+              de: Werkzeug hängt nicht von Beamten ab.
+              en: Tools do not depend on officials.
+          - text:
+              de: Die Bauern ernten ohne Beamte weniger, weil keiner das Wetter vorhersagt.
+              en: The farmers harvest less without officials because nobody predicts the weather.
+            correct: false
+            info:
+              de: Die Ernte hängt von der Nilflut ab, nicht von Beamten.
+              en: The harvest depends on the Nile flood, not on officials.
+          - text:
+              de: Ohne Schrift können Bauern und Handwerker ihre Waren nicht mehr tauschen.
+              en: Without writing, farmers and craftspeople can no longer swap their goods.
+            correct: false
+            info:
+              de: Tauschen geht auch ohne Schrift, man einigt sich mit Worten.
+              en: People can swap without writing, they agree by talking.
+          - text:
+              de: Der König kann sich nicht alle Vorräte und Abgaben merken.
+              en: The king cannot remember all supplies and taxes.
+            correct: true
+            info:
+              de: In einem großen Staat fallen mehr Zahlen an, als ein Mensch behalten kann.
+              en: A large state produces more numbers than one person can keep in mind.
+        explanation:
+          de: Je größer das Land ist, desto mehr Arbeit hat der Staat. Deshalb braucht er Beamte und Schrift.
+          en: The larger the land, the more work the state has. That is why it needs officials and writing.
+      - type: matching
+        id: merkmale-arbeitsteilung
+        text:
+          de: Wer macht in Ägypten welche Aufgabe? Ordne zu, woran man die Arbeitsteilung erkennt.
+          en: Who does which task in Egypt? Match them to see the division of labour.
+        pairs:
+          - left:
+              de: Schreiber
+              en: Scribe
+            right:
+              de: Hält Abgaben und Vorräte in Listen fest
+              en: Records taxes and supplies in lists
+          - left:
+              de: Priester
+              en: Priest
+            right:
+              de: Pflegt den Tempel und bringt den Göttern Opfer dar
+              en: Looks after the temple and makes offerings to the gods
+          - left:
+              de: Bauer
+              en: Farmer
+            right:
+              de: Erzeugt das Getreide, von dem alle leben
+              en: Grows the grain that everyone lives on
+          - left:
+              de: Handwerker
+              en: Craftsperson
+            right:
+              de: Stellt Werkzeug, Gefäße und Schmuck her
+              en: Makes tools, vessels and jewellery
+        explanation:
+          de: Jeder dieser Menschen hat eine andere Aufgabe. Diese Arbeitsteilung gelingt nur, weil der Bauer mehr erntet, als er selbst isst.
+          en: Each of these people has a different task. This division of labour only works because the farmer harvests more than they eat.

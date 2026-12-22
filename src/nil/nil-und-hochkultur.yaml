@@ -1,0 +1,365 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Der Nil und die Hochkultur
+  en: The Nile and the advanced civilisation
+description:
+  de: Erklären, warum am Nil eine Hochkultur entstand und wie die Nilflut das Leben bestimmte.
+  en: Explain why an advanced civilisation grew up on the Nile and how the flood shaped life.
+competencies: [nil-und-hochkultur]
+scope:
+  de: "Am Nil regnet es fast nie, doch die jährliche Nilflut bringt Wasser und fruchtbaren Schlamm; Kanäle halten das Wasser. Das Jahr der Bauern hat drei Jahreszeiten: Nilflut, Aussaat, Ernte; während der Flut arbeiten sie für den Pharao. Große Ernten, neue Berufe und ein Staat führen zur Hochkultur mit den Merkmalen Fluss und Landwirtschaft, Arbeitsteilung, Herrscher, Verwaltung, Schrift, Religion und große Bauwerke. Blieb die Flut aus, drohte Hunger; Vorräte halfen."
+  en: "It hardly ever rains on the Nile, but the yearly Nile flood brings water and fertile mud; canals hold the water. The farmers' year has three seasons: flood, sowing, harvest; during the flood they work for the pharaoh. Big harvests, new jobs and a state lead to an advanced civilisation with these features: river and farming, division of labour, ruler, administration, writing, religion and great buildings. If the flood failed, hunger threatened; stores helped."
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Jahr am Fluss
+      en: A year by the river
+    blocks:
+      - type: text
+        text:
+          de: |
+            Waren die alten Ägypter früher oder später dran als die Jungsteinzeit? Das zeigt der **Zeitstrahl**. Von links nach rechts vergeht die Zeit, die Farbfelder sind große Zeitabschnitte.
+
+            ≈ heißt: Hier ist Zeit ausgelassen. Der schwarze Balken zeigt Ägypten. „v. Chr.“ heißt „vor Christi Geburt“: Je größer die Zahl, desto länger ist es her. Anklicken musst du nichts.
+          en: |
+            Were the ancient Egyptians earlier or later than the New Stone Age? The **timeline** shows it. Time passes from left to right, the coloured boxes are long periods.
+
+            ≈ means that time is left out here. The black bar shows Egypt. “BC” means “before Christ”: the bigger the number, the longer ago it was. You do not need to click anything.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt: { von: -3000, bis: -30, name: { de: "Ägypten", en: "Egypt" } }
+          frueher:
+            - { name: { de: "Jungsteinzeit", en: "New Stone Age" }, jahr: -5500 }
+          texte:
+            massstab: { de: "Überblick: die ganze Geschichte", en: "Overview: all of history" }
+            kaestchen: { de: "Ein Kästchen ist ein Jahr.", en: "One box is one year." }
+            satz:
+              de: "Zeitstrahl: Ägypten von 3000 v. Chr. bis 30 v. Chr., in der Antike."
+              en: "Timeline: Egypt from 3000 BC to 30 BC, in ancient times."
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Zum Vergleich:", en: "For comparison:" }
+            ausschnitt: { de: "Ausschnitt", en: "Close-up" }
+        nojs:
+          de: "Zeitstrahl: Ägypten liegt in der Antike, von etwa 3000 v. Chr. bis 30 v. Chr. Davor liegt die Jungsteinzeit (um 5500 v. Chr.)."
+          en: "Timeline: Egypt lies in ancient times, from about 3000 BC to 30 BC. Before it comes the New Stone Age (about 5500 BC)."
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Warum entstand ausgerechnet am Nil eine Hochkultur?**
+
+            **Sennu** ist ein erfundener Junge in Ägypten. Er will Schreiber werden.
+
+            Ringsum ist Wüste, und es regnet fast nie. Wo kann etwas wachsen? Das zeigt ein **Satellitenbild**, also Ägypten vom Weltall aus gesehen.
+
+            Die Zahlen sind darunter erklärt. Das **Nildelta** ist der grüne Fächer, wo sich der Nil in viele Arme teilt.
+          en: |
+            **Key question: Why did an advanced civilisation grow up on the Nile of all places?**
+
+            **Sennu** is an invented boy in Egypt. He wants to become a scribe.
+
+            All around is desert, and it almost never rains. Where can anything grow? A **satellite picture** shows it, that is, Egypt seen from space.
+
+            The numbers are explained below it. The **Nile delta** is the green fan where the Nile splits into many arms.
+      - type: labelled-figure
+        image: images/nil-aus-dem-all.jpg
+        alt:
+          de: "Satellitenbild von Ägypten. Oben dunkelblau 1 das Mittelmeer. Darunter 2 das grüne Nildelta, das sich wie ein Fächer öffnet. Von dort läuft 3 der Nil als schmaler grüner Streifen nach unten. Auf beiden Seiten davon ist 4 die gelbbraune Wüste."
+          en: "Satellite picture of Egypt. At the top in dark blue is 1 the Mediterranean Sea. Below it is 2 the green Nile delta, which opens like a fan. From there 3 the Nile runs down as a narrow green strip. On both sides of it is 4 the yellow-brown desert."
+        caption:
+          de: "Ein schmaler grüner Streifen im Sand: Nur am Nil kann etwas wachsen. Satellitenbild von heute."
+          en: "A narrow green strip in the sand: only on the Nile can anything grow. Satellite picture from today."
+        source: "https://commons.wikimedia.org/wiki/File:Nile_River_and_delta_from_orbit.jpg"
+        author: "Jacques Descloitres, MODIS Rapid Response Team, NASA/GSFC"
+        licence: gemeinfrei
+        labels:
+          - { marker: "1", x: 47, y: 7, text: { de: "Mittelmeer", en: "Mediterranean Sea" } }
+          - { marker: "2", x: 36, y: 25, text: { de: "Nildelta", en: "Nile delta" } }
+          - { marker: "3", x: 37, y: 88, text: { de: "Nil", en: "Nile" } }
+          - { marker: "4", x: 12, y: 45, text: { de: "Wüste", en: "Desert" } }
+  - type: section
+    id: erklaerung
+    title:
+      de: Die Nilflut und die Bauern
+      en: The Nile flood and the farmers
+    blocks:
+      - type: text
+        text:
+          de: |
+            Der **Nil** ist ein sehr langer Fluss. Jedes Jahr zur selben Zeit steigt sein Wasser und tritt über die Ufer. Das ist die **Nilflut**.
+
+            Geht das Wasser zurück, bleibt fruchtbarer **Schlamm** auf den Feldern. Deshalb wächst dort Getreide, obwohl es nicht regnet.
+
+            Das Wasser sollte länger auf den Feldern bleiben. Deshalb leiteten die Bauern es in Kanäle. Das nennt man **Bewässerung**.
+
+            Die Nilflut war nicht jedes Jahr gleich stark. War sie schwach oder blieb sie aus, wuchs wenig, und Hunger drohte. Deshalb legten die Menschen in guten Jahren Vorräte an.
+
+            Die Tabelle zeigt ihr Jahr.
+          en: |
+            The **Nile** is a very long river. Every year at the same time its water rises and spills over its banks. This is the **Nile flood**.
+
+            When the water goes down, fertile **mud** stays on the fields. That is why grain grows there although it does not rain.
+
+            The water was meant to stay on the fields longer. So the farmers led it into canals. This is called **irrigation**.
+
+            The flood was not equally strong every year. If it was weak or failed, little grew and hunger threatened. So people stored supplies in good years.
+
+            The table shows their year.
+      - type: table
+        caption: { de: "Das Jahr am Nil in drei Jahreszeiten", en: "The year on the Nile in three seasons" }
+        header:
+          - { de: "Jahreszeit", en: "Season" }
+          - { de: "Was geschieht, was tun die Bauern?", en: "What happens, what do the farmers do?" }
+        rows:
+          - [
+              { de: "Nilflut (Achet)", en: "Nile flood (Akhet)" },
+              {
+                de: "Der Nil überflutet die Felder. Weil die Bauern dort nicht arbeiten können, arbeiten sie für den Pharao, den König.",
+                en: "The Nile floods the fields. Because the farmers cannot work there, they work for the pharaoh, the king.",
+              },
+            ]
+          - [
+              { de: "Aussaat (Peret)", en: "Sowing (Peret)" },
+              {
+                de: "Das Wasser sinkt, Schlamm bleibt liegen. Deshalb säen die Bauern jetzt auf dem feuchten Boden.",
+                en: "The water sinks and mud stays behind. So now the farmers sow on the damp ground.",
+              },
+            ]
+          - [
+              { de: "Ernte (Schemu)", en: "Harvest (Shemu)" },
+              {
+                de: "Das Getreide ist reif, das Land trocken und heiß. Die Bauern ernten.",
+                en: "The grain is ripe, the land is dry and hot. The farmers harvest.",
+              },
+            ]
+      - type: figure
+        image: images/nacht-grab-ernte.jpg
+        alt:
+          de: Ein buntes Wandbild in mehreren Streifen. Oben links stehen ein Mann und eine Frau mit Opfergaben. Unten pflügen Männer mit Rindern, andere säen und hacken Erde. Oben rechts schneiden Menschen Getreide und dreschen es.
+          en: A colourful wall painting in several bands. At the top left a man and a woman stand with offerings. At the bottom men plough with oxen while others sow and hoe the earth. At the top right people cut grain and thresh it.
+        caption:
+          de: "Feldarbeit am Nil: ein Wandbild aus dem Grab eines Mannes namens Nacht. Das Original ist von etwa 1400 v. Chr. und deshalb eine Quelle für die Arbeit der Bauern. Du siehst eine Kopie von 1908 bis 1910."
+          en: "Work in the fields on the Nile: a wall painting from the tomb of a man called Nakht. The original is from about 1400 BC and is therefore a source for the work of the farmers. You see a copy made in 1908 to 1910."
+        source: https://www.metmuseum.org/art/collection/search/548438
+        author: Norman de Garis Davies (Nachbildung des Wandbilds)
+        licence: CC0-1.0
+      - type: text
+        text:
+          de: |
+            So kam es zur Hochkultur: Weil die Ernten groß waren, hatten die Bauern mehr Getreide, als sie selbst aßen. Davon konnten auch andere Menschen leben.
+
+            Deshalb entstanden neue Berufe: Handwerker stellten Dinge her, Beamte verwalteten die Vorräte, Schreiber führten Listen. So wuchs ein **Staat**: Ein Herrscher und seine Beamten bestimmen für das ganze Land.
+
+            So eine frühe Gesellschaft mit einem Staat heißt **Hochkultur**. Ihre Merkmale stehen unten: Das ist die **Checkliste der Hochkultur**. Ein Merkmal, das wir in Ägypten finden, haken wir im Kopf ab. Das erste ist schon abgehakt: **Fluss und Landwirtschaft**.
+          en: |
+            This is how the advanced civilisation began: because the harvests were big, the farmers had more grain than they ate themselves. Other people could live on it too.
+
+            So new jobs appeared: craftspeople made things, officials managed the supplies, scribes kept lists. This is how a **state** grew: a ruler and their officials decide for the whole land.
+
+            Such an early society with a state is called an **advanced civilisation**. Its features are listed below: this is the **checklist**. When we find a feature in Egypt, we tick it off in our heads. The first is already ticked off: **river and farming**.
+      - type: definition
+        term: { de: "Nilflut", en: "Nile flood" }
+        explanation:
+          de: Das jährliche Hochwasser des Nils. Es brachte fruchtbaren Schlamm auf die Felder.
+          en: The yearly high water of the Nile. It brought fertile mud onto the fields.
+      - type: definition
+        term: { de: "Bewässerung", en: "Irrigation" }
+        explanation:
+          de: Wasser auf die Felder leiten, zum Beispiel durch Kanäle, damit dort etwas wächst.
+          en: Leading water onto fields, for example in canals, so that crops can grow there.
+      - type: definition
+        term: { de: "Hochkultur", en: "Advanced civilisation" }
+        explanation:
+          de: "Eine frühe Gesellschaft mit einem Staat. Ihre Merkmale sind: Fluss und Landwirtschaft, Arbeitsteilung, Herrscher, Verwaltung, Schrift, Religion und große Bauwerke."
+          en: "An early society with a state. Its features are: river and farming, division of labour, ruler, administration, writing, religion and great buildings."
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - type: single-choice
+        id: nil-jahreslauf
+        text:
+          de: Die Nilflut hat das Feld von Sennus Vater unter Wasser gesetzt. Wann kann er säen, und warum?
+          en: The Nile flood has put the field of Sennu's father under water. When can he sow, and why?
+        options:
+          - text:
+              de: Sofort, denn das viele Wasser lässt die Saat besonders schnell wachsen.
+              en: Straight away, because the plentiful water makes the seed grow especially fast.
+            correct: false
+            info:
+              de: Die Saat würde im Wasser treiben und verfaulen.
+              en: The seed would float away and rot in the water.
+          - text:
+              de: Erst nach der Ernte, denn auf trockenem Boden wächst die Saat am besten.
+              en: Only after the harvest, because seed grows best on dry ground.
+            correct: false
+            info:
+              de: "So lange kann der Vater nicht warten: Bis dahin ist der Boden trocken und hart."
+              en: "The father cannot wait that long: by then the ground is dry and hard."
+          - text:
+              de: Wenn das Wasser gesunken ist, denn dann liegt feuchter Schlamm auf dem Boden.
+              en: When the water has sunk, because then damp mud lies on the ground.
+            correct: true
+            info:
+              de: Erst nach der Nilflut kann man den Boden betreten, und er ist fruchtbar.
+              en: Only after the Nile flood can people walk on the ground, and it is fertile.
+          - text:
+              de: Gar nicht, denn die Nilflut spült den fruchtbaren Boden jedes Jahr weg.
+              en: Not at all, because the flood washes the fertile soil away every year.
+            correct: false
+            info:
+              de: Die Nilflut spült den Boden nicht weg, sondern bringt neuen Schlamm.
+              en: The Nile flood does not wash the soil away, it brings new mud.
+        explanation:
+          de: "Die Bauern richteten sich nach dem Fluss: erst die Nilflut, dann die Aussaat, dann die Ernte."
+          en: "The farmers followed the river: first the Nile flood, then sowing, then harvest."
+      - type: single-choice
+        id: nil-schlamm
+        text:
+          de: "Zwei Dörfer liegen in Ägypten: eines am Nil, eines zwanzig Kilometer entfernt in der Wüste. Warum wächst nur beim Dorf am Nil Getreide?"
+          en: "Two villages lie in Egypt: one on the Nile, one twenty kilometres away in the desert. Why does grain grow only at the village on the Nile?"
+        options:
+          - text:
+              de: Nur dort regnet es im Sommer genug für das Getreide.
+              en: Only there does it rain enough in summer for the grain.
+            correct: false
+            info:
+              de: In ganz Ägypten regnet es fast nie.
+              en: It hardly ever rains anywhere in Egypt.
+          - text:
+              de: Nur dort kommt Wasser mit fruchtbarem Schlamm auf die Felder.
+              en: Only there does water with fertile mud reach the fields.
+            correct: true
+            info:
+              de: Der Fluss liefert beides, Wasser und Schlamm.
+              en: The river delivers both, water and mud.
+          - text:
+              de: Nur dort scheint die Sonne warm genug für das Getreide.
+              en: Only there is the sun warm enough for the grain.
+            correct: false
+            info:
+              de: Die Sonne scheint auch in der Wüste, meist sogar heißer.
+              en: The sun shines in the desert too, usually even hotter.
+          - text:
+              de: Nur dort haben die Menschen schon Pflüge für das Getreide.
+              en: Only there do people already have ploughs for the grain.
+            correct: false
+            info:
+              de: Werkzeug allein hilft nicht, wenn Wasser und Boden fehlen.
+              en: Tools alone do not help if water and soil are missing.
+        explanation:
+          de: Ohne den Nil gäbe es keine Felder. Deshalb lagen die Dörfer am Fluss.
+          en: Without the Nile there would be no fields. That is why the villages lay on the river.
+      - type: matching
+        id: nil-karte
+        text:
+          de: Ordne jeder Zahl zu, was auf dem Satellitenbild zu sehen ist.
+          en: Match each number to what can be seen in the satellite picture.
+        pairsFrom: material
+        material:
+          - type: labelled-figure
+            image: images/nil-aus-dem-all.jpg
+            legend: false
+            alt:
+              de: "Satellitenbild von Ägypten mit vier Zahlen. 1 steht im dunkelblauen Meer oben, 2 im grünen Fächer, 3 im grünen Streifen in der Mitte unten, 4 im gelbbraunen Sand auf der Seite."
+              en: "Satellite picture of Egypt with four numbers. 1 stands in the dark blue sea at the top, 2 in the green fan, 3 in the green strip at the bottom centre, 4 in the yellow-brown sand on the left."
+            caption:
+              de: "Satellitenbild von Ägypten mit vier Zahlen."
+              en: "Satellite picture of Egypt with four numbers."
+            source: "https://commons.wikimedia.org/wiki/File:Nile_River_and_delta_from_orbit.jpg"
+            author: "Jacques Descloitres, MODIS Rapid Response Team, NASA/GSFC"
+            licence: gemeinfrei
+            labels:
+              - { marker: "1", x: 47, y: 7, text: { de: "Mittelmeer", en: "Mediterranean Sea" } }
+              - { marker: "2", x: 36, y: 25, text: { de: "Nildelta", en: "Nile delta" } }
+              - { marker: "3", x: 37, y: 88, text: { de: "Nil", en: "Nile" } }
+              - { marker: "4", x: 12, y: 45, text: { de: "Wüste", en: "Desert" } }
+        explanation:
+          de: Pflanzen brauchen Wasser. Deshalb sind nur das Delta und der schmale Streifen am Nil grün. Rundherum ist Wüste.
+          en: Plants need water. That is why only the delta and the narrow strip along the Nile are green. All around is desert.
+      - type: multiple-choice
+        id: nil-regen
+        text:
+          de: Die Nilflut bleibt mehrere Jahre aus. Was folgt daraus? Wähle alle richtigen Antworten.
+          en: The Nile flood fails for several years. What follows from this? Choose all correct answers.
+        options:
+          - text:
+              de: "Die Kanäle bleiben voll, weil sie das Wasser der letzten Flut speichern."
+              en: "The canals stay full because they store the water of the last flood."
+            correct: false
+            info:
+              de: "Nach mehreren Jahren ohne Nilflut sind die Kanäle leer."
+              en: "After several years without a Nile flood the canals are empty."
+          - text:
+              de: Der fruchtbare Schlamm erreicht die Felder nicht mehr.
+              en: The fertile mud no longer reaches the fields.
+            correct: true
+            info:
+              de: Ohne Nilflut kommt kein neuer Schlamm.
+              en: Without the Nile flood no new mud arrives.
+          - text:
+              de: "Die Ernten bleiben gleich, weil der alte Schlamm noch viele Jahre reicht."
+              en: "The harvests stay the same because the old mud lasts for many more years."
+            correct: false
+            info:
+              de: "Ohne Wasser wächst auch auf altem Schlamm kein Getreide."
+              en: "Without water no grain grows, not even on old mud."
+          - text:
+              de: Das Getreide wird knapp und die Vorräte schrumpfen.
+              en: The grain becomes scarce and the supplies shrink.
+            correct: true
+            info:
+              de: Wenig wächst, und die Menschen essen die Vorräte auf.
+              en: Little grows, and people eat up the supplies.
+        explanation:
+          de: Die ganze Ernte hing an der Nilflut. Blieb sie aus, drohte deshalb Hunger.
+          en: The whole harvest depended on the Nile flood. So if it failed, hunger threatened.
+      - type: multiple-choice
+        id: nil-folgen
+        text:
+          de: Die Nilflut kommt jedes Jahr, aber nicht jedes Jahr gleich stark. Was taten die Menschen? Wähle alle richtigen Antworten.
+          en: The Nile flood comes every year, but not equally strong every year. What did people do? Choose all correct answers.
+        options:
+          - text:
+              de: Sie legten Vorräte für schlechte Jahre an.
+              en: They stored supplies for bad years.
+            correct: true
+            info:
+              de: Was in guten Jahren übrig blieb, half in schlechten.
+              en: What was left over in good years helped in bad ones.
+          - text:
+              de: Sie zogen nach der Ernte weiter wie Jäger und Sammler.
+              en: They moved on after the harvest like hunter-gatherers.
+            correct: false
+            info:
+              de: Die Bauern waren sesshaft und blieben bei ihren Feldern.
+              en: The farmers were settled and stayed by their fields.
+          - text:
+              de: "Sie legten neue Felder weit weg vom Fluss an, wo keine Flut hinkam."
+              en: "They made new fields far from the river, where no flood reached."
+            correct: false
+            info:
+              de: "Dort fehlen Wasser und Schlamm, und Getreide wächst nicht."
+              en: "Water and mud are missing there, and grain does not grow."
+          - text:
+              de: Sie bauten Kanäle, die das Wasser länger hielten.
+              en: They built canals that kept the water longer.
+            correct: true
+            info:
+              de: Kanäle brachten das Wasser auf mehr Felder.
+              en: Canals brought the water to more fields.
+        explanation:
+          de: "Die Nilflut kam regelmäßig, aber nicht immer gleich stark. Deshalb sorgten die Menschen mit Vorräten und Kanälen vor."
+          en: "The Nile flood came regularly, but not always equally strong. So people prepared with supplies and canals."

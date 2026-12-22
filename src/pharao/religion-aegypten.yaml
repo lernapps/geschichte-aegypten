@@ -1,0 +1,339 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Götter, Gräber und Pyramiden
+  en: Gods, tombs and pyramids
+description:
+  de: Die Götter- und Jenseitsvorstellungen der Ägypter beschreiben und erklären, warum sie Gräber und Pyramiden bauten.
+  en: Describe the Egyptians' ideas of gods and the afterlife and explain why they built tombs and pyramids.
+competencies: [religion-aegypten]
+scope:
+  de: "Die Ägypter verehrten viele Götter, etwa Re (Sonne), Osiris (Tote) und Horus (Beschützer des Pharaos); Priester versorgten den Gott im Tempel. Sie glaubten an ein Jenseits: Im Totengericht wurde das Herz gewogen; der Körper wurde zur Mumie, ins Grab kamen Beigaben. Das Totenbuch des Hunefer ist ein Überrest. Pharaonen wie Cheops ließen Pyramiden als Gräber bauen, später gab es Felsgräber."
+  en: "The Egyptians worshipped many gods, for example Ra (sun), Osiris (the dead) and Horus (protector of the pharaoh); priests looked after the god in the temple. They believed in an afterlife: in the judgement of the dead the heart was weighed; the body became a mummy and grave goods went into the tomb. The Book of the Dead of Hunefer is a source left over from the time. Pharaohs such as Khufu had pyramids built as tombs; later there were rock tombs."
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Sennu im Tempel
+      en: Sennu in the temple
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Warum bauten die Ägypter Gräber und Pyramiden?**
+
+            Sennu bringt seinem Lehrer Papyrus in den Tempel. Dort duftet Weihrauch, ein Räucherwerk. Priester stellen dem Gott Essen hin. Sennu fragt: „Wohnt der Gott hier?“ Ein Priester antwortet: „Ja, der Tempel ist sein Haus. Wir versorgen ihn, damit er uns hilft.“
+
+            Die Ägypter glaubten auch an ein Leben nach dem Tod, das **Jenseits**.
+          en: |
+            **Key question: Why did the Egyptians build tombs and pyramids?**
+
+            Sennu brings papyrus to his teacher in the temple. It smells of incense, a sweet smoke. Priests set out food for the god. Sennu asks: “Does the god live here?” A priest answers: “Yes, the temple is his house. We look after him so that he helps us.”
+
+            The Egyptians also believed in a life after death, the **afterlife**.
+  - type: section
+    id: erklaerung
+    title:
+      de: Götter und Totengericht
+      en: Gods and the judgement of the dead
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die Ägypter glaubten an viele Götter, und jeder hatte seine Aufgabe. **Re** war der Sonnengott. **Osiris** war der Herr der Toten. **Horus**, der Gott mit dem Falkenkopf, war der Beschützer des Pharaos. Den Pharao, den Sohn der Götter, nannte man auch „Abbild des Horus“ auf der Erde.
+
+            Die Ägypter glaubten: Wer starb, kam vor ein Totengericht. Dort wurde sein Herz gewogen. War es so leicht wie die Feder der Wahrheit, durfte der Tote im Jenseits weiterleben.
+
+            Dafür musste der Körper erhalten bleiben. Deshalb machte man aus ihm eine **Mumie**. Ins Grab legte man außerdem **Grabbeigaben**: Essen, Schmuck und Dinge des Alltags.
+          en: |
+            The Egyptians believed in many gods, and each had a task. **Ra** was the sun god. **Osiris** was the lord of the dead. **Horus**, the god with the falcon head, was the protector of the pharaoh. The pharaoh, the son of the gods, was also called the “image of Horus” on earth.
+
+            The Egyptians believed that whoever died came before a judgement of the dead. There the heart was weighed. If it was as light as the feather of truth, the dead person could live on in the afterlife.
+
+            For this the body had to be preserved. This is why it was made into a **mummy**. People also put **grave goods** into the tomb: food, jewellery and things of everyday life.
+      - type: definition
+        term: { de: "Jenseits", en: "Afterlife" }
+        explanation:
+          de: Das Leben nach dem Tod, an das die Ägypter glaubten.
+          en: The life after death that the Egyptians believed in.
+      - type: figure
+        image: images/totengericht-hunefer.jpg
+        alt:
+          de: "Ein bemalter Papyrus. Links geht ein Mann in einem weißen Kleid, hinter einer falkenköpfigen Gestalt. Rechts sitzt in einem Schrein ein grünhäutiger Gott mit weißer Krone, hinter ihm stehen zwei Göttinnen. Über allem stehen Hieroglyphen."
+          en: "A painted papyrus. On the left a man in a white robe walks behind a falcon-headed figure. On the right, in a shrine, sits a green-skinned god with a white crown, with two goddesses standing behind him. Hieroglyphs are written above everything."
+        caption:
+          de: "Aus dem Totenbuch des Hunefer, um 1275 v. Chr.: Horus führt den toten Hunefer zu Osiris. Hinter Osiris stehen zwei Göttinnen. Die Waage ist auf diesem Ausschnitt nicht zu sehen. Das Bild ist eine Quelle, ein Überrest."
+          en: "From the Book of the Dead of Hunefer, about 1275 BC: Horus leads the dead Hunefer to Osiris. Two goddesses stand behind Osiris. The scales are not to be seen in this detail. The picture is a source: remains."
+        source: "https://commons.wikimedia.org/wiki/File:The_judgement_of_the_dead_in_the_presence_of_Osiris_(crop2).jpg"
+        author:
+          {
+            de: "Hunefer, Totenbuch im British Museum (EA 9901), Ausschnitt",
+            en: "Hunefer, Book of the Dead in the British Museum (EA 9901), detail",
+          }
+        licence: gemeinfrei
+      - type: definition
+        term: { de: "Totengericht", en: "Judgement of the dead" }
+        explanation:
+          de: Nach dem Glauben der Ägypter prüften Götter nach dem Tod, ob ein Mensch gut gelebt hatte. Dabei wog man sein Herz.
+          en: According to Egyptian belief, gods checked after death whether a person had lived well. For this the heart was weighed.
+      - type: text
+        text:
+          de: "Wer ließ das Bild malen, wann und wozu? Lies es im Quellenkärtchen nach."
+          en: "Who had the picture painted, when and what for? Look it up in the source card."
+      - type: table
+        caption:
+          { de: "Quellenkärtchen zum Totenbuch des Hunefer", en: "Source card for the Book of the Dead of Hunefer" }
+        rowHeaders: true
+        rows:
+          - [
+              { de: "Was?", en: "What?" },
+              {
+                de: "Eine Papyrusrolle mit Sprüchen und Bildern für das Jenseits",
+                en: "A papyrus roll with spells and pictures for the afterlife",
+              },
+            ]
+          - [
+              { de: "Wer?", en: "Who?" },
+              { de: "Für den Schreiber Hunefer gemalt", en: "Painted for the scribe Hunefer" },
+            ]
+          - [{ de: "Wann?", en: "When?" }, { de: "Um 1275 v. Chr.", en: "About 1275 BC" }]
+          - [
+              { de: "Für wen?", en: "For whom?" },
+              { de: "Für den Toten im Grab", en: "For the dead person in the tomb" },
+            ]
+          - [
+              { de: "Warum?", en: "Why?" },
+              {
+                de: "Die Sprüche sollten ihm im Totengericht helfen.",
+                en: "The spells were meant to help him in the judgement of the dead.",
+              },
+            ]
+          - [{ de: "Überrest oder Tradition?", en: "Remains or tradition?" }, { de: "Überrest", en: "Remains" }]
+      - type: definition
+        term: { de: "Mumie", en: "Mummy" }
+        explanation:
+          de: Ein Körper, den man mit viel Aufwand haltbar machte, damit der Tote im Jenseits weiterleben konnte.
+          en: A body that was preserved with great effort so that the dead person could live on in the afterlife.
+      - type: text
+        text:
+          de: Was sollte ein Toter vor dem Gericht sagen? Hier eine Nacherzählung, kein wörtliches Zitat.
+          en: What was a dead person to say before the judgement? Here is a retelling, not a word-for-word quote.
+      - type: quote
+        text:
+          de: "Ich habe nicht gestohlen. Ich habe niemanden zum Weinen gebracht. Ich habe nicht gelogen."
+          en: "I have not stolen. I have not made anyone weep. I have not lied."
+        origin:
+          author:
+            {
+              de: "Nacherzählung nach dem Totenbuch (eine Darstellung)",
+              en: "Retelling after the Book of the Dead (an account)",
+            }
+          work:
+            {
+              de: "Spruch Nummer 125: Der Tote versichert, nichts Böses getan zu haben",
+              en: "Spell number 125: the dead person declares that they have done no wrong",
+            }
+          year: { de: "nach 1550 v. Chr.", en: "after 1550 BC" }
+        source:
+          {
+            de: "eigene Nacherzählung nach den Sprüchen des Totenbuchs",
+            en: "own retelling after the spells of the Book of the Dead",
+          }
+        licence: CC-BY-4.0
+      - type: text
+        text:
+          de: |
+            Der Glaube bestimmte also, wie man leben sollte.
+
+            Auch die Pharaonen wollten im Jenseits weiterleben. Ihr Grab sollte den Körper schützen und den Weg ins Jenseits sichern. Im Alten Reich, also in früher Zeit, ließen sie sich deshalb in riesigen **Pyramiden** bestatten, zum Beispiel Pharao Cheops um 2560 v. Chr. Später baute man Gräber in den Fels.
+
+            Das Bild vom Totengericht zeigt, was man glaubte, nicht was geschah. Und es sagt nichts darüber, ob alle so eine Rolle hatten.
+
+            Damit ist das Merkmal **Religion** abgehakt.
+          en: |
+            So belief decided how people should live.
+
+            The pharaohs, too, wanted to live on in the afterlife. Their tomb was to protect the body and secure the way into the afterlife. So in the Old Kingdom, in early times, they had themselves buried in huge **pyramids**, for example Pharaoh Khufu around 2560 BC. Later, tombs were cut into the rock.
+
+            The picture of the judgement shows what people believed, not what happened. And it does not tell us whether everyone had such a scroll.
+
+            With this the feature **religion** is ticked off.
+      - type: figure
+        image: images/tutanchamun-maske.jpg
+        alt:
+          de: Foto einer goldenen Totenmaske mit einem blau-gold gestreiften Kopftuch. Das Gesicht ist ruhig, die Augen sind dunkel umrandet.
+          en: Photo of a golden death mask with a blue-and-gold striped head cloth. The face is calm, the eyes are outlined in dark.
+        caption:
+          de: Goldene Totenmaske des Tutanchamun, um 1323 v. Chr. Sie lag im Grab und ist eine Quelle für den Jenseitsglauben. Foto von 2002.
+          en: Golden death mask of Tutankhamun, about 1323 BC. It lay in the tomb and is a source for belief in the afterlife. Photo from 2002.
+        source: https://commons.wikimedia.org/wiki/File:Tutanchamun_Maske.jpg
+        author: MykReeve
+        licence: CC-BY-SA-3.0
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - type: multiple-choice
+        id: religion-quelle
+        text:
+          de: Welche Schlüsse darf man aus diesem Bild ziehen? Wähle alle richtigen Antworten.
+          en: Which conclusions may you draw from this picture? Choose all correct answers.
+        material:
+          - type: figure
+            image: images/totengericht-hunefer.jpg
+            alt:
+              de: Ein bemalter Papyrus. Links geht ein Mann in einem weißen Kleid hinter einer falkenköpfigen Gestalt. Rechts sitzt in einem Schrein ein grünhäutiger Gott mit weißer Krone, hinter ihm stehen zwei Göttinnen.
+              en: A painted papyrus. On the left a man in a white robe walks behind a falcon-headed figure. On the right, in a shrine, sits a green-skinned god with a white crown, with two goddesses standing behind him.
+            caption:
+              de: Szene aus dem Totenbuch des Hunefer.
+              en: Scene from the Book of the Dead of Hunefer.
+            source: https://commons.wikimedia.org/wiki/File:The_judgement_of_the_dead_in_the_presence_of_Osiris_(crop2).jpg
+            author:
+              de: Hunefer, Totenbuch im British Museum (EA 9901), Ausschnitt
+              en: Hunefer, Book of the Dead in the British Museum (EA 9901), detail
+            licence: gemeinfrei
+        options:
+          - text:
+              de: "Das Bild beweist, dass Hunefer nach dem Tod wirklich vor einem Gott stand."
+              en: "The picture proves that Hunefer really stood before a god after death."
+            correct: false
+            info:
+              de: "Das Bild zeigt, was man glaubte und hoffte, nicht was wirklich geschah."
+              en: "The picture shows what people believed and hoped, not what really happened."
+          - text:
+              de: "Wer so ein Bild für sein Grab malen ließ, hoffte auf ein Leben nach dem Tod."
+              en: "Whoever had such a picture painted for the tomb hoped for a life after death."
+            correct: true
+            info:
+              de: "Sonst hätte man dem Toten diese Hilfe nicht mitgegeben."
+              en: "Otherwise people would not have given the dead person this help."
+          - text:
+              de: "Das Bild zeigt, dass sich alle Menschen in Ägypten so eine Rolle leisten konnten."
+              en: "The picture shows that all people in Egypt could afford such a scroll."
+            correct: false
+            info:
+              de: "Die Rolle wurde für einen Schreiber gemalt. Über alle anderen sagt sie nichts."
+              en: "The scroll was painted for one scribe. It says nothing about all the others."
+          - text:
+              de: "Auch ein Schreiber musste sich, so glaubte man, nach dem Tod vor Göttern verantworten."
+              en: "People believed that even a scribe had to answer to gods after death."
+            correct: true
+            info:
+              de: "Hunefer war Schreiber, und er wird zu einem Gott geführt."
+              en: "Hunefer was a scribe, and he is led to a god."
+        explanation:
+          de: Das Bild ist eine Quelle dafür, dass die Ägypter an ein Jenseits glaubten.
+          en: The picture is a source showing that the Egyptians believed in an afterlife.
+      - type: definition
+        term: { de: "Grabbeigaben", en: "Grave goods" }
+        explanation:
+          de: Dinge, die man einem Toten mit ins Grab legte, zum Beispiel Essen und Schmuck.
+          en: Things that were put into the tomb with a dead person, for example food and jewellery.
+      - type: matching
+        id: religion-goetter
+        text:
+          de: Welcher Gott gehört zu welcher Aufgabe?
+          en: Which god belongs to which task?
+        pairs:
+          - { left: { de: "Re", en: "Ra" }, right: { de: "Sonnengott", en: "Sun god" } }
+          - { left: { de: "Osiris", en: "Osiris" }, right: { de: "Herr der Toten", en: "Lord of the dead" } }
+          - {
+              left: { de: "Horus", en: "Horus" },
+              right: { de: "Beschützer des Pharaos", en: "Protector of the pharaoh" },
+            }
+        distractors:
+          - { de: "Gott der Nilflut", en: "God of the Nile flood" }
+        explanation:
+          de: Jeder Gott hatte seine Aufgabe. Re stand für die Sonne, Osiris für das Reich der Toten, Horus für den Schutz des Pharaos.
+          en: Each god had a task. Ra stood for the sun, Osiris for the realm of the dead, Horus for the protection of the pharaoh.
+      - type: ordering
+        id: religion-weg
+        text:
+          de: "Ein Mensch ist gestorben. Wie stellten sich die Ägypter seinen Weg ins Jenseits vor? Bringe die Schritte in die richtige Reihenfolge, den ersten Schritt zuerst."
+          en: "A person has died. How did the Egyptians imagine their way into the afterlife? Put the steps in the right order, the first step first."
+        items:
+          - { de: "Der Körper wird zur Mumie gemacht.", en: "The body is made into a mummy." }
+          - {
+              de: "Der Tote wird mit Grabbeigaben im Grab beigesetzt.",
+              en: "The dead person is buried in the tomb with grave goods.",
+            }
+          - { de: "Im Totengericht wird sein Herz gewogen.", en: "In the judgement of the dead the heart is weighed." }
+          - { de: "Der Tote lebt im Jenseits weiter.", en: "The dead person lives on in the afterlife." }
+        explanation:
+          de: Zuerst sorgten die Lebenden dafür, dass der Körper erhalten blieb. Dann entschied das Totengericht, ob der Tote im Jenseits weiterleben durfte.
+          en: First the living made sure that the body was preserved. Then the judgement of the dead decided whether the dead person could live on in the afterlife.
+      - type: single-choice
+        id: religion-pyramide
+        text:
+          de: Wozu ließen sich Pharaonen im Alten Reich Pyramiden bauen?
+          en: What did pharaohs in the Old Kingdom have pyramids built for?
+        options:
+          - text:
+              de: Als Wohnung, in der der Pharao als Gott über dem Volk lebte
+              en: As a home in which the pharaoh lived as a god above the people
+            correct: false
+            info:
+              de: Die Pharaonen wohnten in Palästen.
+              en: The pharaohs lived in palaces.
+          - text:
+              de: Als Grab, das den Körper schützen und den Weg ins Jenseits sichern sollte
+              en: As a tomb meant to protect the body and secure the way to the afterlife
+            correct: true
+            info:
+              de: Die Pyramide war ein Grab, kein Haus.
+              en: The pyramid was a tomb, not a house.
+          - text:
+              de: Als Festung, die das Land am Nil vor Feinden schützen sollte
+              en: As a fortress meant to protect the land on the Nile from enemies
+            correct: false
+            info:
+              de: Pyramiden hatten keine Tore und keine Mauern zur Verteidigung.
+              en: Pyramids had no gates and no walls for defence.
+          - text:
+              de: Als Tempel, in dem das Volk täglich zu den Göttern betete
+              en: As a temple in which the people prayed to the gods every day
+            correct: false
+            info:
+              de: Das Volk durfte die Pyramide nicht betreten. Ein Tempel war etwas anderes.
+              en: The people were not allowed into the pyramid. A temple was something else.
+        explanation:
+          de: Die Pharaonen ließen Pyramiden bauen, weil sie an ein Jenseits glaubten.
+          en: The pharaohs had pyramids built because they believed in an afterlife.
+      - type: single-choice
+        id: religion-beigaben
+        text:
+          de: Archäologen finden in einem Grab Brot, Bier und einen Spiegel. Was schließen sie daraus?
+          en: Archaeologists find bread, beer and a mirror in a tomb. What do they conclude from this?
+        options:
+          - text:
+              de: Der Tote war ein Bauer, der Brot und Bier selbst gemacht hatte.
+              en: The dead person was a farmer who had made bread and beer himself.
+            correct: false
+            info:
+              de: Brot und Bier waren Beigaben, kein Hinweis auf den Beruf.
+              en: Bread and beer were grave goods, no sign of the profession.
+          - text:
+              de: Räuber haben das Grab ausgeräumt und es später wieder gefüllt.
+              en: Robbers emptied the tomb and later filled it again.
+            correct: false
+            info:
+              de: Räuber nehmen Dinge, sie legen keine Dinge hinein.
+              en: Robbers take things, they do not put things in.
+          - text:
+              de: Die Ägypter glaubten, der Tote braucht diese Dinge im Jenseits.
+              en: The Egyptians believed the dead person needs these things in the afterlife.
+            correct: true
+            info:
+              de: Grabbeigaben zeigen den Glauben an ein Leben nach dem Tod.
+              en: Grave goods show the belief in a life after death.
+          - text:
+              de: Die Götter aßen lieber Brot und Bier als Opfertiere.
+              en: The gods preferred to eat bread and beer rather than sacrificial animals.
+            correct: false
+            info:
+              de: Beigaben waren für den Toten bestimmt, nicht für die Götter.
+              en: Grave goods were meant for the dead person, not for the gods.
+        explanation:
+          de: Grabbeigaben sind eine Quelle. Aus ihnen kann man auf den Glauben schließen.
+          en: Grave goods are a source. From them you can conclude what people believed.

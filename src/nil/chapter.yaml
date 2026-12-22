@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Leben am Nil
+  en: Life on the Nile
+summary:
+  de: "Leitfrage: Warum entstand ausgerechnet am Nil eine Hochkultur?"
+  en: "Key question: Why did an advanced civilisation grow up on the Nile of all places?"
+pages: [wiederholung, nil-und-hochkultur, merkmale-hochkultur, hieroglyphen, leistungen-aegypten]

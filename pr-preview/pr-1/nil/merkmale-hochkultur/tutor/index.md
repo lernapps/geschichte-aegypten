@@ -45,27 +45,35 @@ Die Merkmale einer Hochkultur nennen und am alten Ägypten zeigen.
 
 **Leitfrage: Woran erkennt man eine Hochkultur?**
 
-Nach der Ernte steht Sennu vor den Getreidespeichern. Sein Vater hat viele Säcke gebracht. Ein Beamter prüft sie, ein Schreiber schreibt die Zahl auf. Beide ernten nicht selbst. Trotzdem haben sie Arbeit. Warum können sie das? Weil die Bauern **mehr ernten, als sie selbst essen**.
+Nach der Ernte steht Sennu vor den Getreidespeichern. Sein Vater hat viele Säcke gebracht, denn die Bauern müssen dem Staat Getreide abgeben. Ein Beamter prüft die Säcke, ein Schreiber schreibt die Zahl auf.
 
-Das ist der Anfang einer Kette: Das Land gibt einen **Überschuss**. Ein Teil der Menschen muss nicht mehr nur Felder bestellen. Sie können andere Aufgaben übernehmen. Das nennt man **Arbeitsteilung**. So entstehen Herrscher, Beamte, Priester, Schreiber und Handwerker.
+Beamter und Schreiber ernten nicht selbst. Trotzdem haben sie genug zu essen. Das geht, weil die Bauern **mehr ernten, als sie selbst essen**.
+
+Damit beginnt eine Kette: Die Bauern haben einen **Überschuss**. Deshalb müssen nicht mehr alle Menschen Felder bestellen. Manche können andere Aufgaben übernehmen.
+
+Das nennt man **Arbeitsteilung**. So entstehen Herrscher, Beamte, Priester, Schreiber und Handwerker.
+
+Welche Merkmale hat eine Hochkultur, und wie sahen sie in Ägypten aus? Das zeigt die Tabelle.
 
 ### Die Checkliste der Hochkultur
 
-Sieben Merkmale einer Hochkultur und was sie in Ägypten waren:
-- Merkmal | Das heißt, in Ägypten
-- Fluss und Landwirtschaft | Große Ernten sichern Nahrung. In Ägypten: der Nil und seine Flut.
+Sieben Merkmale einer Hochkultur, also einer frühen Gesellschaft mit Staat:
+- Merkmal | Was heißt das, und wie war es in Ägypten?
+- Fluss und Landwirtschaft | Große Ernten sichern die Nahrung. In Ägypten sorgte dafür die Nilflut.
 - Arbeitsteilung | Nicht jeder macht alles. In Ägypten: Bauern, Handwerker und Schreiber.
 - Herrscher | Einer lenkt den Staat. In Ägypten: der Pharao.
 - Verwaltung | Beamte führen die Geschäfte des Staates. In Ägypten: Wesir und Beamte.
 - Schrift | Man hält Wissen fest. In Ägypten: Hieroglyphen.
 - Religion | Gemeinsamer Glaube an Götter. In Ägypten: Tempel und Gräber.
-- Bauwerke | Große Bauten, für alle sichtbar. In Ägypten: Pyramiden.
+- Große Bauwerke | Riesige Bauten, für alle sichtbar. In Ägypten: Pyramiden.
 
-Eine **Hochkultur** erfüllt viele dieser Merkmale zugleich. Ein Dorf mit Bauern hat nur das erste. In diesem Kapitel hakst du **Fluss und Landwirtschaft**, **Arbeitsteilung**, **Schrift** und **Bauwerke** ab. Im nächsten Kapitel folgen Herrscher, Verwaltung und Religion.
+Eine **Hochkultur** hat viele dieser Merkmale zugleich. Ein Dorf mit Bauern hat nur das erste.
+
+In diesem Kapitel findest du vier Merkmale in Ägypten und hakst sie im Kopf ab: **Fluss und Landwirtschaft**, **Arbeitsteilung**, **Schrift** und **große Bauwerke**. Anklicken musst du nichts. Herrscher, Verwaltung und Religion folgen im nächsten Kapitel.
 
 - **Überschuss**: Mehr, als man selbst braucht, zum Beispiel mehr Getreide, als die Bauern essen.
 
-- **Arbeitsteilung**: Jeder macht eine andere Aufgabe, zum Beispiel Felder bestellen, schreiben oder bauen.
+- **Arbeitsteilung**: Die Menschen teilen die Arbeit unter sich auf: Die einen bestellen Felder, andere schreiben oder bauen.
 
 ### Üben
 
@@ -82,17 +90,17 @@ Eine **Hochkultur** erfüllt viele dieser Merkmale zugleich. Ein Dorf mit Bauern
 - Aufgabe: Wie führt der Nil zur Arbeitsteilung? Bringe die Kette in die richtige Reihenfolge, der Anfang zuerst.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Der Nil bringt Wasser und Schlamm auf die Felder., 2. Die Bauern ernten mehr, als sie selbst essen., 3. Ein Teil der Menschen muss nicht mehr nur Felder bestellen., 4. Es entstehen Schreiber, Beamte und Handwerker.
-- Erklärung: Erst der Überschuss macht Arbeitsteilung möglich. Wer nicht mehr alle Zeit für die Felder braucht, kann andere Aufgaben übernehmen.
+- Erklärung: Erst der Überschuss macht Arbeitsteilung möglich, weil dann nicht mehr alle für das Essen arbeiten müssen.
 - Link: [../?via=tutor#merkmale-kette](../?via=tutor#merkmale-kette)
 
 ### Aufgabe merkmale-beispiele
 
-- Aufgabe: Drei Reiche aus der Frühzeit werden beschrieben. Welches ist eine Hochkultur?
+- Aufgabe: Hier werden drei Länder aus sehr alter Zeit beschrieben. Welches ist eine Hochkultur?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Bauern und Handwerker, ein König, Beamte und Schreiber, Tempel und große Gräber. – Hier sind Arbeitsteilung, Herrscher, Verwaltung, Schrift, Religion und Bauwerke zusammen.
-  - ✗ Bauern am Fluss, ein Dorfältester, Tauschhandel und ein jährliches Erntefest. – Es fehlen Staat, Verwaltung, Schrift und Bauwerke.
+  - ✗ Bauern am Fluss, ein Dorfältester, Tauschhandel und ein jährliches Erntefest. – Es fehlen Herrscher, Verwaltung, Schrift und große Bauwerke.
   - ✗ Jäger und Hirten, ein starker Anführer, Höhlenbilder und ein großes Lagerfeuer. – Ohne Ackerbau gibt es keinen Überschuss und keine Arbeitsteilung.
+  - ✓ Bauern und Handwerker, ein König, Beamte und Schreiber, Tempel und große Gräber. – Hier kommen Arbeitsteilung, Herrscher, Verwaltung, Schrift, Religion und große Bauwerke zusammen.
 - Lösung: Bauern und Handwerker, ein König, Beamte und Schreiber, Tempel und große Gräber.
 - Erklärung: Eine Hochkultur erkennt man an mehreren Merkmalen zugleich, nicht an einem einzigen.
 - Link: [../?via=tutor#merkmale-beispiele](../?via=tutor#merkmale-beispiele)
@@ -102,12 +110,12 @@ Eine **Hochkultur** erfüllt viele dieser Merkmale zugleich. Ein Dorf mit Bauern
 - Aufgabe: Ein Land hat große Ernten, Bauern, Handwerker und einen König. Beamte und Schrift gibt es nicht, der König merkt sich alles. Warum wird das bald schwierig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der König kann sich nicht alle Vorräte und Abgaben merken. – Ein großer Staat braucht Verwaltung und Schrift.
   - ✗ Die Handwerker arbeiten ohne Beamte langsamer, weil Werkzeug fehlt. – Werkzeug hängt nicht von Beamten ab.
-  - ✗ Die Bauern ernten ohne Beamte weniger, weil keiner das Wetter vorhersagt. – Die Ernte hängt vom Nil ab, nicht von Beamten.
-  - ✗ Der König verliert seinen Titel, weil nur Beamte Könige ernennen. – Der König erbt sein Amt, Beamte ernennen ihn nicht.
+  - ✗ Die Bauern ernten ohne Beamte weniger, weil keiner das Wetter vorhersagt. – Die Ernte hängt von der Nilflut ab, nicht von Beamten.
+  - ✗ Ohne Schrift können Bauern und Handwerker ihre Waren nicht mehr tauschen. – Tauschen geht auch ohne Schrift, man einigt sich mit Worten.
+  - ✓ Der König kann sich nicht alle Vorräte und Abgaben merken. – In einem großen Staat fallen mehr Zahlen an, als ein Mensch behalten kann.
 - Lösung: Der König kann sich nicht alle Vorräte und Abgaben merken.
-- Erklärung: Mit der Größe des Landes wächst die Arbeit des Staates. Darum entstehen Beamte und Schrift.
+- Erklärung: Je größer das Land ist, desto mehr Arbeit hat der Staat. Deshalb braucht er Beamte und Schrift.
 - Link: [../?via=tutor#merkmale-dorf](../?via=tutor#merkmale-dorf)
 
 ### Aufgabe merkmale-arbeitsteilung
@@ -115,5 +123,5 @@ Eine **Hochkultur** erfüllt viele dieser Merkmale zugleich. Ein Dorf mit Bauern
 - Aufgabe: Wer macht in Ägypten welche Aufgabe? Ordne zu, woran man die Arbeitsteilung erkennt.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Schreiber – Hält Abgaben und Vorräte in Listen fest; Priester – Pflegt den Tempel und bringt den Göttern Opfer dar; Bauer – Erzeugt das Getreide, von dem alle leben; Handwerker – Stellt Werkzeug, Gefäße und Schmuck her
-- Erklärung: Jeder macht eine andere Aufgabe. Das ist Arbeitsteilung, und sie lebt vom Überschuss der Bauern.
+- Erklärung: Jeder dieser Menschen hat eine andere Aufgabe. Diese Arbeitsteilung gelingt nur, weil der Bauer mehr erntet, als er selbst isst.
 - Link: [../?via=tutor#merkmale-arbeitsteilung](../?via=tutor#merkmale-arbeitsteilung)

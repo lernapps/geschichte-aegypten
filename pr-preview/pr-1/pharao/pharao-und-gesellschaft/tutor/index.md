@@ -43,23 +43,37 @@ Die Herrschaft des Pharaos und den Aufbau der ägyptischen Gesellschaft als Pyra
 
 ### Wer sagt dir, was du tun sollst?
 
+Wann lebten die Menschen, um die es hier geht? Das zeigt dir der Zeitstrahl.
+
 Interaktiv: Zeitstrahl: Ägypten liegt in der Antike, von etwa 3000 v. Chr. bis 30 v. Chr. Davor liegt die Jungsteinzeit (um 5500 v. Chr.).
 
 **Leitfrage: Wer herrschte in Ägypten, und wer arbeitete für wen?**
 
-**Sennu** ist ein erfundener Junge, der in Ägypten Schreiber werden will. Heute bringt er seinem Vater, einem Bauern, die Abgaben auf. Ein Beamter prüft sie. Sennu fragt sich: Wem gehört das Getreide am Ende? Wer sagt dem Beamten, was er tun soll? Am Ende des Wegs steht ein einziger Mensch: der **Pharao**.
+**Sennu** ist ein erfundener Junge, der in Ägypten Schreiber werden will. Heute bringt er mit seinem Vater, einem Bauern, die Abgaben zu einem Beamten. Der Beamte prüft sie genau, denn auch er hat Befehle zu befolgen.
+
+Sennu fragt sich: Wem gehört das Getreide am Ende? Und wer sagt dem Beamten, was er tun soll? Am Ende des Wegs steht ein einziger Mensch: der **Pharao**.
 
 ### Die Gesellschaftspyramide
 
-Eine **Gesellschaft** ist die Ordnung, in der Menschen zusammenleben: Wer hat welche Aufgabe, und wer darf was bestimmen? In Ägypten sah diese Ordnung aus wie eine Pyramide. Oben stehen wenige Menschen mit viel Macht, unten die meisten Menschen, die arbeiten.
+Eine **Gesellschaft** ist die Ordnung, in der Menschen zusammenleben. Zu ihr gehört: Wer hat welche Aufgabe, und wer darf was bestimmen? In Ägypten sah diese Ordnung aus wie eine Pyramide.
+
+Wer hatte viel Macht, und wie viele Menschen gehörten zu jeder Stufe? Das zeigt dir das Schaubild.
 
 - **Abgaben**: Ein Teil der Ernte oder des Besitzes, den man dem Staat gibt.
 
-Bild: Eine Pyramide aus fünf Stufen. Oben steht 1 der Pharao, darunter 2 der Wesir und die Oberpriester, dann 3 Beamte und Schreiber, dann 4 Handwerker und Händler. Ganz unten steht 5 die breiteste Stufe mit den Bauern. Über der Spitze steht der Pfeil für wenige Menschen, unter der Basis der Pfeil für die meisten Menschen. Bildunterschrift: Die Gesellschaft Ägyptens als Pyramide. Je höher die Stufe, desto mehr Macht und desto weniger Menschen. Darstellung (eigene Zeichnung). Beschriftungen: ▲ Wenige Menschen, 1 Pharao, 2 Wesir und Oberpriester, 3 Beamte und Schreiber, 4 Handwerker und Händler, 5 Bauern und Arbeiter, ▼ Die meisten Menschen
+Bild: Eine Pyramide aus fünf Stufen. Oben steht 1 der Pharao, darunter 2 der Wesir und die Oberpriester, dann 3 Beamte und Schreiber, dann 4 Handwerker und Händler. Ganz unten steht 5 die breiteste Stufe mit den Bauern. Über der Spitze steht ein Pfeil für wenige Menschen, unter der Basis ein Pfeil für die meisten Menschen. Bildunterschrift: Die Gesellschaft Ägyptens als Pyramide. Je höher die Stufe, desto mehr Macht hatten ihre Menschen und desto weniger waren es. Eigene Zeichnung. Beschriftungen: ▲ Wenige Menschen, 1 Pharao, 2 Wesir und Oberpriester, 3 Beamte und Schreiber, 4 Handwerker und Händler, 5 Bauern, ▼ Die meisten Menschen
 
-Der **Pharao** ist der König. Er gilt als Sohn der Götter und gilt als Besitzer des ganzen Landes. Der **Wesir** ist sein erster Beamter. Er leitet die Verwaltung. **Beamte** sammeln Abgaben und führen Listen, **Schreiber** wie Sennu schreiben alles auf. Die Bauern bilden die breiteste Stufe. Sie liefern einen Teil der Ernte ab und müssen auch für den Pharao arbeiten, zum Beispiel an Bauwerken.
+Der **Pharao** war der König. Er galt als Sohn der Götter und als Besitzer des ganzen Landes. Deshalb forderte er von den Bauern einen Teil der Ernte. Damit versorgte er seinen Staat und ließ bauen.
 
-- **Pharao**: Der König von Ägypten. Er galt auch als Sohn der Götter.
+Allein konnte der Pharao das große Land nicht lenken. Dafür hatte er den **Wesir**, seinen höchsten Beamten. Der Wesir leitete die Verwaltung. Die **Oberpriester** standen an der Spitze der Priester, die den Göttern dienten.
+
+**Beamte** sammelten die Abgaben ein. **Schreiber**, wie Sennu einer werden will, führten Listen. So wusste der Staat, wer was abgegeben hatte. Dafür versorgte er Beamte und Schreiber mit Getreide. **Handwerker** stellten Dinge her, **Händler** tauschten Waren.
+
+Die Bauern bildeten die breiteste Stufe. Sie ernährten das Land, bestimmten aber wenig. Es war ihre Pflicht, einen Teil der Ernte abzuliefern. Außerdem mussten sie zeitweise Dienst leisten, also für den Pharao arbeiten, zum Beispiel an Bauwerken.
+
+Warum gehorchten sie? Der Pharao galt als Sohn der Götter. Er sollte für gute Ernten, Gerechtigkeit und Schutz vor Feinden sorgen.
+
+- **Pharao**: Der König von Ägypten. Er galt als Sohn der Götter.
 
 - **Wesir**: Der höchste Beamte des Pharaos. Er leitete die Verwaltung.
 
@@ -75,9 +89,11 @@ Der **Pharao** ist der König. Er gilt als Sohn der Götter und gilt als Besitze
 
 - Aufgabe `pyramide-sklaven` (unten)
 
+**Wer baute die Pyramiden aus Stein?** Vor allem Bauern, die dafür zeitweise Dienst leisteten. Sklaven und Kriegsgefangene arbeiteten auch in Ägypten, aber sie waren nicht die meisten Bauleute.
+
 **Merke: Merke**
 
-Die Pyramide ist ein vereinfachtes Bild für die Ordnung der Gesellschaft. Sie sagt nichts über die Bauwerke. Die großen Pyramiden bauten vor allem Bauern, die dafür Dienst leisteten. Sklaven und Kriegsgefangene arbeiteten auch in Ägypten, aber es waren nicht die meisten.
+Die Gesellschaftspyramide ist ein vereinfachtes Bild für die Ordnung der Gesellschaft und kein Bauwerk. Die großen Pyramiden aus Stein bauten vor allem Bauern.
 
 - Aufgabe `pyramide-befehl` (unten)
 
@@ -85,7 +101,7 @@ Die Pyramide ist ein vereinfachtes Bild für die Ordnung der Gesellschaft. Sie s
 
 - Aufgabe: Ordne jeder Zahl die Stufe der Gesellschaft zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: 1 – Pharao; 2 – Wesir und Oberpriester; 3 – Beamte und Schreiber; 4 – Handwerker und Händler; 5 – Bauern und Arbeiter
+- Lösung: 1 – Pharao; 2 – Wesir und Oberpriester; 3 – Beamte und Schreiber; 4 – Handwerker und Händler; 5 – Bauern
 - Erklärung: Oben steht der Pharao mit der meisten Macht. Je weiter unten, desto mehr Menschen gehören zur Stufe. Die Bauern sind die breiteste Stufe.
 - Link: [../?via=tutor#pyramide-stufen](../?via=tutor#pyramide-stufen)
 
@@ -94,12 +110,12 @@ Die Pyramide ist ein vereinfachtes Bild für die Ordnung der Gesellschaft. Sie s
 - Aufgabe: Ein Mann schreibt Listen für den Wesir, bekommt sein Getreide vom Staat und bestellt selbst keine Felder. Zu welcher Stufe der Pyramide gehört er?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Zu den Beamten und Schreibern – Wer schreibt und Listen führt, arbeitet in der Verwaltung. Sennu wird so einer, aber ein Aufstieg vom Bauern war selten.
-  - ✗ Zu Wesir und Oberpriestern – Der Wesir leitet die Verwaltung. Der Mann arbeitet ihm nur zu.
+  - ✗ Zu Wesir und Oberpriestern – Der Wesir leitet die Verwaltung. Der Mann hilft ihm nur dabei.
   - ✗ Zu den Handwerkern und Händlern – Handwerker stellen Dinge her. Er schreibt Listen.
-  - ✗ Zu den Bauern und Arbeitern – Bauern bestellen Felder. Er tut das nicht.
+  - ✓ Zu den Beamten und Schreibern – Wer schreibt und Listen führt, arbeitet in der Verwaltung. Das will auch Sennu. Dass ein Bauernsohn so weit aufstieg, war aber selten.
+  - ✗ Zu den Bauern auf den Feldern – Bauern bestellen Felder. Er tut das nicht.
 - Lösung: Zu den Beamten und Schreibern
-- Erklärung: Schreiber waren wichtig, denn ohne Listen konnte der Staat keine Abgaben einsammeln.
+- Erklärung: Schreiber waren wichtig, denn ohne Listen hätte der Staat nicht gewusst, wer seine Abgaben geliefert hat.
 - Link: [../?via=tutor#pyramide-sennu](../?via=tutor#pyramide-sennu)
 
 ### Aufgabe pyramide-bauern
@@ -107,12 +123,12 @@ Die Pyramide ist ein vereinfachtes Bild für die Ordnung der Gesellschaft. Sie s
 - Aufgabe: Was stimmt über die Bauern in Ägypten? Wähle alle richtigen Aussagen.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie waren die meisten Menschen und standen darum unten. – Die Pyramide ist unten am breitesten.
+  - ✗ Sie wählten den Wesir, der in ihrem Namen sprach. – Der Pharao bestimmte, wer Wesir wurde. Die Bauern durften nicht mitreden.
+  - ✓ Sie waren die meisten Menschen und standen deshalb unten. – Die Pyramide ist unten am breitesten.
+  - ✗ Sie bekamen ihr Land vom Pharao geschenkt und gaben nichts ab. – Das Land galt als Besitz des Pharaos, deshalb gaben sie Abgaben.
   - ✓ Sie gaben dem Staat einen Teil ihrer Ernte als Abgaben. – Beamte sammelten die Abgaben ein.
-  - ✓ Sie leisteten zeitweise Dienst am Bau von Tempeln und Gräbern. – Dieser Dienst für den Staat war Pflicht.
-  - ✗ Sie wählten den Wesir, der in ihrem Namen sprach. – Der Pharao ernannte den Wesir, die Bauern hatten keine Stimme.
-  - ✗ Sie bekamen ihr Land vom Pharao geschenkt und gaben nichts ab. – Das Land galt als das des Pharaos, und sie gaben Abgaben.
-- Lösung: Sie waren die meisten Menschen und standen darum unten.; Sie gaben dem Staat einen Teil ihrer Ernte als Abgaben.; Sie leisteten zeitweise Dienst am Bau von Tempeln und Gräbern.
+  - ✓ Sie leisteten zeitweise Dienst am Bau von Tempeln und Gräbern. – Dieser Dienst für den Pharao war Pflicht.
+- Lösung: Sie waren die meisten Menschen und standen deshalb unten.; Sie gaben dem Staat einen Teil ihrer Ernte als Abgaben.; Sie leisteten zeitweise Dienst am Bau von Tempeln und Gräbern.
 - Erklärung: Die Bauern ernährten das Land und dienten dem Pharao. Macht über ihn hatten sie nicht.
 - Link: [../?via=tutor#pyramide-bauern](../?via=tutor#pyramide-bauern)
 
@@ -121,12 +137,12 @@ Die Pyramide ist ein vereinfachtes Bild für die Ordnung der Gesellschaft. Sie s
 - Aufgabe: Wer baute vor allem die großen Pyramiden?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Bauern, die zeitweise Dienst für den Pharao leisteten – Forscher nehmen das an, auch weil man Arbeitersiedlungen fand.
-  - ✗ Sklaven, die aus fremden Ländern verschleppt wurden – Es gab Sklaven, aber nicht als Mehrheit am Bau.
+  - ✗ Sklaven, die aus fremden Ländern verschleppt wurden – Es gab Sklaven, aber auf den Baustellen waren sie nicht die Mehrheit.
   - ✗ Soldaten, die der Pharao im Krieg gefangen nahm – Kriegsgefangene arbeiteten auch, bauten aber nicht allein.
   - ✗ Fremde Baumeister, die dafür gut bezahlt wurden – Die Bauleiter waren Ägypter im Dienst des Pharaos.
+  - ✓ Bauern, die zeitweise Dienst für den Pharao leisteten – Forscher nehmen das an, auch weil sie Siedlungen für die Bauleute gefunden haben.
 - Lösung: Bauern, die zeitweise Dienst für den Pharao leisteten
-- Erklärung: Die Pyramide als Bild der Gesellschaft und die Pyramide als Bauwerk sind zwei verschiedene Dinge.
+- Erklärung: Die Pyramide als Bild für die Gesellschaft ist etwas anderes als die Pyramide als Bauwerk.
 - Link: [../?via=tutor#pyramide-sklaven](../?via=tutor#pyramide-sklaven)
 
 ### Aufgabe pyramide-befehl

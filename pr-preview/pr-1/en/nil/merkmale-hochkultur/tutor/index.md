@@ -45,15 +45,21 @@ Name the features of an advanced civilisation and show them in ancient Egypt.
 
 **Key question: How do you recognise an advanced civilisation?**
 
-After the harvest Sennu stands in front of the granaries. His father has brought many sacks. An official checks them, a scribe writes down the number. Neither of them harvests. Still, they have work. Why can they? Because the farmers **harvest more than they eat themselves**.
+After the harvest Sennu stands in front of the granaries. His father has brought many sacks, because the farmers have to hand over grain to the state. An official checks the sacks, a scribe writes down the number.
 
-This is the start of a chain: the land gives a **surplus**. Some people no longer have to work the fields all the time. They can take on other tasks. This is called **division of labour**. This is how rulers, officials, priests, scribes and craftspeople come about.
+The official and the scribe do not harvest themselves. Still, they have enough to eat. This works because the farmers **harvest more than they eat themselves**.
+
+This starts a chain: the farmers have a **surplus**. So not everyone has to work the fields any more. Some people can take on other tasks.
+
+This is called **division of labour**. This is how rulers, officials, priests, scribes and craftspeople come about.
+
+Which features does an advanced civilisation have, and what did they look like in Egypt? The table shows it.
 
 ### The checklist of an advanced civilisation
 
-Seven features of an advanced civilisation and what they were in Egypt:
-- Feature | It means, in Egypt
-- River and farming | Big harvests secure food. In Egypt: the Nile and its flood.
+Seven features of an advanced civilisation, that is, an early society with a state:
+- Feature | What does it mean, and what was it like in Egypt?
+- River and farming | Big harvests secure food. In Egypt the Nile flood made them possible.
 - Division of labour | Not everyone does everything. In Egypt: farmers, craftspeople and scribes.
 - Ruler | One person leads the state. In Egypt: the pharaoh.
 - Administration | Officials run the business of the state. In Egypt: vizier and officials.
@@ -61,11 +67,13 @@ Seven features of an advanced civilisation and what they were in Egypt:
 - Religion | Shared belief in gods. In Egypt: temples and tombs.
 - Great buildings | Large buildings that everyone can see. In Egypt: pyramids.
 
-An **advanced civilisation** meets many of these features at the same time. A village of farmers has only the first. In this chapter you tick off **river and farming**, **division of labour**, **writing** and **great buildings**. In the next chapter follow ruler, administration and religion.
+An **advanced civilisation** has many of these features at the same time. A village of farmers has only the first.
+
+In this chapter you find four features in Egypt and tick them off in your head: **river and farming**, **division of labour**, **writing** and **great buildings**. You do not need to click anything. Ruler, administration and religion follow in the next chapter.
 
 - **Surplus**: More than you need yourself, for example more grain than the farmers eat.
 
-- **Division of labour**: Everyone does a different task, for example working the fields, writing or building.
+- **Division of labour**: People share out the work: some work the fields, others write or build.
 
 ### Practise
 
@@ -82,17 +90,17 @@ An **advanced civilisation** meets many of these features at the same time. A vi
 - Task: How does the Nile lead to division of labour? Put the chain in the right order, the start first.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. The Nile brings water and mud onto the fields., 2. The farmers harvest more than they eat themselves., 3. Some people no longer have to work the fields all the time., 4. Scribes, officials and craftspeople appear.
-- Explanation: Only the surplus makes division of labour possible. Whoever does not need all their time for the fields can take on other tasks.
+- Explanation: Only the surplus makes division of labour possible, because then not everyone has to work for food.
 - Link: [../?via=tutor#merkmale-kette](../?via=tutor#merkmale-kette)
 
 ### Exercise merkmale-beispiele
 
-- Task: Three early realms are described. Which one is an advanced civilisation?
+- Task: Here are three lands from a very long time ago. Which one is an advanced civilisation?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Farmers and craftspeople, a king, officials and scribes, temples and great tombs. – Here division of labour, ruler, administration, writing, religion and great buildings come together.
-  - ✗ Farmers by a river, a village elder, barter trade and a yearly harvest festival. – State, administration, writing and great buildings are missing.
+  - ✗ Farmers by a river, a village elder, barter trade and a yearly harvest festival. – Ruler, administration, writing and great buildings are missing.
   - ✗ Hunters and herders, a strong leader, cave paintings and a big campfire. – Without farming there is no surplus and no division of labour.
+  - ✓ Farmers and craftspeople, a king, officials and scribes, temples and great tombs. – Here division of labour, ruler, administration, writing, religion and great buildings come together.
 - Solution: Farmers and craftspeople, a king, officials and scribes, temples and great tombs.
 - Explanation: You recognise an advanced civilisation by several features at once, not by a single one.
 - Link: [../?via=tutor#merkmale-beispiele](../?via=tutor#merkmale-beispiele)
@@ -102,12 +110,12 @@ An **advanced civilisation** meets many of these features at the same time. A vi
 - Task: A land has big harvests, farmers, craftspeople and a king. There are no officials and no writing, the king remembers everything. Why will this soon become difficult?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The king cannot remember all supplies and taxes. – A large state needs administration and writing.
   - ✗ The craftspeople work more slowly without officials because tools are missing. – Tools do not depend on officials.
-  - ✗ The farmers harvest less without officials because nobody predicts the weather. – The harvest depends on the Nile, not on officials.
-  - ✗ The king loses his title because only officials appoint kings. – The king inherits his office, officials do not appoint him.
+  - ✗ The farmers harvest less without officials because nobody predicts the weather. – The harvest depends on the Nile flood, not on officials.
+  - ✗ Without writing, farmers and craftspeople can no longer swap their goods. – People can swap without writing, they agree by talking.
+  - ✓ The king cannot remember all supplies and taxes. – A large state produces more numbers than one person can keep in mind.
 - Solution: The king cannot remember all supplies and taxes.
-- Explanation: As the land grows, so does the work of the state. That is why officials and writing appear.
+- Explanation: The larger the land, the more work the state has. That is why it needs officials and writing.
 - Link: [../?via=tutor#merkmale-dorf](../?via=tutor#merkmale-dorf)
 
 ### Exercise merkmale-arbeitsteilung
@@ -115,5 +123,5 @@ An **advanced civilisation** meets many of these features at the same time. A vi
 - Task: Who does which task in Egypt? Match them to see the division of labour.
 - Answer format: match each item on the left with one on the right
 - Solution: Scribe – Records taxes and supplies in lists; Priest – Looks after the temple and makes offerings to the gods; Farmer – Grows the grain that everyone lives on; Craftsperson – Makes tools, vessels and jewellery
-- Explanation: Everyone does a different task. This is division of labour, and it lives on the surplus of the farmers.
+- Explanation: Each of these people has a different task. This division of labour only works because the farmer harvests more than they eat.
 - Link: [../?via=tutor#merkmale-arbeitsteilung](../?via=tutor#merkmale-arbeitsteilung)

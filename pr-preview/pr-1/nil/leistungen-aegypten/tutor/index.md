@@ -45,28 +45,36 @@ Leistungen der Ägypter wie Kalender, Landvermessung und Baukunst nennen und ihr
 
 **Leitfrage: Was konnten die Ägypter, das bis heute wirkt?**
 
-Sennu schaut zu, wie Männer mit einem Seil Felder ausmessen. Die Nilflut hat die Grenzen der Felder weggespült. Jetzt muss jeder wieder sein Stück bekommen. Aus solchen Problemen am Fluss entstanden Erfindungen. Wir schauen drei an: **Kalender**, **Landvermessung** und **Baukunst**.
+Sennu sieht zu, wie Männer mit einem Seil Felder ausmessen. Die Nilflut hat die Feldgrenzen weggespült, und jeder Bauer will sein Stück Land zurück.
+
+Solche Probleme am Fluss brachten die Ägypter auf Erfindungen. Wir sehen uns drei an: **Kalender**, **Landvermessung** und **Baukunst**.
 
 ### Kalender, Seil und Stein
 
-**Kalender:** Die Priester beobachteten den Himmel und merkten sich, wann die Flut kam. So teilten sie das Jahr ein. Es hatte zwölf Monate zu je 30 Tagen. Dazu kamen fünf Zusatztage am Ende. Unser Kalender geht über den römischen auf dieses Vorbild zurück. Die Römer fügten später den Schalttag hinzu.
+**Kalender:** Die Bauern mussten wissen, wann die Nilflut kommt. Deshalb beobachteten die Priester den Himmel und zählten die Tage von einer Flut bis zur nächsten. Danach richteten sie ihr Jahr ein: zwölf Monate zu je 30 Tagen und fünf Zusatztage am Ende.
 
-**Landvermessung:** Feldmesser maßen die Felder nach jeder Flut neu mit Seilen und Pflöcken. Dafür rechneten sie mit Flächen und Längen. Das war eine frühe Form der Geometrie.
+Viel später beherrschten die Römer ein großes Reich rund um das Mittelmeer. Sie übernahmen dieses Jahr und fügten den Schalttag hinzu. Deshalb geht unser Kalender über den römischen auf den ägyptischen zurück.
 
-**Baukunst:** Die Ägypter bauten Tempel und Pyramiden aus Stein. Die große Pyramide des Königs Cheops war ursprünglich rund 146 Meter hoch, so hoch wie ein Hochhaus mit rund 40 Stockwerken. Dafür mussten Beamte planen, Arbeiter organisieren und Steine messen. Damit ist das Merkmal **Bauwerke** abgehakt.
+Wie verteilten sich die Monate auf die Jahreszeiten? Das zeigt die Tabelle.
 
-Das ägyptische Jahr:
+Die Jahreszeiten im ägyptischen Jahr:
 - Jahreszeit | Monate
-- Achet (Überschwemmung) | vier Monate zu je 30 Tagen
-- Peret (Aussaat) | vier Monate zu je 30 Tagen
-- Schemu (Ernte) | vier Monate zu je 30 Tagen
+- Nilflut (Achet) | vier Monate zu je 30 Tagen
+- Aussaat (Peret) | vier Monate zu je 30 Tagen
+- Ernte (Schemu) | vier Monate zu je 30 Tagen
 - Am Jahresende | fünf Zusatztage
 
-Bild: Foto der Cheops-Pyramide in Gizeh. Eine große Pyramide aus Stein steht im Sand vor blauem Himmel, im Vordergrund ist Wüstenboden. Bildunterschrift: Die Cheops-Pyramide bei Gizeh, um 2560 v. Chr. gebaut. Foto von 2005.
+**Landvermessung:** Nach jeder Nilflut maßen Feldmesser die Felder mit Seilen und Pflöcken neu aus. Dafür mussten sie Längen und Flächen berechnen. Das war eine frühe Form der Geometrie.
+
+**Baukunst:** Die Ägypter bauten Tempel und Pyramiden aus Stein. Die große Pyramide des Pharaos Cheops war ursprünglich rund 146 Meter hoch, wie ein Hochhaus mit rund 40 Stockwerken.
+
+Ein so großer Bau gelingt nicht von allein. Beamte mussten planen und Arbeiter einteilen, und Steine mussten vermessen werden. Damit ist das Merkmal **große Bauwerke** abgehakt.
+
+Bild: Foto der Pyramide des Pharaos Cheops in Gizeh. Eine große Pyramide aus Stein steht im Sand vor blauem Himmel, im Vordergrund ist Wüstenboden. Bildunterschrift: Die Pyramide des Pharaos Cheops bei Gizeh, um 2560 v. Chr. gebaut. Foto von 2005.
 
 - **Kalender**: Eine Einteilung des Jahres in Monate und Tage.
 
-- **Geometrie**: Die Lehre von Längen, Flächen und Formen. Das Wort bedeutet „Erdmessung“.
+- **Geometrie**: Die Lehre von Längen, Flächen und Formen. Das Wort bedeutet „Erdmessung“, also das Vermessen von Land.
 
 ### Üben
 
@@ -78,7 +86,11 @@ Bild: Foto der Cheops-Pyramide in Gizeh. Eine große Pyramide aus Stein steht im
 
 ### Rückblick: Warum der Nil?
 
-Am Anfang stand die Leitfrage: **Warum entstand ausgerechnet am Nil eine Hochkultur?** Vier Merkmale der Checkliste sind abgehakt: Fluss und Landwirtschaft, Arbeitsteilung, Schrift und Bauwerke. Offen sind noch Herrscher, Verwaltung und Religion.
+Am Anfang stand die Leitfrage: **Warum entstand ausgerechnet am Nil eine Hochkultur?**
+
+Vier Merkmale der Checkliste hast du abgehakt: Fluss und Landwirtschaft, Arbeitsteilung, Schrift und große Bauwerke. Herrscher, Verwaltung und Religion fehlen noch.
+
+Und was hat der Nil damit zu tun? Das prüfst du jetzt.
 
 - Aufgabe `urteil-belege` (unten)
 
@@ -89,17 +101,17 @@ Am Anfang stand die Leitfrage: **Warum entstand ausgerechnet am Nil eine Hochkul
 - Aufgabe: Das ägyptische Jahr hatte zwölf Monate zu je 30 Tagen und dazu fünf Zusatztage. Wie viele Tage hatte es?
 - Antwortformat: eine Zahl eintippen (Tage)
 - Lösung: 365 Tage
-- Erklärung: 12 mal 30 sind 360. Mit den fünf Zusatztagen sind es 365 Tage, so viele wie in einem normalen Jahr bei uns.
+- Erklärung: 12 mal 30 sind 360. Mit den fünf Zusatztagen sind es 365 Tage, so viele wie in einem normalen Jahr bei uns. Etwa so lange dauert es, bis die Nilflut wiederkommt.
 - Typische Fehler und was die App sagt:
-  - 360: Du hast die fünf Zusatztage vergessen. Zwölf mal 30 sind 360, dazu kommen 5.
+  - 360: Du hast die fünf Zusatztage vergessen. Zwölf mal 30 sind 360, dazu kommen noch 5.
 - Link: [../?via=tutor#leistungen-tage](../?via=tutor#leistungen-tage)
 
 ### Aufgabe leistungen-anlass
 
 - Aufgabe: Welche Leistung löste welches Problem?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Die Menschen wollen wissen, wann die Flut kommt und wann man säen soll. – Kalender; Die Flut hat die Feldgrenzen weggespült. – Landvermessung; Der Pharao will ein riesiges Grabmal aus Stein. – Baukunst
-- Erklärung: Jede Leistung antwortete auf ein Problem am Nil oder im Staat.
+- Lösung: Die Bauern wollen ihre Arbeit auf den Feldern rechtzeitig vorbereiten. – Kalender; Nach dem Hochwasser weiß niemand mehr, welches Stück Land wem gehört. – Landvermessung; Der Pharao will ein riesiges Grabmal aus Stein. – Baukunst
+- Erklärung: Jede Leistung löste ein Problem am Nil oder im Staat.
 - Link: [../?via=tutor#leistungen-anlass](../?via=tutor#leistungen-anlass)
 
 ### Aufgabe leistungen-wirkung
@@ -107,12 +119,12 @@ Am Anfang stand die Leitfrage: **Warum entstand ausgerechnet am Nil eine Hochkul
 - Aufgabe: Was haben wir von den Ägyptern bis heute übernommen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ein Sonnenjahr mit zwölf Monaten, das über die Römer zu uns kam. – Die Römer übernahmen es und fügten den Schalttag hinzu.
-  - ✗ Ein Mondjahr mit dreizehn Monaten, das erst die Römer abschafften. – Das ägyptische Jahr richtete sich nach Nil und Sonne.
-  - ✗ Drei Jahreszeiten namens Achet, Peret und Schemu, die wir noch zählen. – Wir kennen vier Jahreszeiten. Die Namen blieben in Ägypten.
-  - ✗ Eine Schrift aus Bildzeichen, die heute jedes Kind in der Schule lernt. – Wir schreiben mit Buchstaben, die über andere Völker kamen.
+  - ✗ Drei Jahreszeiten namens Achet, Peret und Schemu, die wir noch zählen. – Wir zählen vier Jahreszeiten. Die drei ägyptischen passen nur zum Leben am Nil.
+  - ✗ Ein Mondjahr mit dreizehn Monaten, das erst die Römer abschafften. – Das ägyptische Jahr hatte zwölf Monate und richtete sich nicht nach dem Mond.
+  - ✗ Eine Schrift aus Bildzeichen, die heute jedes Kind in der Schule lernt. – Wir schreiben nicht mit Hieroglyphen, sondern mit Buchstaben, die über andere Völker zu uns kamen.
+  - ✓ Ein Sonnenjahr mit zwölf Monaten, das über die Römer zu uns kam. – Die Römer übernahmen dieses Jahr und fügten den Schalttag hinzu.
 - Lösung: Ein Sonnenjahr mit zwölf Monaten, das über die Römer zu uns kam.
-- Erklärung: Der Kalender zeigt, wie Ideen der Ägypter weiterwirkten.
+- Erklärung: Die Römer übernahmen eine Idee der Ägypter. Deshalb wirkt sie in unserem Kalender bis heute.
 - Link: [../?via=tutor#leistungen-wirkung](../?via=tutor#leistungen-wirkung)
 
 ### Aufgabe urteil-belege
@@ -120,12 +132,12 @@ Am Anfang stand die Leitfrage: **Warum entstand ausgerechnet am Nil eine Hochkul
 - Aufgabe: Was spricht dafür, dass der Nil die Hochkultur möglich machte? Wähle alle Gründe.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Nilflut brachte Wasser und Schlamm für große Ernten. – Ohne große Ernten gäbe es keinen Überschuss.
-  - ✓ Der Überschuss machte Arbeitsteilung möglich. – Schreiber, Beamte und Baumeister brauchten Nahrung von anderen.
-  - ✓ Die Flut zwang zu Kalender und Landvermessung. – Aus den Problemen am Fluss wurden Leistungen.
   - ✗ Der Nil war lang genug, um die ganze Wüste zu bewässern. – Nur ein schmaler Streifen am Fluss war fruchtbar.
-- Lösung: Die Nilflut brachte Wasser und Schlamm für große Ernten.; Der Überschuss machte Arbeitsteilung möglich.; Die Flut zwang zu Kalender und Landvermessung.
-- Erklärung: Der Nil schuf die Voraussetzung. Die Hochkultur entstand aus der Kette von Ernte, Überschuss, Arbeitsteilung und Staat.
+  - ✓ Die Nilflut brachte Wasser und Schlamm für große Ernten. – Ohne große Ernten gäbe es keinen Überschuss.
+  - ✓ Der Überschuss machte Arbeitsteilung möglich. – Schreiber, Beamte und Baumeister ernteten nicht selbst und brauchten deshalb Nahrung von anderen.
+  - ✓ Die Nilflut zwang zu Kalender und Landvermessung. – Um die Probleme am Fluss zu lösen, erfanden die Ägypter Neues.
+- Lösung: Die Nilflut brachte Wasser und Schlamm für große Ernten.; Der Überschuss machte Arbeitsteilung möglich.; Die Nilflut zwang zu Kalender und Landvermessung.
+- Erklärung: Der Nil machte die Hochkultur möglich, aber nicht allein: Große Ernten brachten Überschuss, dieser erlaubte Arbeitsteilung, und so wuchs ein Staat.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
 
 ### Aufgabe urteil-antwort
@@ -133,8 +145,8 @@ Am Anfang stand die Leitfrage: **Warum entstand ausgerechnet am Nil eine Hochkul
 - Aufgabe: Welche Antwort auf die Leitfrage ist am besten begründet?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Nil brachte große Ernten, daraus wuchsen Arbeitsteilung, Schrift und Staat. – Diese Antwort nennt Ursache und Folgen.
   - ✗ Die Ägypter hatten klügere Herrscher, die Schrift und Staat zuerst erfanden. – Dafür gibt es keinen Beleg. Die Bedingungen am Fluss waren besonders.
+  - ✓ Der Nil brachte große Ernten, daraus wuchsen Arbeitsteilung, Schrift und Staat. – Diese Antwort nennt die Ursache und zeigt, was aus ihr folgte.
   - ✗ Der Pharao ließ Kanäle graben, und erst danach gab es Ernten und Dörfer. – Dörfer und Ernten waren früher da als der Staat.
 - Lösung: Der Nil brachte große Ernten, daraus wuchsen Arbeitsteilung, Schrift und Staat.
 - Erklärung: Eine gute Antwort nennt Gründe und zeigt, wie sie zusammenhängen.

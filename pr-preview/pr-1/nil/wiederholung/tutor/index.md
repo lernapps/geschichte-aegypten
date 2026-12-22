@@ -41,4 +41,6 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kannst du das schon? **Ich kann erklären, warum der Übergang zur Sesshaftigkeit „Neolithische Revolution“ heißt und wie er Arbeit, Besitz und Umwelt veränderte.**
 
-Kurz gesagt: Die Menschen hörten auf, als Jäger und Sammler umherzuziehen. Sie wurden **sesshaft**, das heißt, sie blieben an einem Ort. Sie bauten Getreide an und hielten Tiere. Wer mehr erntete, als er aß, konnte Vorräte anlegen. Dann konnten manche Menschen eine andere Arbeit machen. Genau das wird am Nil wichtig.
+Kurz gesagt: Früher zogen die Menschen als Jäger und Sammler umher. Dann wurden sie **sesshaft**, das heißt, sie blieben an einem Ort. Dort bauten sie Getreide an und hielten Tiere.
+
+Wer mehr erntete, als er aß, konnte Vorräte anlegen. Deshalb mussten nicht mehr alle für das Essen sorgen: Manche konnten eine andere Arbeit machen. Genau das wird am Nil wichtig.

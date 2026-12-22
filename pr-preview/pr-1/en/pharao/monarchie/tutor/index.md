@@ -45,15 +45,23 @@ Explain what a monarchy is, using the pharaoh as an example, and how a ruler can
 
 **Key question: Why did the Egyptians obey the pharaoh?**
 
-Sennu stands by the roadside. The pharaoh is carried past on a carrying chair. Everyone bows. Sennu asks his father: “Why may he decide what we do?” His father says: “Because he is the pharaoh. His father was one already, and the gods want it so.”
+Sennu stands by the roadside. The pharaoh is carried past on a carrying chair. Everyone bows. Sennu asks his father: “Why may he decide what we do?” His father says: “Because he is the pharaoh. His father was pharaoh before him, and the gods want it so.”
 
 ### One person rules
 
-In Egypt **one single person** ruled: the pharaoh. Such a form of government is called a **monarchy**. The ruler usually rules until their death. Their power is usually inherited by a child or a relative. The people do not elect them.
+In Egypt **one single person** ruled: the pharaoh. Such a form of government is called a **monarchy**. The ruler usually rules until their death. After that, their child or a relative usually inherits the power. So the people do not elect the ruler.
 
-How did the pharaoh justify his power? He counted as a son of the gods and as a god in human form. He was to protect the order of the world, the **Maat**. This included good harvests, justice and protection from enemies. Whoever contradicted him contradicted the gods. With this the features **ruler** and **administration** are ticked off: the vizier and the officials carried out the orders of the pharaoh.
+How did the pharaoh justify his power? With the gods: he counted as a son of the gods. He was also called “god in human form” or “son of Ra”.
 
-Picture: Two sides of a stone slab with reliefs. On the left a king with a tall white crown who strikes a kneeling enemy with a raised mace. On the right animals with long necks, men and signs. Caption: The Narmer Palette, about 3100 BC: the king is bigger than everyone else and defeats his enemy. It is a source for the image of the ruler. Photo, origin not checked.
+He was to protect the **Maat**, the just order of the world. It included good harvests, justice and protection from enemies.
+
+People wished for all of this. This is why they obeyed the pharaoh.
+
+What is more, whoever contradicted the pharaoh contradicted the gods.
+
+But the pharaoh could not carry out his will all over the land on his own. The vizier and the officials saw to that. With this the features **ruler** and **administration** are ticked off.
+
+Picture: Two sides of a stone slab with reliefs. On the left a king with a tall white crown who strikes a kneeling enemy with a raised mace. On the right animals with long necks, men and signs. Caption: How did a king have himself shown? This stone slab with pictures, from about 3100 BC, is called the “Narmer Palette”, after King Narmer whom it shows. The king is bigger than everyone else and defeats his enemy: this was to show his power. The slab is a source for the image of the ruler. Origin of the photo not checked.
 
 - Exercise `monarchie-begriff` (below)
 
@@ -75,9 +83,11 @@ Monarchy does not automatically mean that the ruler is cruel. It only means that
 
 ### Looking back and today
 
-All seven features of the checklist are ticked off: river and farming, division of labour, ruler, administration, writing, religion and great buildings. The chapter asked: **Who ruled in Egypt, and who worked for whom?**
+All seven features on the checklist of an advanced civilisation are now ticked off: river and farming, division of labour, ruler, administration, writing, religion and great buildings. The chapter asked: **Who ruled in Egypt, and who worked for whom?** The pharaoh ruled. The farmers worked for him. The officials collected the taxes, and in return the state supplied them.
 
-**Today:** There are still monarchies today, for example in the United Kingdom and Spain. There, the monarchs have hardly any power. The parliament decides, a group of elected people who make laws. The pharaoh, by contrast, had the highest power and decided according to the order of the gods. This is why the Egyptians obeyed him: they believed in his divine origin, they saw the officials who carried out his orders, and the power stayed in his family.
+And why did the Egyptians obey the pharaoh? They believed that he was the son of the gods. His officials enforced his orders. And the power stayed in his family.
+
+**Today:** There are still monarchies today, for example in the United Kingdom and Spain. But there the monarchs have hardly any power, because the parliament decides. This is a group of elected people who make laws. The pharaoh, by contrast, had the highest power and was to decide according to the order of the gods.
 
 - Exercise `urteil-belege-pharao` (below)
 
@@ -88,11 +98,11 @@ All seven features of the checklist are ticked off: river and farming, division 
 - Task: Which of these rulers governs in a monarchy?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ A king who inherits the power from his father and rules until his death – One person rules, usually for life and by inheritance.
   - ✗ A man whom the citizens elect for five years and can vote out again – Whoever is elected and voted out is not a monarch.
+  - ✓ A king who inherits the power from his father and rules until his death – One person rules, usually for life and by inheritance.
   - ✗ All the men of the city who vote together on every law – Here many rule, not one.
 - Solution: A king who inherits the power from his father and rules until his death
-- Explanation: Monarchy comes from Greek and means “rule of one”.
+- Explanation: The word monarchy comes from Greek and means “rule of one”.
 - Link: [../?via=tutor#monarchie-begriff](../?via=tutor#monarchie-begriff)
 
 ### Exercise monarchie-begruendung
@@ -100,27 +110,27 @@ All seven features of the checklist are ticked off: river and farming, division 
 - Task: An Egyptian says: “The pharaoh may give orders because …” How can he justify this? Choose all correct answers.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ as a son of the gods he stands close to the gods. – That made his rule sacred.
-  - ✓ he protects the Maat, the good order of harvest and justice. – This included harvests, justice and protection.
   - ✗ he beat all other candidates in a contest. – The pharaoh inherited his office, he did not fight for it.
+  - ✓ as a son of the gods he stands close to the gods. – That made his rule sacred.
   - ✗ the priests drew him by lot from all citizens. – The pharaoh came from the royal family, there was no lot.
-- Solution: as a son of the gods he stands close to the gods.; he protects the Maat, the good order of harvest and justice.
-- Explanation: The pharaoh's power rested on inheritance and on the belief in his divine origin.
+  - ✓ he protects the Maat, the just order of the world. – This included good harvests, justice and protection.
+- Solution: as a son of the gods he stands close to the gods.; he protects the Maat, the just order of the world.
+- Explanation: The pharaoh's power rested on inheritance and on the belief that he was the son of the gods.
 - Link: [../?via=tutor#monarchie-begruendung](../?via=tutor#monarchie-begruendung)
 
 ### Exercise monarchie-gehorsam
 
-- Task: Why do the Egyptians obey the pharaoh? Put the justification in an order, the foundation first.
+- Task: Why did the Egyptians obey the pharaoh? Put the justification in an order, the foundation first.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. The gods have created the just order of the world., 2. The pharaoh counts as a son of the gods and is to protect this order., 3. Officials carry out his orders throughout the land., 4. So even the farmers in the last village obey.
-- Explanation: Belief justifies the power, the administration enforces it. Both together hold the monarchy up.
+- Explanation: Belief justified the pharaoh's power, and the administration enforced it. Both together held the monarchy up.
 - Link: [../?via=tutor#monarchie-gehorsam](../?via=tutor#monarchie-gehorsam)
 
 ### Exercise monarchie-merkmale
 
-- Task: Which feature of monarchy does each example of the pharaoh show?
+- Task: Each example tells you something about the pharaoh. Which feature of monarchy does it show?
 - Answer format: match each item on the left with one on the right
-- Solution: No pharaoh gave up his office after a few years. – Rule for life; When Ramesses dies, his eldest son rules. – Power is inherited; The priests call him “son of Ra”. – Divine justification
+- Solution: The pharaoh is old and ill, yet he stays in office. – Rule for life; A child knows: because my father rules today, I will rule later. – Power is inherited; A priest says: “Whoever does not follow the pharaoh disturbs the Maat.” – Divine justification
 - Explanation: These three features often belong to a monarchy.
 - Link: [../?via=tutor#monarchie-merkmale](../?via=tutor#monarchie-merkmale)
 
@@ -129,22 +139,22 @@ All seven features of the checklist are ticked off: river and farming, division 
 - Task: What shows that the pharaoh stood at the top of society? Choose all reasons.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ He stood at the top of the pyramid of society. – Below him came the vizier, the officials and the other layers.
-  - ✓ He counted as a son of the gods. – That justified his power.
-  - ✓ Officials carried out his orders. – The administration passed orders on down to the village.
+  - ✓ He counted as the owner of the whole land. – This is why he could demand taxes from the farmers.
   - ✗ The officials re-elected him regularly. – He inherited his office and ruled for life.
-- Solution: He stood at the top of the pyramid of society.; He counted as a son of the gods.; Officials carried out his orders.
-- Explanation: Pyramid, belief and administration together show that the pharaoh stood at the top.
+  - ✓ He counted as a son of the gods. – That justified his power.
+  - ✓ Officials carried out his orders. – The administration passed his orders on down to the villages.
+- Solution: He counted as the owner of the whole land.; He counted as a son of the gods.; Officials carried out his orders.
+- Explanation: Property, belief and administration together show that the pharaoh stood at the top.
 - Link: [../?via=tutor#urteil-belege-pharao](../?via=tutor#urteil-belege-pharao)
 
 ### Exercise urteil-antwort-pharao
 
-- Task: Who ruled in Egypt, and who worked for whom? Which answer is best supported?
+- Task: Sennu's father hands over grain and has to work on a building site for some weeks. Which explanation is best supported?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The pharaoh ruled, officials carried out, the farmers worked for the state. – This answer names the layers and tasks.
-  - ✗ The priests ruled alone, the pharaoh only carried out their orders. – The pharaoh stood at the top, not the priests.
-  - ✗ The vizier was elected and decided who became pharaoh under him. – The pharaoh inherited his office, the vizier served him.
-- Solution: The pharaoh ruled, officials carried out, the farmers worked for the state.
+  - ✗ The priests rule alone, and the pharaoh only carries out what they decide. – The pharaoh stood at the top, not the priests.
+  - ✗ The vizier was elected by the farmers and may therefore decide about their harvest. – The vizier was not elected. The pharaoh decided who became vizier.
+  - ✓ The land counts as the pharaoh's property, and officials enforce his demands. – This explanation names who demands, why he may do so and who enforces it.
+- Solution: The land counts as the pharaoh's property, and officials enforce his demands.
 - Explanation: Society was a pyramid. At the top stood the pharaoh as monarch, at the bottom most people worked.
 - Link: [../?via=tutor#urteil-antwort-pharao](../?via=tutor#urteil-antwort-pharao)

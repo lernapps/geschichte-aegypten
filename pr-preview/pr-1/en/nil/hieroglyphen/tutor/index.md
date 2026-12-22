@@ -45,13 +45,21 @@ Explain how the Egyptians wrote with hieroglyphs and why writing mattered for an
 
 **Key question: Why was writing so important for the advanced civilisation?**
 
-Sennu sits in the shade and practises. He holds a reed and paints small pictures on a piece of **papyrus**. This is a writing material made from the papyrus plant. In Egypt you learn to write only with a lot of practice. Whoever can write has a good job.
+Sennu sits in the shade and practises. With a reed he paints small pictures on a piece of **papyrus**. People write on it, and it is made from the papyrus plant.
+
+Writing is hard. Still, Sennu wants to learn it, because being a scribe is a good job.
 
 ### Pictures that are sounds
 
-The Egyptian script is called **hieroglyphs**. It is a picture script. A sign can be a whole word, for example a house. A sign can also stand for only one sound, like a letter in our script. The Egyptians mostly did not write vowels.
+The Egyptian script is called **hieroglyphs**. It is a picture script.
 
-The name of a pharaoh stood in an oval ring, the **cartouche**. Scribes wrote with ink and a reed on papyrus. Stonemasons carved hieroglyphs into temple walls and tombs. On papyrus people mostly wrote a simpler cursive script based on the same signs.
+A sign can mean a whole word, for example “house”. But it can also stand for only one sound, like a letter in our script. The Egyptians mostly did not write vowels.
+
+The name of a pharaoh stood in an oval ring, the **cartouche**.
+
+Scribes wrote with ink and a reed on papyrus, mostly in a simpler cursive script based on the same signs. Stonemasons carved hieroglyphs into the walls of temples and tombs.
+
+Which picture stands for which sound? The table shows it.
 
 Signs for sounds and their pictures:
 - Sound | Picture of the sign
@@ -67,29 +75,35 @@ Signs for sounds and their pictures:
 - T | Loaf of bread
 - W | Quail chick
 
-**Write your name:** For each sound of your name, find the picture in the table. Use the vulture for an A. Leave out the other vowels. The name Dan, with the sounds D, A and N, would be: hand, vulture, water ripple.
+**Write your name:** For each sound of your name, find the picture in the table. Use the vulture for an A. Leave out the other vowels.
 
-- **Hieroglyphs**: The picture script of the ancient Egyptians. Signs stand for words or for sounds.
+The name Dan has the sounds D, A and N. So you write hand, vulture, water ripple.
+
+- **Hieroglyphs**: The picture script of the ancient Egyptians. Its signs stand for words or for sounds.
 
 - **Papyrus**: A writing material that was made from the papyrus plant on the Nile.
 
 - **Cartouche**: An oval ring around the name of a pharaoh in hieroglyphs.
 
-Picture: A dark stone with three bands of writing. At the top are picture signs, below them a flowing script, at the bottom Greek letters. Caption: The Rosetta Stone is a source: something left over from the time of the Egyptians. It carries the same text in three scripts.
+Picture: A dark stone with three bands of writing. At the top are picture signs, below them a flowing script, at the bottom Greek letters. Caption: The Rosetta Stone is a source: remains from the time of the pharaohs. It carries the same text in three scripts. What do we know about it? The source card answers this.
 
-- **Source**: Something from the time you want to know about. A remain is an object or text from that time. A tradition is a story about it that was written down later.
+- **Source**: Something that comes from the time you want to know about. Remains have simply been left over. A tradition was told so that people remember something. An account, by contrast, is made later and explains that time.
 
-Source card for the Rosetta Stone:
+Source card: what do we know about the Rosetta Stone?:
 - What? | A stone with a decree of the priests
 - Who? | Egyptian priests
 - When? | About 196 BC; found in 1799
 - For whom? | For the people of Egypt and their king
-- Why? | The text praises the king and settles duties of the temples.
-- Remain or tradition? | Remain
+- Why? | The priests wanted to honour the king. The kings of that time spoke Greek, and different groups were meant to be able to read the text.
+- Remains or tradition? | Remains
 
-The state needed writing. Officials recorded taxes, supplies and laws. Letters travelled through the land. Knowledge was kept even when people died. Without writing the state could not have ruled such a large land. With this the feature **writing** is ticked off.
+After 1799 the stone helped people to read hieroglyphs again. It carries the same text in Greek too, and scholars could read Greek. Still, it was not until 1822, more than 20 years later, that the Frenchman Jean-François Champollion managed it.
 
-Because the stone carries the same text in Greek, people could read hieroglyphs again after 1799. The Frenchman Jean-François Champollion managed this only in 1822, more than 20 years later.
+Why did the state need writing? It was very large, and nobody could keep everything in their head. So officials put taxes, supplies and laws down in writing. Letters carried news through the land.
+
+Written knowledge was kept even when people died. Without writing the state could not have ruled such a large land.
+
+With this the feature **writing** is ticked off.
 
 ### Practise
 
@@ -108,7 +122,7 @@ Because the stone carries the same text in Greek, people could read hieroglyphs 
 - Task: Write like a scribe. Which pictures belong to which word? Use the vulture for A and leave out the other vowels.
 - Answer format: match each item on the left with one on the right
 - Solution: Dan – Hand, vulture, water ripple; Bad – Foot, vulture, hand; Rat – Mouth, vulture, loaf of bread; Mar – Owl, vulture, mouth
-- Explanation: Every sound has its picture. This is how names and words could be written sound by sound.
+- Explanation: Every sound has its picture. That is why names and words could be written sound by sound.
 - Link: [../?via=tutor#hiero-zeichen](../?via=tutor#hiero-zeichen)
 
 ### Exercise hiero-warum
@@ -116,12 +130,12 @@ Because the stone carries the same text in Greek, people could read hieroglyphs 
 - Task: An official says: “Without writing the pharaoh could not rule the land.” Why is that true?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Orders and taxes can be written down and passed on to the last village. – Writing carries orders and lists over long distances.
+  - ✗ Only with writing can you worship gods and build temples. – People can believe in gods and build without writing too.
+  - ✓ Orders and taxes can be written down and passed on to the last village. – Written orders and lists can be sent over long distances.
   - ✗ Through writing the farmers learn how to grow their grain better. – Most farmers could not read at all.
-  - ✗ Only with writing can you worship gods and build temples. – Belief and buildings existed without writing too.
-  - ✗ With writing the pharaoh can visit every village himself. – Writing does not replace a journey, it replaces remembering.
+  - ✗ With writing the pharaoh can visit every village himself. – Writing does not take the pharaoh to the villages, only his orders.
 - Solution: Orders and taxes can be written down and passed on to the last village.
-- Explanation: A large land needs lists and orders that can be passed on and kept.
+- Explanation: In a large land, lists and orders have to be passed on and kept. Writing makes this possible.
 - Link: [../?via=tutor#hiero-warum](../?via=tutor#hiero-warum)
 
 ### Exercise hiero-bilder
@@ -129,12 +143,12 @@ Because the stone carries the same text in Greek, people could read hieroglyphs 
 - Task: Three signs stand on a stone: owl, vulture, mouth. What can that mean?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ A name read with the sounds M, A and R. – Many signs stand for sounds, not for the picture.
   - ✗ Three words: owl, vulture and mouth, in this order. – Only some signs mean the thing they show.
-  - ✗ A saying about three animals that hunt at night. – A mouth is no animal, and the signs are sounds.
+  - ✗ A name read with the sounds O, V and M. – The sound is not the first letter of the English name of the picture.
+  - ✓ A name read with the sounds M, A and R. – Many signs do not mean the thing shown but a sound.
   - ✗ A pattern without meaning, only as decoration for the wall. – Hieroglyphs were writing, not just decoration.
 - Solution: A name read with the sounds M, A and R.
-- Explanation: Hieroglyphs are pictures that often stand for sounds. You read them, you do not just look at them.
+- Explanation: Hieroglyphs look like pictures but often stand for sounds. So you have to read them, not just look at them.
 - Link: [../?via=tutor#hiero-bilder](../?via=tutor#hiero-bilder)
 
 ### Exercise hiero-quelle
@@ -142,10 +156,10 @@ Because the stone carries the same text in Greek, people could read hieroglyphs 
 - Task: Which of these things are sources for life in Egypt? Choose all correct answers.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ A letter of an official on papyrus, written in the time of the pharaohs. – It comes from the time itself.
-  - ✓ A stone with a decree of the priests, carved in Egypt. – It too is a remain from the time.
-  - ✗ A school-book text about Egypt, written in the year 2026. – It tells about the time later. It is an account.
-  - ✗ A film about the pharaohs, made a few years ago. – A film too is a later account.
+  - ✗ A report by a researcher of today who has studied many tombs. – The researcher knows a lot but writes much later. This is an account.
+  - ✓ A letter of an official on papyrus, written in the time of the pharaohs. – It comes from the time of the pharaohs itself.
+  - ✓ A stone with a decree of the priests, carved in Egypt. – These too are remains from the time of the pharaohs.
+  - ✗ A new drawing that shows exactly how a pyramid was built. – It was made only today. It too is an account.
 - Solution: A letter of an official on papyrus, written in the time of the pharaohs.; A stone with a decree of the priests, carved in Egypt.
 - Explanation: A source comes from the time you want to know about. An account is made later.
 - Link: [../?via=tutor#hiero-quelle](../?via=tutor#hiero-quelle)
@@ -154,6 +168,6 @@ Because the stone carries the same text in Greek, people could read hieroglyphs 
 
 - Task: How did hieroglyphs become readable again? Put the steps in the right order, the first step first.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. Priests have a text carved in stone in three scripts., 2. Soldiers find the stone near Rosetta., 3. Scholars compare the Greek text with the hieroglyphs., 4. Champollion can read the hieroglyphs.
+- Solution: 1. Priests have a decree carved in stone in three scripts., 2. The stone is found near Rosetta., 3. Scholars compare the Greek text with the hieroglyphs., 4. Champollion can read the hieroglyphs.
 - Explanation: The Greek text was the key. The stone was carved about 196 BC, found in 1799, and the hieroglyphs could be read in 1822.
 - Link: [../?via=tutor#hiero-rosette](../?via=tutor#hiero-rosette)

@@ -45,15 +45,23 @@ Am Beispiel des Pharaos erklären, was eine Monarchie ist und wie ein Herrscher 
 
 **Leitfrage: Warum gehorchten die Ägypter dem Pharao?**
 
-Sennu steht am Straßenrand. Der Pharao wird in einem Tragestuhl vorbeigetragen. Alle verneigen sich. Sennu fragt seinen Vater: „Warum darf er bestimmen, was wir tun?“ Der Vater sagt: „Weil er der Pharao ist. Sein Vater war es schon, und die Götter wollen es so.“
+Sennu steht am Straßenrand. Der Pharao wird in einem Tragestuhl vorbeigetragen. Alle verneigen sich. Sennu fragt seinen Vater: „Warum darf er bestimmen, was wir tun?“ Der Vater sagt: „Weil er der Pharao ist. Schon sein Vater war Pharao, und die Götter wollen es so.“
 
 ### Ein Einziger herrscht
 
-In Ägypten herrschte **ein einziger Mensch**: der Pharao. Eine solche Herrschaftsform heißt **Monarchie**. Der Herrscher regiert meist bis zu seinem Tod. Seine Macht erbt in der Regel ein Kind oder ein Verwandter. Das Volk wählt ihn nicht.
+In Ägypten herrschte **ein einziger Mensch**: der Pharao. Eine solche Herrschaftsform heißt **Monarchie**. Der Herrscher regiert meist bis zu seinem Tod. Danach erbt in der Regel sein Kind oder ein Verwandter die Macht. Das Volk wählt ihn also nicht.
 
-Wie begründete der Pharao seine Macht? Er galt als Sohn der Götter und als Gott in Menschengestalt. Er sollte die Ordnung der Welt, die **Maat**, schützen. Dazu gehörten gute Ernten, Gerechtigkeit und Schutz vor Feinden. Wer ihm widersprach, widersprach den Göttern. Damit sind die Merkmale **Herrscher** und **Verwaltung** abgehakt: Der Wesir und die Beamten führten die Befehle des Pharaos aus.
+Womit begründete der Pharao seine Macht? Mit den Göttern: Er galt als Sohn der Götter. Man nannte ihn auch „Gott in Menschengestalt“ oder „Sohn des Re“.
 
-Bild: Zwei Seiten einer Steinplatte mit Reliefs. Links ein König mit hoher weißer Krone, der mit erhobener Keule einen knienden Gegner schlägt. Rechts Tiere mit langen Hälsen, Männer und Zeichen. Bildunterschrift: Die Palette des Narmer, um 3100 v. Chr.: Der König ist größer als alle anderen und besiegt seinen Gegner. Sie ist eine Quelle für das Bild des Herrschers. Foto, Herkunft ungeprüft.
+Er sollte die **Maat** schützen, die gerechte Ordnung der Welt. Dazu gehörten gute Ernten, Gerechtigkeit und Schutz vor Feinden.
+
+All das wünschten sich die Menschen. Deshalb gehorchten sie dem Pharao.
+
+Außerdem galt: Wer dem Pharao widersprach, widersprach den Göttern.
+
+Allein konnte der Pharao seinen Willen aber nicht im ganzen Land durchsetzen. Dafür sorgten der Wesir und die Beamten. Damit sind die Merkmale **Herrscher** und **Verwaltung** abgehakt.
+
+Bild: Zwei Seiten einer Steinplatte mit Reliefs. Links ein König mit hoher weißer Krone, der mit erhobener Keule einen knienden Gegner schlägt. Rechts Tiere mit langen Hälsen, Männer und Zeichen. Bildunterschrift: Wie ließ sich ein König darstellen? Diese Steinplatte mit Bildern, um 3100 v. Chr., heißt „Palette des Narmer“, nach dem König Narmer, den sie zeigt. Der König ist größer als alle anderen und besiegt seinen Gegner: So sollte man seine Macht sehen. Die Platte ist eine Quelle für das Bild des Herrschers. Herkunft des Fotos ungeprüft.
 
 - Aufgabe `monarchie-begriff` (unten)
 
@@ -63,7 +71,7 @@ Bild: Zwei Seiten einer Steinplatte mit Reliefs. Links ein König mit hoher wei�
 
 **Merke: Merke**
 
-Monarchie heißt nicht automatisch, dass der Herrscher grausam ist. Es heißt nur, dass einer herrscht. Wie viel Macht er hat, kann sehr verschieden sein.
+Monarchie bedeutet nicht automatisch, dass der Herrscher grausam ist. Es bedeutet nur: Einer herrscht. Wie viel Macht er hat, kann sehr verschieden sein.
 
 ### Üben
 
@@ -75,9 +83,11 @@ Monarchie heißt nicht automatisch, dass der Herrscher grausam ist. Es heißt nu
 
 ### Rückblick und heute
 
-Alle sieben Merkmale der Checkliste sind abgehakt: Fluss und Landwirtschaft, Arbeitsteilung, Herrscher, Verwaltung, Schrift, Religion und Bauwerke. Das Kapitel fragte: **Wer herrschte in Ägypten, und wer arbeitete für wen?**
+Auf der Checkliste der Hochkultur sind jetzt alle sieben Merkmale abgehakt: Fluss und Landwirtschaft, Arbeitsteilung, Herrscher, Verwaltung, Schrift, Religion und Bauwerke. Das Kapitel fragte: **Wer herrschte in Ägypten, und wer arbeitete für wen?** Der Pharao herrschte. Die Bauern arbeiteten für ihn. Die Beamten sammelten die Abgaben ein, und der Staat versorgte sie dafür.
 
-**Heute:** Auch heute gibt es Monarchien, zum Beispiel im Vereinigten Königreich und in Spanien. Dort haben die Monarchen kaum Macht. Das Parlament entscheidet, eine Gruppe gewählter Menschen, die Gesetze beschließt. Der Pharao dagegen hatte die höchste Macht und entschied nach der Ordnung der Götter. Darum gehorchten ihm die Ägypter: Sie glaubten an seine göttliche Herkunft, sie sahen die Beamten, die seine Befehle ausführten, und die Macht ging in seiner Familie weiter.
+Und warum gehorchten die Ägypter dem Pharao? Sie glaubten, dass er der Sohn der Götter war. Seine Beamten setzten seine Befehle durch. Und die Macht blieb in seiner Familie.
+
+**Heute:** Auch heute gibt es Monarchien, zum Beispiel im Vereinigten Königreich und in Spanien. Dort haben die Monarchen aber kaum Macht, denn das Parlament entscheidet. Das ist eine Gruppe gewählter Menschen, die Gesetze beschließt. Der Pharao dagegen hatte die höchste Macht und sollte nach der Ordnung der Götter entscheiden.
 
 - Aufgabe `urteil-belege-pharao` (unten)
 
@@ -88,11 +98,11 @@ Alle sieben Merkmale der Checkliste sind abgehakt: Fluss und Landwirtschaft, Arb
 - Aufgabe: Welcher dieser Herrscher regiert in einer Monarchie?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ein König, der die Macht von seinem Vater erbt und bis zum Tod regiert – Einer herrscht, meist auf Lebenszeit und durch Erbe.
   - ✗ Ein Mann, den die Bürger für fünf Jahre wählen und wieder abwählen – Wer gewählt und abgewählt wird, ist kein Monarch.
+  - ✓ Ein König, der die Macht von seinem Vater erbt und bis zum Tod regiert – Einer herrscht, meist auf Lebenszeit und durch Erbe.
   - ✗ Alle Männer der Stadt, die gemeinsam über jedes Gesetz abstimmen – Hier herrschen viele, nicht einer.
 - Lösung: Ein König, der die Macht von seinem Vater erbt und bis zum Tod regiert
-- Erklärung: Monarchie kommt aus dem Griechischen und heißt „Herrschaft eines Einzelnen“.
+- Erklärung: Das Wort Monarchie kommt aus dem Griechischen und heißt „Herrschaft eines Einzelnen“.
 - Link: [../?via=tutor#monarchie-begriff](../?via=tutor#monarchie-begriff)
 
 ### Aufgabe monarchie-begruendung
@@ -100,28 +110,28 @@ Alle sieben Merkmale der Checkliste sind abgehakt: Fluss und Landwirtschaft, Arb
 - Aufgabe: Ein Ägypter sagt: „Der Pharao darf befehlen, weil …“ Wie kann er das begründen? Wähle alle richtigen Antworten.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ er als Sohn der Götter den Göttern nahe steht. – Das machte seine Herrschaft heilig.
-  - ✓ er die Maat schützt, die gute Ordnung aus Ernte und Recht. – Dazu gehörten Ernten, Gerechtigkeit und Schutz.
   - ✗ er in einem Wettkampf alle anderen Bewerber besiegt hat. – Der Pharao erbte sein Amt, er kämpfte nicht darum.
+  - ✓ er als Sohn der Götter den Göttern nahe steht. – Das machte seine Herrschaft heilig.
   - ✗ die Priester ihn aus allen Bürgern ausgelost haben. – Der Pharao kam aus der Königsfamilie, ein Los gab es nicht.
-- Lösung: er als Sohn der Götter den Göttern nahe steht.; er die Maat schützt, die gute Ordnung aus Ernte und Recht.
-- Erklärung: Die Macht des Pharaos beruhte auf Erbe und auf dem Glauben an seine göttliche Herkunft.
+  - ✓ er die Maat schützt, die gerechte Ordnung der Welt. – Dazu gehörten gute Ernten, Gerechtigkeit und Schutz.
+- Lösung: er als Sohn der Götter den Göttern nahe steht.; er die Maat schützt, die gerechte Ordnung der Welt.
+- Erklärung: Die Macht des Pharaos beruhte auf Erbe und auf dem Glauben, dass er der Sohn der Götter war.
 - Link: [../?via=tutor#monarchie-begruendung](../?via=tutor#monarchie-begruendung)
 
 ### Aufgabe monarchie-gehorsam
 
-- Aufgabe: Warum gehorchen die Ägypter dem Pharao? Bringe die Begründung in eine Reihenfolge, die Grundlage zuerst.
+- Aufgabe: Warum gehorchten die Ägypter dem Pharao? Bringe die Begründung in eine Reihenfolge, die Grundlage zuerst.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Die Götter haben die gerechte Ordnung der Welt geschaffen., 2. Der Pharao gilt als Sohn der Götter und soll diese Ordnung schützen., 3. Beamte führen seine Befehle im ganzen Land aus., 4. Darum gehorchen auch die Bauern im letzten Dorf.
-- Erklärung: Der Glaube begründet die Macht, die Verwaltung setzt sie durch. Beides zusammen hält die Monarchie.
+- Erklärung: Der Glaube begründete die Macht des Pharaos, und die Verwaltung setzte sie durch. Beides zusammen stützte die Monarchie.
 - Link: [../?via=tutor#monarchie-gehorsam](../?via=tutor#monarchie-gehorsam)
 
 ### Aufgabe monarchie-merkmale
 
-- Aufgabe: Welches Merkmal der Monarchie zeigt jedes Beispiel vom Pharao?
+- Aufgabe: Jedes Beispiel erzählt etwas über den Pharao. Welches Merkmal der Monarchie zeigt es?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Kein Pharao gab sein Amt nach einigen Jahren ab. – Herrschaft auf Lebenszeit; Als Ramses stirbt, regiert sein ältester Sohn. – Macht wird vererbt; Die Priester nennen ihn „Sohn des Re“. – Göttliche Begründung
-- Erklärung: Diese drei Merkmale gehören oft zur Monarchie.
+- Lösung: Der Pharao ist alt und krank, trotzdem bleibt er im Amt. – Herrschaft auf Lebenszeit; Ein Kind weiß: Weil mein Vater heute herrscht, werde ich es später tun. – Macht wird vererbt; Ein Priester sagt: „Wer dem Pharao nicht folgt, stört die Maat.“ – Göttliche Begründung
+- Erklärung: Diese drei Merkmale findet man oft bei einer Monarchie.
 - Link: [../?via=tutor#monarchie-merkmale](../?via=tutor#monarchie-merkmale)
 
 ### Aufgabe urteil-belege-pharao
@@ -129,22 +139,22 @@ Alle sieben Merkmale der Checkliste sind abgehakt: Fluss und Landwirtschaft, Arb
 - Aufgabe: Was zeigt, dass der Pharao an der Spitze der Gesellschaft stand? Wähle alle Gründe.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er stand an der Spitze der Pyramide der Gesellschaft. – Unter ihm kamen Wesir, Beamte und die übrigen Stufen.
-  - ✓ Er galt als Sohn der Götter. – Das begründete seine Macht.
-  - ✓ Beamte führten seine Befehle aus. – Die Verwaltung gab Befehle bis ins Dorf weiter.
+  - ✓ Er galt als Besitzer des ganzen Landes. – Deshalb durfte er von den Bauern Abgaben fordern.
   - ✗ Die Beamten wählten ihn regelmäßig neu. – Er erbte sein Amt und regierte auf Lebenszeit.
-- Lösung: Er stand an der Spitze der Pyramide der Gesellschaft.; Er galt als Sohn der Götter.; Beamte führten seine Befehle aus.
-- Erklärung: Pyramide, Glaube und Verwaltung zeigen zusammen, dass der Pharao oben stand.
+  - ✓ Er galt als Sohn der Götter. – Das begründete seine Macht.
+  - ✓ Beamte führten seine Befehle aus. – Die Verwaltung gab seine Befehle bis in die Dörfer weiter.
+- Lösung: Er galt als Besitzer des ganzen Landes.; Er galt als Sohn der Götter.; Beamte führten seine Befehle aus.
+- Erklärung: Besitz, Glaube und Verwaltung zeigen zusammen, dass der Pharao oben stand.
 - Link: [../?via=tutor#urteil-belege-pharao](../?via=tutor#urteil-belege-pharao)
 
 ### Aufgabe urteil-antwort-pharao
 
-- Aufgabe: Wer herrschte in Ägypten, und wer arbeitete für wen? Welche Antwort ist am besten begründet?
+- Aufgabe: Sennus Vater gibt Getreide ab und muss einige Wochen auf einer Baustelle arbeiten. Welche Erklärung ist am besten begründet?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Pharao herrschte, Beamte führten aus, die Bauern arbeiteten für den Staat. – Diese Antwort nennt Stufen und Aufgaben.
-  - ✗ Die Priester herrschten allein, der Pharao führte nur ihre Befehle aus. – Der Pharao stand an der Spitze, nicht die Priester.
-  - ✗ Der Wesir wurde gewählt und bestimmte, wer unter ihm Pharao wurde. – Der Pharao erbte sein Amt, der Wesir diente ihm.
-- Lösung: Der Pharao herrschte, Beamte führten aus, die Bauern arbeiteten für den Staat.
+  - ✗ Die Priester herrschen allein, und der Pharao führt nur aus, was sie beschließen. – Der Pharao stand an der Spitze, nicht die Priester.
+  - ✗ Der Wesir wurde von den Bauern gewählt und darf darum über ihre Ernte bestimmen. – Der Wesir wurde nicht gewählt. Der Pharao bestimmte, wer Wesir wurde.
+  - ✓ Das Land gilt als Besitz des Pharaos, und Beamte setzen seine Forderungen durch. – Diese Erklärung nennt, wer fordert, warum er das darf und wer es durchsetzt.
+- Lösung: Das Land gilt als Besitz des Pharaos, und Beamte setzen seine Forderungen durch.
 - Erklärung: Die Gesellschaft war eine Pyramide. Oben stand der Pharao als Monarch, unten arbeiteten die meisten Menschen.
 - Link: [../?via=tutor#urteil-antwort-pharao](../?via=tutor#urteil-antwort-pharao)

@@ -43,33 +43,51 @@ Explain why an advanced civilisation grew up on the Nile and how the flood shape
 
 ### A year by the river
 
+When did the ancient Egyptians live, earlier or later than the people of the New Stone Age? The timeline shows it.
+
 Interactive: Timeline: Egypt lies in ancient times, from about 3000 BC to 30 BC. Before it comes the New Stone Age (about 5500 BC).
 
 **Key question: Why did an advanced civilisation grow up on the Nile of all places?**
 
-**Sennu** is an invented boy in Egypt who wants to become a scribe. He lives with his family on the Nile. All around is desert, and it almost never rains. Still, grain grows in the fields by the river. How is that possible? The picture shows Egypt from space.
+**Sennu** is an invented boy in Egypt. He wants to become a scribe and lives with his family on the Nile.
+
+All around is desert, and it almost never rains. Still, grain grows in the fields by the river. How is that possible?
+
+Where in Egypt can anything grow? The picture from space shows it.
 
 Picture: Satellite picture of Egypt. At the top in dark blue is 1 the Mediterranean Sea. Below it is 2 the green Nile delta, which opens like a fan. From there 3 the Nile runs down as a narrow green strip. On both sides of it is 4 the yellow-brown desert. Caption: A narrow green strip in the sand: only on the Nile can anything grow. Satellite picture from today. Labels: 1 Mediterranean Sea, 2 Nile delta, 3 Nile, 4 Desert
 
 ### The Nile flood and the farmers
 
-The **Nile** is a very long river. Every year at the same time it swells and spills over its banks: the **Nile flood**. When the water goes down, fertile **mud** stays on the fields. Grain grows in it, even without rain. The farmers lead water into canals so that it stays longer. This is called **irrigation**.
+The **Nile** is a very long river. Every year at the same time its water rises and spills over its banks. This is the **Nile flood**.
+
+When the water goes down, fertile **mud** stays on the fields. That is why grain grows there although it does not rain.
+
+The water was meant to stay on the fields longer. So the farmers led it into canals. This is called **irrigation**.
+
+When did the farmers sow and harvest? The table shows their year.
 
 The year on the Nile in three seasons:
 - Season | What happens, what do the farmers do?
-- Flood (Akhet) | The Nile rises and floods the fields. The farmers wait and work for the pharaoh, the king.
-- Sowing (Peret) | The water sinks, mud stays. The farmers sow on the damp ground.
-- Harvest (Shemu) | The land is dry and hot. The farmers harvest the grain.
+- Nile flood (Akhet) | The Nile floods the fields. Because the farmers cannot work there, they work for the pharaoh, the king.
+- Sowing (Peret) | The water sinks and mud stays behind. So now the farmers sow on the damp ground.
+- Harvest (Shemu) | The grain is ripe, the land is dry and hot. The farmers harvest.
 
-Picture: A colourful wall painting in several bands. At the top left a man and a woman stand with offerings. At the bottom men plough with oxen while others sow and hoe the earth. At the top right people cut grain and thresh it. Caption: Work in the fields on the Nile: a copy of a wall painting from the tomb of Nakht, painted in 1908 to 1910. The original was made about 1400 BC. It is a source for the work of the farmers.
+Picture: A colourful wall painting in several bands. At the top left a man and a woman stand with offerings. At the bottom men plough with oxen while others sow and hoe the earth. At the top right people cut grain and thresh it. Caption: Work in the fields on the Nile: a wall painting from the tomb of a man called Nakht. The original is from about 1400 BC and is therefore a source for the work of the farmers. You see a copy made in 1908 to 1910.
 
-This is how the advanced civilisation began: the harvests were big. The farmers had more grain than they ate themselves. The grain could be stored. Whoever managed it had to plan and keep lists. This is where the **checklist of an advanced civilisation** begins. An advanced civilisation is an early society with a ruler, administration, writing, religion and great buildings. One feature is already ticked off: **river and farming**.
+This is how the advanced civilisation began: because the harvests were big, the farmers had more grain than they ate themselves. Other people could live on it too.
+
+So new jobs appeared: craftspeople made things, officials managed the supplies, scribes kept lists. This is how a **state** grew: a ruler and their officials decide for the whole land.
+
+An **advanced civilisation** is an early society with a state. Its features are: river and farming, division of labour, ruler, administration, writing, religion and great buildings.
+
+We check this **checklist of an advanced civilisation** for Egypt. When we have found a feature there, we call it “ticked off”. You do not need to click anything. The first one is already ticked off: **river and farming**.
 
 - **Nile flood**: The yearly high water of the Nile. It brought fertile mud onto the fields.
 
 - **Irrigation**: Leading water onto fields, for example in canals, so that crops can grow there.
 
-- **Advanced civilisation**: An early society with a state, a ruler, administration, writing, religion, great buildings and division of labour.
+- **Advanced civilisation**: An early society with a state. Its features are: river and farming, division of labour, ruler, administration, writing, religion and great buildings.
 
 ### Practise
 
@@ -85,15 +103,15 @@ This is how the advanced civilisation began: the harvests were big. The farmers 
 
 ### Exercise nil-jahreslauf
 
-- Task: The field of Sennu's father is under water because the Nile has burst its banks. When can he sow, and why?
+- Task: The Nile flood has put the field of Sennu's father under water. When can he sow, and why?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ When the water has sunk, because then damp mud lies on the ground. – Only after the flood is the ground reachable and fertile.
   - ✗ Straight away, because the plentiful water makes the seed grow especially fast. – The seed would float away and rot in the water.
-  - ✗ Only after the harvest, because seed grows best on dry ground. – Without the flood the ground would be dry and hard. The seed needs the mud.
-  - ✗ Not at all, because the flood washes the fertile soil away every year. – The flood brings mud and does not take it away.
+  - ✗ Only after the harvest, because seed grows best on dry ground. – The father cannot wait that long: by then the ground is dry and hard.
+  - ✓ When the water has sunk, because then damp mud lies on the ground. – Only after the Nile flood can people walk on the ground, and it is fertile.
+  - ✗ Not at all, because the flood washes the fertile soil away every year. – The Nile flood does not wash the soil away, it brings new mud.
 - Solution: When the water has sunk, because then damp mud lies on the ground.
-- Explanation: The farmers followed the river: flood, then sowing, then harvest.
+- Explanation: The farmers followed the river: first the Nile flood, then sowing, then harvest.
 - Link: [../?via=tutor#nil-jahreslauf](../?via=tutor#nil-jahreslauf)
 
 ### Exercise nil-schlamm
@@ -101,8 +119,8 @@ This is how the advanced civilisation began: the harvests were big. The farmers 
 - Task: Two villages lie in Egypt: one on the Nile, one twenty kilometres away in the desert. Why does grain grow only at the village on the Nile?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Only there does water with fertile mud reach the fields. – The river delivers both, water and mud.
   - ✗ Only there does it rain enough in summer for the grain. – It hardly ever rains anywhere in Egypt.
+  - ✓ Only there does water with fertile mud reach the fields. – The river delivers both, water and mud.
   - ✗ Only there is the sun warm enough for the grain. – The sun shines in the desert too, usually even hotter.
   - ✗ Only there do people already have ploughs for the grain. – Tools alone do not help if water and soil are missing.
 - Solution: Only there does water with fertile mud reach the fields.
@@ -114,7 +132,7 @@ This is how the advanced civilisation began: the harvests were big. The farmers 
 - Task: Match each number to what can be seen in the satellite picture.
 - Answer format: match each item on the left with one on the right
 - Solution: 1 – Mediterranean Sea; 2 – Nile delta; 3 – Nile; 4 – Desert
-- Explanation: Green is where water is. The delta and the narrow strip along the Nile are green. All around is desert.
+- Explanation: Plants need water. That is why only the delta and the narrow strip along the Nile are green. All around is desert.
 - Link: [../?via=tutor#nil-karte](../?via=tutor#nil-karte)
 
 ### Exercise nil-regen
@@ -122,12 +140,12 @@ This is how the advanced civilisation began: the harvests were big. The farmers 
 - Task: The Nile flood fails for several years. What follows from this? Choose all correct answers.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The fertile mud no longer reaches the fields. – No flood, no new mud.
-  - ✓ The grain becomes scarce and the supplies shrink. – That is why supplies were important.
-  - ✗ The land turns greener because the desert now gets rain. – In Egypt the rain does not come from the river.
-  - ✗ The harvests get bigger because the fields stay dry. – Dry fields bear nothing.
+  - ✗ The canals stay full because they store the water of the last flood. – After several years without a Nile flood the canals are empty.
+  - ✓ The fertile mud no longer reaches the fields. – Without the Nile flood no new mud arrives.
+  - ✗ The harvests stay the same because the old mud lasts for many more years. – Without water no grain grows, not even on old mud.
+  - ✓ The grain becomes scarce and the supplies shrink. – Little grows, and people eat up the supplies.
 - Solution: The fertile mud no longer reaches the fields.; The grain becomes scarce and the supplies shrink.
-- Explanation: The whole harvest depended on the flood. If it failed, hunger threatened.
+- Explanation: The whole harvest depended on the Nile flood. So if it failed, hunger threatened.
 - Link: [../?via=tutor#nil-regen](../?via=tutor#nil-regen)
 
 ### Exercise nil-folgen
@@ -135,10 +153,10 @@ This is how the advanced civilisation began: the harvests were big. The farmers 
 - Task: The Nile flood comes every year, but not equally strong every year. What did people do? Choose all correct answers.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ They stored supplies for bad years. – The surplus of good years helped in bad ones.
+  - ✓ They stored supplies for bad years. – What was left over in good years helped in bad ones.
+  - ✗ They moved on after the harvest like hunter-gatherers. – The farmers were settled and stayed by their fields.
+  - ✗ They made new fields far from the river, where no flood reached. – Water and mud are missing there, and grain does not grow.
   - ✓ They built canals that kept the water longer. – Canals brought the water to more fields.
-  - ✗ They moved on after the harvest like hunter-gatherers. – The farmers stayed by their fields.
-  - ✗ They left the water unused because the mud does harm. – The mud was the gain of the flood.
 - Solution: They stored supplies for bad years.; They built canals that kept the water longer.
-- Explanation: Because the flood came regularly but not always equally, people planned: supplies and canals.
+- Explanation: The Nile flood came regularly, but not always equally strong. So people prepared with supplies and canals.
 - Link: [../?via=tutor#nil-folgen](../?via=tutor#nil-folgen)

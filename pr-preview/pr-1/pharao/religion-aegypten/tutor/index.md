@@ -45,19 +45,25 @@ Die Götter- und Jenseitsvorstellungen der Ägypter beschreiben und erklären, w
 
 **Leitfrage: Warum bauten die Ägypter Gräber und Pyramiden?**
 
-Sennu bringt seinem Lehrer Papyrus in den Tempel. Dort riecht es nach Weihrauch, einem Räucherwerk. Priester stellen dem Gott Essen hin. Sennu fragt: „Wohnt der Gott hier?“ Der Priester antwortet, der Tempel sei das Haus des Gottes. Für die Ägypter war die Welt voller Götter. Das **Jenseits**, das Leben nach dem Tod, war ihnen ebenso wichtig wie das Leben hier.
+Sennu bringt seinem Lehrer Papyrus in den Tempel. Dort riecht es nach Weihrauch, einem Räucherwerk. Priester stellen dem Gott Essen hin. Sennu fragt: „Wohnt der Gott hier?“ Ein Priester antwortet: „Ja, der Tempel ist sein Haus. Wir versorgen ihn, damit er uns hilft.“
+
+Für die Ägypter war die Welt voller Götter. Auch an ein Leben nach dem Tod glaubten sie, das **Jenseits**. Es war ihnen so wichtig wie das Leben hier.
 
 ### Götter und Totengericht
 
-Die Ägypter glaubten an viele Götter. **Re** war der Sonnengott. **Osiris** war der Herr der Toten. **Horus**, der Gott mit dem Falkenkopf, galt als Schützer des Königs. Der Pharao war sein Abbild auf der Erde.
+Die Ägypter glaubten an viele Götter, und jeder hatte seine Aufgabe. **Re** war der Sonnengott. **Osiris** war der Herr der Toten. **Horus**, der Gott mit dem Falkenkopf, war der Beschützer des Pharaos. Den Pharao, den Sohn der Götter, nannte man auch „Abbild des Horus“ auf der Erde.
 
-Wer starb, kam vor ein Totengericht. Sein Herz wurde gewogen. War es leicht wie die Feder der Wahrheit, durfte der Tote im Jenseits weiterleben. Dafür musste der Körper erhalten bleiben. Man machte aus ihm eine **Mumie**. Ins Grab legte man **Grabbeigaben**: Essen, Schmuck und Dinge des Alltags.
+Die Ägypter glaubten: Wer starb, kam vor ein Totengericht. Dort wurde sein Herz gewogen. War es so leicht wie die Feder der Wahrheit, durfte der Tote im Jenseits weiterleben.
+
+Dafür musste aber der Körper erhalten bleiben. Deshalb machte man aus ihm eine **Mumie**. Ins Grab legte man außerdem **Grabbeigaben**: Essen, Schmuck und Dinge des Alltags.
 
 - **Jenseits**: Das Leben nach dem Tod, an das die Ägypter glaubten.
 
-Bild: Ein bemalter Papyrus. Links geht ein Mann in einem weißen Kleid, hinter einer falkenköpfigen Gestalt. Rechts sitzt in einem Schrein ein grünhäutiger Gott mit weißer Krone, hinter ihm stehen zwei Göttinnen. Über allem stehen Hieroglyphen. Bildunterschrift: Aus dem Totenbuch des Hunefer. Das Bild ist eine Quelle: ein Überrest aus der Zeit um 1275 v. Chr.
+Bild: Ein bemalter Papyrus. Links geht ein Mann in einem weißen Kleid, hinter einer falkenköpfigen Gestalt. Rechts sitzt in einem Schrein ein grünhäutiger Gott mit weißer Krone, hinter ihm stehen zwei Göttinnen. Über allem stehen Hieroglyphen. Bildunterschrift: Aus dem Totenbuch des Hunefer, um 1275 v. Chr.: Horus führt den toten Hunefer zu Osiris. Hinter Osiris stehen zwei Göttinnen. Die Waage ist auf diesem Ausschnitt nicht zu sehen. Das Bild ist eine Quelle, ein Überrest.
 
 - **Totengericht**: Nach dem Glauben der Ägypter prüften Götter nach dem Tod, ob ein Mensch gut gelebt hatte. Dabei wog man sein Herz.
+
+Wer ließ das Bild malen, wann und wozu?
 
 Quellenkärtchen zum Totenbuch des Hunefer:
 - Was? | Eine Papyrusrolle mit Sprüchen und Bildern für das Jenseits
@@ -69,13 +75,17 @@ Quellenkärtchen zum Totenbuch des Hunefer:
 
 - **Mumie**: Ein Körper, den man mit viel Aufwand haltbar machte, damit der Tote im Jenseits weiterleben konnte.
 
-Das sagt der Tote vor dem Totengericht, in einer Nacherzählung der Sprüche des Totenbuchs.
+Was sollte ein Toter vor dem Gericht sagen? Hier eine Nacherzählung, kein wörtliches Zitat.
 
 > Ich habe nicht gestohlen. Ich habe niemanden zum Weinen gebracht. Ich habe nicht gelogen.
 >
-> – Nacherzählung nach dem Totenbuch (eine Darstellung), Spruch 125, Beteuerung vor dem Totengericht, Neues Reich (nach 1550 v. Chr.)
+> – Nacherzählung nach dem Totenbuch (eine Darstellung), Spruch Nummer 125: Der Tote versichert, nichts Böses getan zu haben, nach 1550 v. Chr.
 
-Dieser Text ist eine Nacherzählung, kein wörtliches Zitat. Er zeigt: Der Glaube bestimmte, wie man leben sollte. Im Alten Reich ließen sich Pharaonen in riesigen **Pyramiden** bestatten, um 2600 v. Chr. zum Beispiel Cheops. Später baute man Felsgräber. Das Grab sollte den Körper schützen und den Weg ins Jenseits sichern. Damit ist das Merkmal **Religion** abgehakt.
+Die Sätze zeigen: Der Glaube bestimmte, wie die Menschen leben sollten. Wer im Jenseits weiterleben wollte, sollte nicht stehlen und nicht lügen.
+
+Auch die Pharaonen wollten im Jenseits weiterleben. Ihr Grab sollte den Körper schützen und den Weg ins Jenseits sichern. Im Alten Reich, also in früher Zeit, ließen sie sich deshalb in riesigen **Pyramiden** bestatten, zum Beispiel Pharao Cheops um 2560 v. Chr. Später baute man Gräber in den Fels.
+
+Damit ist das Merkmal **Religion** abgehakt.
 
 Bild: Foto einer goldenen Totenmaske mit einem blau-gold gestreiften Kopftuch. Das Gesicht ist ruhig, die Augen sind dunkel umrandet. Bildunterschrift: Goldene Totenmaske des Tutanchamun, um 1323 v. Chr. Sie lag im Grab und ist eine Quelle für den Jenseitsglauben. Foto von 2002.
 
@@ -98,28 +108,28 @@ Bild: Foto einer goldenen Totenmaske mit einem blau-gold gestreiften Kopftuch. D
 - Aufgabe: Welche Schlüsse darf man aus diesem Bild ziehen? Wähle alle richtigen Antworten.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Ägypter dachten sich manche Götter mit Tierköpfen. – Die Gestalt mit dem Falkenkopf ist ein Gott.
-  - ✓ Ein Toter wird nach dem Tod vor einen Gott geführt. – Der Mann in Weiß steht vor dem Gott im Schrein.
-  - ✗ Die Ägypter dachten, dass Tote im Grab nur ohne Träume schlafen. – Das Bild zeigt ein Weiterleben und Prüfen, kein Schlafen.
-  - ✗ Das Bild zeigt eine Szene aus dem Alltag am Hof des Pharaos. – Die Gestalten sind Götter, und die Schrift ist ein Spruch.
-- Lösung: Die Ägypter dachten sich manche Götter mit Tierköpfen.; Ein Toter wird nach dem Tod vor einen Gott geführt.
-- Erklärung: Das Bild ist eine Quelle für den Jenseitsglauben der Ägypter.
+  - ✗ Das Bild beweist, dass Hunefer nach dem Tod wirklich vor einem Gott stand. – Das Bild zeigt, was man glaubte und hoffte, nicht was wirklich geschah.
+  - ✓ Wer so ein Bild für sein Grab malen ließ, hoffte auf ein Leben nach dem Tod. – Sonst hätte man dem Toten diese Hilfe nicht mitgegeben.
+  - ✗ Das Bild zeigt, dass sich alle Menschen in Ägypten so eine Rolle leisten konnten. – Die Rolle wurde für einen Schreiber gemalt. Über alle anderen sagt sie nichts.
+  - ✓ Auch ein Schreiber musste sich, so glaubte man, nach dem Tod vor Göttern verantworten. – Hunefer war Schreiber, und er wird zu einem Gott geführt.
+- Lösung: Wer so ein Bild für sein Grab malen ließ, hoffte auf ein Leben nach dem Tod.; Auch ein Schreiber musste sich, so glaubte man, nach dem Tod vor Göttern verantworten.
+- Erklärung: Das Bild ist eine Quelle dafür, dass die Ägypter an ein Jenseits glaubten.
 - Link: [../?via=tutor#religion-quelle](../?via=tutor#religion-quelle)
 
 ### Aufgabe religion-goetter
 
 - Aufgabe: Welcher Gott gehört zu welcher Aufgabe?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Re – Sonnengott; Osiris – Herr der Toten; Horus – Schützer des Königs
-- Erklärung: Jeder Gott hatte seinen Bereich. Re stand für die Sonne, Osiris für das Totenreich, Horus für den König.
+- Lösung: Re – Sonnengott; Osiris – Herr der Toten; Horus – Beschützer des Pharaos
+- Erklärung: Jeder Gott hatte seine Aufgabe. Re stand für die Sonne, Osiris für das Reich der Toten, Horus für den Schutz des Pharaos.
 - Link: [../?via=tutor#religion-goetter](../?via=tutor#religion-goetter)
 
 ### Aufgabe religion-weg
 
-- Aufgabe: Wie die Ägypter es sich vorstellten: Ein Mensch ist gestorben. Was geschieht auf dem Weg ins Jenseits? Bringe die Schritte in die richtige Reihenfolge, den ersten Schritt zuerst.
+- Aufgabe: Ein Mensch ist gestorben. Wie stellten sich die Ägypter seinen Weg ins Jenseits vor? Bringe die Schritte in die richtige Reihenfolge, den ersten Schritt zuerst.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Der Körper wird zur Mumie gemacht., 2. Der Tote wird mit Grabbeigaben im Grab beigesetzt., 3. Im Totengericht wird sein Herz gewogen., 4. Der Tote lebt im Jenseits weiter.
-- Erklärung: Der Körper musste erhalten bleiben, damit der Tote im Jenseits weiterleben konnte. Das Gericht entschied, ob er dort aufgenommen wurde.
+- Erklärung: Zuerst sorgten die Lebenden dafür, dass der Körper erhalten blieb. Dann entschied das Totengericht, ob der Tote im Jenseits weiterleben durfte.
 - Link: [../?via=tutor#religion-weg](../?via=tutor#religion-weg)
 
 ### Aufgabe religion-pyramide
@@ -127,12 +137,12 @@ Bild: Foto einer goldenen Totenmaske mit einem blau-gold gestreiften Kopftuch. D
 - Aufgabe: Wozu ließen sich Pharaonen im Alten Reich Pyramiden bauen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Als Grab, das den Körper schützen und den Weg ins Jenseits sichern sollte – Die Pyramide war ein Grab, kein Haus.
   - ✗ Als Wohnung, in der der Pharao als Gott über dem Volk lebte – Die Pharaonen wohnten in Palästen.
+  - ✓ Als Grab, das den Körper schützen und den Weg ins Jenseits sichern sollte – Die Pyramide war ein Grab, kein Haus.
   - ✗ Als Festung, die das Land am Nil vor Feinden schützen sollte – Pyramiden hatten keine Tore und keine Mauern zur Verteidigung.
-  - ✗ Als Tempel, in dem das Volk täglich zu den Göttern betete – Das Volk durfte die Pyramide nicht betreten, Tempel waren etwas anderes.
+  - ✗ Als Tempel, in dem das Volk täglich zu den Göttern betete – Das Volk durfte die Pyramide nicht betreten. Ein Tempel war etwas anderes.
 - Lösung: Als Grab, das den Körper schützen und den Weg ins Jenseits sichern sollte
-- Erklärung: Der Glaube an das Jenseits erklärt die Pyramiden.
+- Erklärung: Die Pharaonen ließen Pyramiden bauen, weil sie an ein Jenseits glaubten.
 - Link: [../?via=tutor#religion-pyramide](../?via=tutor#religion-pyramide)
 
 ### Aufgabe religion-beigaben
@@ -140,10 +150,10 @@ Bild: Foto einer goldenen Totenmaske mit einem blau-gold gestreiften Kopftuch. D
 - Aufgabe: Archäologen finden in einem Grab Brot, Bier und einen Spiegel. Was schließen sie daraus?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Ägypter dachten, der Tote braucht diese Dinge im Jenseits. – Grabbeigaben zeigen den Glauben an ein Leben nach dem Tod.
   - ✗ Der Tote war ein Bauer, der Brot und Bier selbst gemacht hatte. – Brot und Bier waren Beigaben, kein Hinweis auf den Beruf.
   - ✗ Räuber haben das Grab ausgeräumt und es später wieder gefüllt. – Räuber nehmen Dinge, sie legen keine Dinge hinein.
+  - ✓ Die Ägypter glaubten, der Tote braucht diese Dinge im Jenseits. – Grabbeigaben zeigen den Glauben an ein Leben nach dem Tod.
   - ✗ Die Götter aßen lieber Brot und Bier als Opfertiere. – Beigaben waren für den Toten bestimmt, nicht für die Götter.
-- Lösung: Die Ägypter dachten, der Tote braucht diese Dinge im Jenseits.
+- Lösung: Die Ägypter glaubten, der Tote braucht diese Dinge im Jenseits.
 - Erklärung: Grabbeigaben sind eine Quelle. Aus ihnen kann man auf den Glauben schließen.
 - Link: [../?via=tutor#religion-beigaben](../?via=tutor#religion-beigaben)

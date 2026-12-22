@@ -45,28 +45,36 @@ Name achievements of the Egyptians such as the calendar, land surveying and buil
 
 **Key question: What could the Egyptians do that still matters today?**
 
-Sennu watches men measuring fields with a rope. The Nile flood has washed away the borders of the fields. Now everyone must get their own piece back. Inventions came out of such problems by the river. We look at three: the **calendar**, **land surveying** and **building**.
+Sennu watches men measuring fields with a rope. The Nile flood has washed away the field borders, and every farmer wants their piece of land back.
+
+Such problems by the river led the Egyptians to inventions. We look at three: the **calendar**, **land surveying** and **building**.
 
 ### Calendar, rope and stone
 
-**Calendar:** The priests watched the sky and noted when the flood came. This is how they divided the year. It had twelve months of 30 days each. Five extra days came at the end. Our calendar goes back to this model by way of the Roman one. Later the Romans added the leap day.
+**Calendar:** The farmers needed to know when the Nile flood would come. So the priests watched the sky and counted the days from one flood to the next. They set up their year to match: twelve months of 30 days each and five extra days at the end.
 
-**Land surveying:** Surveyors measured the fields again after every flood, with ropes and pegs. For this they calculated areas and lengths. This was an early form of geometry.
+Much later the Romans ruled a large empire around the Mediterranean Sea. They took over this year and added the leap day. That is why our calendar goes back to the Egyptian one by way of the Roman one.
 
-**Building:** The Egyptians built temples and pyramids of stone. The great pyramid of King Khufu was originally about 146 metres high, as tall as a tower block of about 40 floors. For this, officials had to plan, workers had to be organised and stones had to be measured. With this the feature **great buildings** is ticked off.
+How were the months spread over the seasons? The table shows it.
 
-The Egyptian year:
+The seasons of the Egyptian year:
 - Season | Months
-- Akhet (flood) | four months of 30 days each
-- Peret (sowing) | four months of 30 days each
-- Shemu (harvest) | four months of 30 days each
+- Nile flood (Akhet) | four months of 30 days each
+- Sowing (Peret) | four months of 30 days each
+- Harvest (Shemu) | four months of 30 days each
 - At the end of the year | five extra days
 
-Picture: Photo of the Pyramid of Khufu at Giza. A large pyramid of stone stands in the sand against a blue sky, with desert ground in the foreground. Caption: The Pyramid of Khufu at Giza, built about 2560 BC. Photo from 2005.
+**Land surveying:** After every Nile flood, surveyors measured the fields again with ropes and pegs. For this they had to calculate lengths and areas. This was an early form of geometry.
+
+**Building:** The Egyptians built temples and pyramids of stone. The great pyramid of Pharaoh Khufu was originally about 146 metres high, like a tower block of about 40 floors.
+
+Such a large building does not happen by itself. Officials had to plan and organise the workers, and stones had to be measured. With this the feature **great buildings** is ticked off.
+
+Picture: Photo of the pyramid of Pharaoh Khufu at Giza. A large pyramid of stone stands in the sand against a blue sky, with desert ground in the foreground. Caption: The pyramid of Pharaoh Khufu at Giza, built about 2560 BC. Photo from 2005.
 
 - **Calendar**: A division of the year into months and days.
 
-- **Geometry**: The study of lengths, areas and shapes. The word means “measuring the earth”.
+- **Geometry**: The study of lengths, areas and shapes. The word means “measuring the earth”, that is, measuring land.
 
 ### Practise
 
@@ -78,7 +86,11 @@ Picture: Photo of the Pyramid of Khufu at Giza. A large pyramid of stone stands 
 
 ### Looking back: Why the Nile?
 
-At the start stood the key question: **Why did an advanced civilisation grow up on the Nile of all places?** Four features of the checklist are ticked off: river and farming, division of labour, writing and great buildings. Still open are ruler, administration and religion.
+At the start stood the key question: **Why did an advanced civilisation grow up on the Nile of all places?**
+
+You have ticked off four features of the checklist: river and farming, division of labour, writing and great buildings. Ruler, administration and religion are still missing.
+
+And what has the Nile to do with it? You check that now.
 
 - Exercise `urteil-belege` (below)
 
@@ -89,7 +101,7 @@ At the start stood the key question: **Why did an advanced civilisation grow up 
 - Task: The Egyptian year had twelve months of 30 days each and five extra days. How many days did it have?
 - Answer format: type a number (days)
 - Solution: 365 days
-- Explanation: 12 times 30 is 360. With the five extra days it is 365 days, as many as in a normal year of ours.
+- Explanation: 12 times 30 is 360. With the five extra days it is 365 days, as many as in a normal year of ours. That is about how long it takes for the Nile flood to return.
 - Typical mistakes and what the app says:
   - 360: You forgot the five extra days. Twelve times 30 is 360, and 5 are added.
 - Link: [../?via=tutor#leistungen-tage](../?via=tutor#leistungen-tage)
@@ -98,8 +110,8 @@ At the start stood the key question: **Why did an advanced civilisation grow up 
 
 - Task: Which achievement solved which problem?
 - Answer format: match each item on the left with one on the right
-- Solution: People want to know when the flood comes and when to sow. – Calendar; The flood has washed away the field borders. – Land surveying; The pharaoh wants a huge tomb of stone. – Building
-- Explanation: Each achievement answered a problem on the Nile or in the state.
+- Solution: The farmers want to prepare their work on the fields in time. – Calendar; After the high water nobody knows which piece of land belongs to whom. – Land surveying; The pharaoh wants a huge tomb of stone. – Building
+- Explanation: Each achievement solved a problem on the Nile or in the state.
 - Link: [../?via=tutor#leistungen-anlass](../?via=tutor#leistungen-anlass)
 
 ### Exercise leistungen-wirkung
@@ -107,12 +119,12 @@ At the start stood the key question: **Why did an advanced civilisation grow up 
 - Task: What have we taken over from the Egyptians up to today?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ A solar year of twelve months that reached us by way of the Romans. – The Romans took it over and added the leap day.
-  - ✗ A lunar year of thirteen months that only the Romans abolished. – The Egyptian year followed the Nile and the sun.
-  - ✗ Three seasons called Akhet, Peret and Shemu that we still count. – We know four seasons. The names stayed in Egypt.
-  - ✗ A script of picture signs that every child learns in school today. – We write with letters that reached us by way of other peoples.
+  - ✗ Three seasons called Akhet, Peret and Shemu that we still count. – We count four seasons. The three Egyptian ones only fit life on the Nile.
+  - ✗ A lunar year of thirteen months that only the Romans abolished. – The Egyptian year had twelve months and did not follow the moon.
+  - ✗ A script of picture signs that every child learns in school today. – We do not write with hieroglyphs but with letters that reached us by way of other peoples.
+  - ✓ A solar year of twelve months that reached us by way of the Romans. – The Romans took over this year and added the leap day.
 - Solution: A solar year of twelve months that reached us by way of the Romans.
-- Explanation: The calendar shows how ideas of the Egyptians lived on.
+- Explanation: The Romans took over an Egyptian idea. That is why it lives on in our calendar today.
 - Link: [../?via=tutor#leistungen-wirkung](../?via=tutor#leistungen-wirkung)
 
 ### Exercise urteil-belege
@@ -120,12 +132,12 @@ At the start stood the key question: **Why did an advanced civilisation grow up 
 - Task: What speaks for the Nile making the advanced civilisation possible? Choose all reasons.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Nile flood brought water and mud for big harvests. – Without big harvests there would be no surplus.
-  - ✓ The surplus made division of labour possible. – Scribes, officials and builders needed food from others.
-  - ✓ The flood forced the people to create a calendar and land surveying. – The problems by the river turned into achievements.
   - ✗ The Nile was long enough to water the whole desert. – Only a narrow strip along the river was fertile.
-- Solution: The Nile flood brought water and mud for big harvests.; The surplus made division of labour possible.; The flood forced the people to create a calendar and land surveying.
-- Explanation: The Nile made it possible. The advanced civilisation arose from the chain of harvest, surplus, division of labour and state.
+  - ✓ The Nile flood brought water and mud for big harvests. – Without big harvests there would be no surplus.
+  - ✓ The surplus made division of labour possible. – Scribes, officials and builders did not harvest themselves, so they needed food from others.
+  - ✓ The Nile flood forced people to create a calendar and land surveying. – To solve the problems by the river, the Egyptians invented new things.
+- Solution: The Nile flood brought water and mud for big harvests.; The surplus made division of labour possible.; The Nile flood forced people to create a calendar and land surveying.
+- Explanation: The Nile made the advanced civilisation possible, but not on its own: big harvests brought a surplus, the surplus allowed division of labour, and so a state grew.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
 
 ### Exercise urteil-antwort
@@ -133,8 +145,8 @@ At the start stood the key question: **Why did an advanced civilisation grow up 
 - Task: Which answer to the key question is best supported?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Nile brought big harvests, from which division of labour, writing and state grew. – This answer names the cause and the consequences.
   - ✗ The Egyptians had cleverer rulers who invented writing and state first. – There is no evidence for this. The conditions by the river were special.
+  - ✓ The Nile brought big harvests, from which division of labour, writing and state grew. – This answer names the cause and shows what followed from it.
   - ✗ The pharaoh had canals dug, and only after that were there harvests and villages. – Villages and harvests were there before the state.
 - Solution: The Nile brought big harvests, from which division of labour, writing and state grew.
 - Explanation: A good answer gives reasons and shows how they are connected.

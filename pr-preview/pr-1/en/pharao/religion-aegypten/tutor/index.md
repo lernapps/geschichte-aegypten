@@ -45,19 +45,25 @@ Describe the Egyptians' ideas of gods and the afterlife and explain why they bui
 
 **Key question: Why did the Egyptians build tombs and pyramids?**
 
-Sennu brings papyrus to his teacher in the temple. It smells of incense, a sweet-smelling smoke. Priests set out food for the god. Sennu asks: “Does the god live here?” The priest answers that the temple is the house of the god. For the Egyptians the world was full of gods. The **afterlife**, life after death, was as important to them as life here.
+Sennu brings papyrus to his teacher in the temple. It smells of incense, a sweet-smelling smoke. Priests set out food for the god. Sennu asks: “Does the god live here?” A priest answers: “Yes, the temple is his house. We look after him so that he helps us.”
+
+For the Egyptians the world was full of gods. They also believed in a life after death, the **afterlife**. It was as important to them as life here.
 
 ### Gods and the judgement of the dead
 
-The Egyptians believed in many gods. **Ra** was the sun god. **Osiris** was the lord of the dead. **Horus**, the god with the falcon head, was seen as the protector of the king. The pharaoh was his image on earth.
+The Egyptians believed in many gods, and each had a task. **Ra** was the sun god. **Osiris** was the lord of the dead. **Horus**, the god with the falcon head, was the protector of the pharaoh. The pharaoh, the son of the gods, was also called the “image of Horus” on earth.
 
-Whoever died came before a judgement of the dead. Their heart was weighed. If it was as light as the feather of truth, the dead person could live on in the afterlife. For this the body had to be preserved. It was made into a **mummy**. Into the tomb people put **grave goods**: food, jewellery and things of everyday life.
+The Egyptians believed that whoever died came before a judgement of the dead. There the heart was weighed. If it was as light as the feather of truth, the dead person could live on in the afterlife.
+
+For this, however, the body had to be preserved. This is why it was made into a **mummy**. People also put **grave goods** into the tomb: food, jewellery and things of everyday life.
 
 - **Afterlife**: The life after death that the Egyptians believed in.
 
-Picture: A painted papyrus. On the left a man in a white robe walks behind a falcon-headed figure. On the right, in a shrine, sits a green-skinned god with a white crown, with two goddesses standing behind him. Hieroglyphs are written above everything. Caption: From the Book of the Dead of Hunefer. The picture is a source: something left over from about 1275 BC.
+Picture: A painted papyrus. On the left a man in a white robe walks behind a falcon-headed figure. On the right, in a shrine, sits a green-skinned god with a white crown, with two goddesses standing behind him. Hieroglyphs are written above everything. Caption: From the Book of the Dead of Hunefer, about 1275 BC: Horus leads the dead Hunefer to Osiris. Two goddesses stand behind Osiris. The scales are not to be seen in this detail. The picture is a source: remains.
 
 - **Judgement of the dead**: According to Egyptian belief, gods checked after death whether a person had lived well. For this the heart was weighed.
+
+Who had the picture painted, when and what for?
 
 Source card for the Book of the Dead of Hunefer:
 - What? | A papyrus roll with spells and pictures for the afterlife
@@ -65,17 +71,21 @@ Source card for the Book of the Dead of Hunefer:
 - When? | About 1275 BC
 - For whom? | For the dead person in the tomb
 - Why? | The spells were meant to help him in the judgement of the dead.
-- Remain or tradition? | Remain
+- Remains or tradition? | Remains
 
 - **Mummy**: A body that was preserved with great effort so that the dead person could live on in the afterlife.
 
-This is what the dead person says before the judgement of the dead, in a retelling of the spells of the Book of the Dead.
+What was a dead person to say before the judgement? Here is a retelling, not a word-for-word quote.
 
 > I have not stolen. I have not made anyone weep. I have not lied.
 >
-> – Retelling after the Book of the Dead (an account), Spell 125, declaration before the judgement of the dead, New Kingdom (after 1550 BC)
+> – Retelling after the Book of the Dead (an account), Spell number 125: the dead person declares that they have done no wrong, after 1550 BC
 
-This text is a retelling, not a word-for-word quote. It shows that belief decided how you should live. In the Old Kingdom pharaohs had themselves buried in huge **pyramids**, for example Khufu around 2600 BC. Later, rock tombs were built. The tomb was to protect the body and secure the way into the afterlife. With this the feature **religion** is ticked off.
+The sentences show that belief decided how people should live. Whoever wanted to live on in the afterlife was not to steal and not to lie.
+
+The pharaohs, too, wanted to live on in the afterlife. Their tomb was to protect the body and secure the way into the afterlife. So in the Old Kingdom, in early times, they had themselves buried in huge **pyramids**, for example Pharaoh Khufu around 2560 BC. Later, tombs were cut into the rock.
+
+With this the feature **religion** is ticked off.
 
 Picture: Photo of a golden death mask with a blue-and-gold striped head cloth. The face is calm, the eyes are outlined in dark. Caption: Golden death mask of Tutankhamun, about 1323 BC. It lay in the tomb and is a source for belief in the afterlife. Photo from 2002.
 
@@ -98,28 +108,28 @@ Picture: Photo of a golden death mask with a blue-and-gold striped head cloth. T
 - Task: Which conclusions may you draw from this picture? Choose all correct answers.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Egyptians imagined some gods with animal heads. – The figure with the falcon head is a god.
-  - ✓ A dead person is led before a god after death. – The man in white stands before the god in the shrine.
-  - ✗ The Egyptians thought the dead only sleep in the tomb without dreams. – The picture shows living on and being judged, not sleeping.
-  - ✗ The picture shows an everyday scene at the court of the pharaoh. – The figures are gods, and the writing is a spell.
-- Solution: The Egyptians imagined some gods with animal heads.; A dead person is led before a god after death.
-- Explanation: The picture is a source for the Egyptians' belief in the afterlife.
+  - ✗ The picture proves that Hunefer really stood before a god after death. – The picture shows what people believed and hoped, not what really happened.
+  - ✓ Whoever had such a picture painted for the tomb hoped for a life after death. – Otherwise people would not have given the dead person this help.
+  - ✗ The picture shows that all people in Egypt could afford such a scroll. – The scroll was painted for one scribe. It says nothing about all the others.
+  - ✓ People believed that even a scribe had to answer to gods after death. – Hunefer was a scribe, and he is led to a god.
+- Solution: Whoever had such a picture painted for the tomb hoped for a life after death.; People believed that even a scribe had to answer to gods after death.
+- Explanation: The picture is a source showing that the Egyptians believed in an afterlife.
 - Link: [../?via=tutor#religion-quelle](../?via=tutor#religion-quelle)
 
 ### Exercise religion-goetter
 
 - Task: Which god belongs to which task?
 - Answer format: match each item on the left with one on the right
-- Solution: Ra – Sun god; Osiris – Lord of the dead; Horus – Protector of the king
-- Explanation: Each god had a realm. Ra stood for the sun, Osiris for the realm of the dead, Horus for the king.
+- Solution: Ra – Sun god; Osiris – Lord of the dead; Horus – Protector of the pharaoh
+- Explanation: Each god had a task. Ra stood for the sun, Osiris for the realm of the dead, Horus for the protection of the pharaoh.
 - Link: [../?via=tutor#religion-goetter](../?via=tutor#religion-goetter)
 
 ### Exercise religion-weg
 
-- Task: As the Egyptians imagined it: a person has died. What happens on the way into the afterlife? Put the steps in the right order, the first step first.
+- Task: A person has died. How did the Egyptians imagine their way into the afterlife? Put the steps in the right order, the first step first.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. The body is made into a mummy., 2. The dead person is buried in the tomb with grave goods., 3. In the judgement of the dead the heart is weighed., 4. The dead person lives on in the afterlife.
-- Explanation: The body had to be preserved so that the dead person could live on in the afterlife. The judgement decided whether they were admitted there.
+- Explanation: First the living made sure that the body was preserved. Then the judgement of the dead decided whether the dead person could live on in the afterlife.
 - Link: [../?via=tutor#religion-weg](../?via=tutor#religion-weg)
 
 ### Exercise religion-pyramide
@@ -127,12 +137,12 @@ Picture: Photo of a golden death mask with a blue-and-gold striped head cloth. T
 - Task: What did pharaohs in the Old Kingdom have pyramids built for?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ As a tomb meant to protect the body and secure the way to the afterlife – The pyramid was a tomb, not a house.
   - ✗ As a home in which the pharaoh lived as a god above the people – The pharaohs lived in palaces.
+  - ✓ As a tomb meant to protect the body and secure the way to the afterlife – The pyramid was a tomb, not a house.
   - ✗ As a fortress meant to protect the land on the Nile from enemies – Pyramids had no gates and no walls for defence.
-  - ✗ As a temple in which the people prayed to the gods every day – The people were not allowed into the pyramid, temples were something else.
+  - ✗ As a temple in which the people prayed to the gods every day – The people were not allowed into the pyramid. A temple was something else.
 - Solution: As a tomb meant to protect the body and secure the way to the afterlife
-- Explanation: The belief in the afterlife explains the pyramids.
+- Explanation: The pharaohs had pyramids built because they believed in an afterlife.
 - Link: [../?via=tutor#religion-pyramide](../?via=tutor#religion-pyramide)
 
 ### Exercise religion-beigaben
@@ -140,10 +150,10 @@ Picture: Photo of a golden death mask with a blue-and-gold striped head cloth. T
 - Task: Archaeologists find bread, beer and a mirror in a tomb. What do they conclude from this?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Egyptians thought the dead person needs these things in the afterlife. – Grave goods show the belief in a life after death.
   - ✗ The dead person was a farmer who had made bread and beer himself. – Bread and beer were grave goods, no sign of the profession.
   - ✗ Robbers emptied the tomb and later filled it again. – Robbers take things, they do not put things in.
+  - ✓ The Egyptians believed the dead person needs these things in the afterlife. – Grave goods show the belief in a life after death.
   - ✗ The gods preferred to eat bread and beer rather than sacrificial animals. – Grave goods were meant for the dead person, not for the gods.
-- Solution: The Egyptians thought the dead person needs these things in the afterlife.
+- Solution: The Egyptians believed the dead person needs these things in the afterlife.
 - Explanation: Grave goods are a source. From them you can conclude what people believed.
 - Link: [../?via=tutor#religion-beigaben](../?via=tutor#religion-beigaben)

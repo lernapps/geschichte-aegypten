@@ -43,33 +43,51 @@ Erklären, warum am Nil eine Hochkultur entstand und wie die Nilflut das Leben b
 
 ### Ein Jahr am Fluss
 
+Wann lebten die alten Ägypter, früher oder später als die Menschen der Jungsteinzeit? Das zeigt der Zeitstrahl.
+
 Interaktiv: Zeitstrahl: Ägypten liegt in der Antike, von etwa 3000 v. Chr. bis 30 v. Chr. Davor liegt die Jungsteinzeit (um 5500 v. Chr.).
 
 **Leitfrage: Warum entstand ausgerechnet am Nil eine Hochkultur?**
 
-**Sennu** ist ein erfundener Junge in Ägypten, der Schreiber werden will. Er lebt mit seiner Familie am Nil. Ringsum ist Wüste, und es regnet fast nie. Trotzdem wächst auf den Feldern am Fluss Getreide. Wie geht das? Das Bild zeigt Ägypten aus dem Weltall.
+**Sennu** ist ein erfundener Junge in Ägypten. Er will Schreiber werden und lebt mit seiner Familie am Nil.
+
+Ringsum ist Wüste, und es regnet fast nie. Trotzdem wächst auf den Feldern am Fluss Getreide. Wie geht das?
+
+Wo in Ägypten kann etwas wachsen? Das zeigt das Bild aus dem Weltall.
 
 Bild: Satellitenbild von Ägypten. Oben dunkelblau 1 das Mittelmeer. Darunter 2 das grüne Nildelta, das sich wie ein Fächer öffnet. Von dort läuft 3 der Nil als schmaler grüner Streifen nach unten. Auf beiden Seiten davon ist 4 die gelbbraune Wüste. Bildunterschrift: Ein schmaler grüner Streifen im Sand: Nur am Nil kann etwas wachsen. Satellitenbild von heute. Beschriftungen: 1 Mittelmeer, 2 Nildelta, 3 Nil, 4 Wüste
 
 ### Die Nilflut und die Bauern
 
-Der **Nil** ist ein sehr langer Fluss. Jedes Jahr zur selben Zeit schwillt er an und tritt über die Ufer, die **Nilflut**. Wenn das Wasser zurückgeht, bleibt fruchtbarer **Schlamm** auf den Feldern. Auf ihm wächst Getreide, auch ohne Regen. Die Bauern leiten Wasser in Kanäle, damit es länger bleibt. Das nennt man **Bewässerung**.
+Der **Nil** ist ein sehr langer Fluss. Jedes Jahr zur selben Zeit steigt sein Wasser und tritt über die Ufer. Das ist die **Nilflut**.
 
-Das Jahr am Nil in drei Zeiten:
-- Zeit | Was geschieht, was tun die Bauern?
-- Überschwemmung (Achet) | Der Nil steigt und überflutet die Felder. Die Bauern warten und arbeiten für den Pharao, den König.
-- Aussaat (Peret) | Das Wasser sinkt, Schlamm bleibt. Die Bauern säen auf dem feuchten Boden.
-- Ernte (Schemu) | Das Land ist trocken und heiß. Die Bauern ernten das Getreide.
+Geht das Wasser zurück, bleibt fruchtbarer **Schlamm** auf den Feldern. Deshalb wächst dort Getreide, obwohl es nicht regnet.
 
-Bild: Ein buntes Wandbild in mehreren Streifen. Oben links stehen ein Mann und eine Frau mit Opfergaben. Unten pflügen Männer mit Rindern, andere säen und hacken Erde. Oben rechts schneiden Menschen Getreide und dreschen es. Bildunterschrift: Feldarbeit am Nil: Nachbildung eines Wandbilds aus dem Grab des Nacht, 1908 bis 1910 gemalt. Das Original ist um 1400 v. Chr. entstanden. Es ist eine Quelle für die Arbeit der Bauern.
+Das Wasser sollte länger auf den Feldern bleiben. Deshalb leiteten die Bauern es in Kanäle. Das nennt man **Bewässerung**.
 
-So kam es zur Hochkultur: Die Ernten waren groß. Die Bauern hatten mehr Getreide, als sie selbst aßen. Das Getreide ließ sich lagern. Wer es verwaltete, musste planen und Listen führen. Damit beginnt die **Checkliste der Hochkultur**. Eine Hochkultur ist eine frühe Gesellschaft mit Herrscher, Verwaltung, Schrift, Religion und großen Bauwerken. Ein Merkmal ist schon abgehakt: **Fluss und Landwirtschaft**.
+Wann säten und ernteten die Bauern? Die Tabelle zeigt ihr Jahr.
+
+Das Jahr am Nil in drei Jahreszeiten:
+- Jahreszeit | Was geschieht, was tun die Bauern?
+- Nilflut (Achet) | Der Nil überflutet die Felder. Weil die Bauern dort nicht arbeiten können, arbeiten sie für den Pharao, den König.
+- Aussaat (Peret) | Das Wasser sinkt, Schlamm bleibt liegen. Deshalb säen die Bauern jetzt auf dem feuchten Boden.
+- Ernte (Schemu) | Das Getreide ist reif, das Land trocken und heiß. Die Bauern ernten.
+
+Bild: Ein buntes Wandbild in mehreren Streifen. Oben links stehen ein Mann und eine Frau mit Opfergaben. Unten pflügen Männer mit Rindern, andere säen und hacken Erde. Oben rechts schneiden Menschen Getreide und dreschen es. Bildunterschrift: Feldarbeit am Nil: ein Wandbild aus dem Grab eines Mannes namens Nacht. Das Original ist von etwa 1400 v. Chr. und deshalb eine Quelle für die Arbeit der Bauern. Du siehst eine Kopie von 1908 bis 1910.
+
+So kam es zur Hochkultur: Weil die Ernten groß waren, hatten die Bauern mehr Getreide, als sie selbst aßen. Davon konnten auch andere Menschen leben.
+
+Deshalb entstanden neue Berufe: Handwerker stellten Dinge her, Beamte verwalteten die Vorräte, Schreiber führten Listen. So wuchs ein **Staat**: Ein Herrscher und seine Beamten bestimmen für das ganze Land.
+
+Eine **Hochkultur** ist eine frühe Gesellschaft mit einem Staat. Ihre Merkmale sind: Fluss und Landwirtschaft, Arbeitsteilung, Herrscher, Verwaltung, Schrift, Religion und große Bauwerke.
+
+Diese **Checkliste der Hochkultur** prüfen wir für Ägypten. Ist ein Merkmal dort gefunden, nennen wir es „abgehakt“. Anklicken musst du nichts. Das erste ist schon abgehakt: **Fluss und Landwirtschaft**.
 
 - **Nilflut**: Das jährliche Hochwasser des Nils. Es brachte fruchtbaren Schlamm auf die Felder.
 
-- **Bewässerung**: Wasser auf die Felder leiten, zum Beispiel in Kanälen, damit dort etwas wächst.
+- **Bewässerung**: Wasser auf die Felder leiten, zum Beispiel durch Kanäle, damit dort etwas wächst.
 
-- **Hochkultur**: Eine frühe Gesellschaft mit Staat, Herrscher, Verwaltung, Schrift, Religion, Bauwerken und Arbeitsteilung.
+- **Hochkultur**: Eine frühe Gesellschaft mit einem Staat. Ihre Merkmale sind: Fluss und Landwirtschaft, Arbeitsteilung, Herrscher, Verwaltung, Schrift, Religion und große Bauwerke.
 
 ### Üben
 
@@ -85,15 +103,15 @@ So kam es zur Hochkultur: Die Ernten waren groß. Die Bauern hatten mehr Getreid
 
 ### Aufgabe nil-jahreslauf
 
-- Aufgabe: Das Feld von Sennus Vater steht unter Wasser, weil der Nil über die Ufer getreten ist. Wann kann er säen, und warum?
+- Aufgabe: Die Nilflut hat das Feld von Sennus Vater unter Wasser gesetzt. Wann kann er säen, und warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wenn das Wasser gesunken ist, denn dann liegt feuchter Schlamm auf dem Boden. – Erst nach der Flut ist der Boden zugänglich und fruchtbar.
   - ✗ Sofort, denn das viele Wasser lässt die Saat besonders schnell wachsen. – Die Saat würde im Wasser treiben und verfaulen.
-  - ✗ Erst nach der Ernte, denn auf trockenem Boden wächst die Saat am besten. – Ohne die Flut wäre der Boden trocken und hart. Die Saat braucht den Schlamm.
-  - ✗ Gar nicht, denn die Flut spült den fruchtbaren Boden jedes Jahr weg. – Die Flut bringt Schlamm und nimmt ihn nicht weg.
+  - ✗ Erst nach der Ernte, denn auf trockenem Boden wächst die Saat am besten. – So lange kann der Vater nicht warten: Bis dahin ist der Boden trocken und hart.
+  - ✓ Wenn das Wasser gesunken ist, denn dann liegt feuchter Schlamm auf dem Boden. – Erst nach der Nilflut kann man den Boden betreten, und er ist fruchtbar.
+  - ✗ Gar nicht, denn die Nilflut spült den fruchtbaren Boden jedes Jahr weg. – Die Nilflut spült den Boden nicht weg, sondern bringt neuen Schlamm.
 - Lösung: Wenn das Wasser gesunken ist, denn dann liegt feuchter Schlamm auf dem Boden.
-- Erklärung: Die Bauern richteten sich nach dem Fluss: Flut, dann Aussaat, dann Ernte.
+- Erklärung: Die Bauern richteten sich nach dem Fluss: erst die Nilflut, dann die Aussaat, dann die Ernte.
 - Link: [../?via=tutor#nil-jahreslauf](../?via=tutor#nil-jahreslauf)
 
 ### Aufgabe nil-schlamm
@@ -101,12 +119,12 @@ So kam es zur Hochkultur: Die Ernten waren groß. Die Bauern hatten mehr Getreid
 - Aufgabe: Zwei Dörfer liegen in Ägypten: eines am Nil, eines zwanzig Kilometer entfernt in der Wüste. Warum wächst nur beim Dorf am Nil Getreide?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Nur dort kommt Wasser mit fruchtbarem Schlamm auf die Felder. – Der Fluss liefert beides, Wasser und Schlamm.
   - ✗ Nur dort regnet es im Sommer genug für das Getreide. – In ganz Ägypten regnet es fast nie.
+  - ✓ Nur dort kommt Wasser mit fruchtbarem Schlamm auf die Felder. – Der Fluss liefert beides, Wasser und Schlamm.
   - ✗ Nur dort scheint die Sonne warm genug für das Getreide. – Die Sonne scheint auch in der Wüste, meist sogar heißer.
   - ✗ Nur dort haben die Menschen schon Pflüge für das Getreide. – Werkzeug allein hilft nicht, wenn Wasser und Boden fehlen.
 - Lösung: Nur dort kommt Wasser mit fruchtbarem Schlamm auf die Felder.
-- Erklärung: Ohne den Nil gäbe es keine Felder. Darum lagen die Dörfer am Fluss.
+- Erklärung: Ohne den Nil gäbe es keine Felder. Deshalb lagen die Dörfer am Fluss.
 - Link: [../?via=tutor#nil-schlamm](../?via=tutor#nil-schlamm)
 
 ### Aufgabe nil-karte
@@ -114,7 +132,7 @@ So kam es zur Hochkultur: Die Ernten waren groß. Die Bauern hatten mehr Getreid
 - Aufgabe: Ordne jeder Zahl zu, was auf dem Satellitenbild zu sehen ist.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: 1 – Mittelmeer; 2 – Nildelta; 3 – Nil; 4 – Wüste
-- Erklärung: Grün ist, wo Wasser ist. Das Delta und der schmale Streifen am Nil sind grün. Rundherum ist Wüste.
+- Erklärung: Pflanzen brauchen Wasser. Deshalb sind nur das Delta und der schmale Streifen am Nil grün. Rundherum ist Wüste.
 - Link: [../?via=tutor#nil-karte](../?via=tutor#nil-karte)
 
 ### Aufgabe nil-regen
@@ -122,12 +140,12 @@ So kam es zur Hochkultur: Die Ernten waren groß. Die Bauern hatten mehr Getreid
 - Aufgabe: Die Nilflut bleibt mehrere Jahre aus. Was folgt daraus? Wähle alle richtigen Antworten.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der fruchtbare Schlamm erreicht die Felder nicht mehr. – Ohne Flut kein neuer Schlamm.
-  - ✓ Das Getreide wird knapp und die Vorräte schrumpfen. – Darum waren Vorräte wichtig.
-  - ✗ Das Land wird grüner, weil die Wüste nun Regen bekommt. – Der Regen kommt in Ägypten nicht vom Fluss.
-  - ✗ Die Ernten werden größer, weil die Felder trocken bleiben. – Trockene Felder tragen nichts.
+  - ✗ Die Kanäle bleiben voll, weil sie das Wasser der letzten Flut speichern. – Nach mehreren Jahren ohne Nilflut sind die Kanäle leer.
+  - ✓ Der fruchtbare Schlamm erreicht die Felder nicht mehr. – Ohne Nilflut kommt kein neuer Schlamm.
+  - ✗ Die Ernten bleiben gleich, weil der alte Schlamm noch viele Jahre reicht. – Ohne Wasser wächst auch auf altem Schlamm kein Getreide.
+  - ✓ Das Getreide wird knapp und die Vorräte schrumpfen. – Wenig wächst, und die Menschen essen die Vorräte auf.
 - Lösung: Der fruchtbare Schlamm erreicht die Felder nicht mehr.; Das Getreide wird knapp und die Vorräte schrumpfen.
-- Erklärung: Die ganze Ernte hing an der Flut. Fiel sie aus, drohte Hunger.
+- Erklärung: Die ganze Ernte hing an der Nilflut. Blieb sie aus, drohte deshalb Hunger.
 - Link: [../?via=tutor#nil-regen](../?via=tutor#nil-regen)
 
 ### Aufgabe nil-folgen
@@ -135,10 +153,10 @@ So kam es zur Hochkultur: Die Ernten waren groß. Die Bauern hatten mehr Getreid
 - Aufgabe: Die Nilflut kommt jedes Jahr, aber nicht jedes Jahr gleich stark. Was taten die Menschen? Wähle alle richtigen Antworten.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie legten Vorräte für schlechte Jahre an. – Der Überschuss guter Jahre half in schlechten.
+  - ✓ Sie legten Vorräte für schlechte Jahre an. – Was in guten Jahren übrig blieb, half in schlechten.
+  - ✗ Sie zogen nach der Ernte weiter wie Jäger und Sammler. – Die Bauern waren sesshaft und blieben bei ihren Feldern.
+  - ✗ Sie legten neue Felder weit weg vom Fluss an, wo keine Flut hinkam. – Dort fehlen Wasser und Schlamm, und Getreide wächst nicht.
   - ✓ Sie bauten Kanäle, die das Wasser länger hielten. – Kanäle brachten das Wasser auf mehr Felder.
-  - ✗ Sie zogen nach der Ernte weiter wie Jäger und Sammler. – Die Bauern blieben bei ihren Feldern.
-  - ✗ Sie ließen das Wasser ungenutzt, weil der Schlamm schadet. – Der Schlamm war ja der Gewinn der Flut.
 - Lösung: Sie legten Vorräte für schlechte Jahre an.; Sie bauten Kanäle, die das Wasser länger hielten.
-- Erklärung: Weil die Flut regelmäßig, aber nicht immer gleich kam, planten die Menschen: Vorräte und Kanäle.
+- Erklärung: Die Nilflut kam regelmäßig, aber nicht immer gleich stark. Deshalb sorgten die Menschen mit Vorräten und Kanälen vor.
 - Link: [../?via=tutor#nil-folgen](../?via=tutor#nil-folgen)

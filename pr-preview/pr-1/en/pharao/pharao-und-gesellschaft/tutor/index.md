@@ -43,23 +43,37 @@ Describe the rule of the pharaoh and the layers of Egyptian society as a pyramid
 
 ### Who tells you what to do?
 
+When did the people in this chapter live? The timeline shows you.
+
 Interactive: Timeline: Egypt lies in ancient times, from about 3000 BC to 30 BC. Before it comes the New Stone Age (about 5500 BC).
 
 **Key question: Who ruled in Egypt, and who worked for whom?**
 
-**Sennu** is an invented boy who wants to become a scribe in Egypt. Today he brings the taxes of his father, a farmer, to an official. The official checks them. Sennu wonders: Who owns the grain in the end? Who tells the official what to do? At the end of the line stands one single person: the **pharaoh**.
+**Sennu** is an invented boy who wants to become a scribe in Egypt. Today he and his father, a farmer, bring their taxes to an official. The official checks them carefully, because he has orders to follow too.
+
+Sennu wonders: Who owns the grain in the end? And who tells the official what to do? At the end of the line stands one single person: the **pharaoh**.
 
 ### The society pyramid
 
-A **society** is the order in which people live together: Who has which task, and who may decide what? In Egypt this order looked like a pyramid. At the top stand a few people with a lot of power. At the bottom stand most of the people, who do the work.
+A **society** is the order in which people live together. Part of it is: Who has which task, and who may decide what? In Egypt this order looked like a pyramid.
+
+Who had a lot of power, and how many people belonged to each layer? The diagram shows you.
 
 - **Taxes**: A part of the harvest or of what you own that you give to the state.
 
-Picture: A pyramid of five layers. At the top is 1 the pharaoh, below him 2 the vizier and the high priests, then 3 officials and scribes, then 4 craftspeople and traders. At the very bottom is 5 the widest layer with the farmers. Above the tip is the arrow for a few people, below the base the arrow for most people. Caption: Egyptian society as a pyramid. The higher the layer, the more power and the fewer people. Representation (own drawing). Labels: ▲ A few people, 1 Pharaoh, 2 Vizier and high priests, 3 Officials and scribes, 4 Craftspeople and traders, 5 Farmers and workers, ▼ Most people
+Picture: A pyramid of five layers. At the top is 1 the pharaoh, below him 2 the vizier and the high priests, then 3 officials and scribes, then 4 craftspeople and traders. At the very bottom is 5 the widest layer with the farmers. Above the tip is an arrow for a few people, below the base an arrow for most people. Caption: Egyptian society as a pyramid. The higher the layer, the more power its people had and the fewer they were. Own drawing. Labels: ▲ A few people, 1 Pharaoh, 2 Vizier and high priests, 3 Officials and scribes, 4 Craftspeople and traders, 5 Farmers, ▼ Most people
 
-The **pharaoh** is the king. He counts as a son of the gods and counts as the owner of the whole land. The **vizier** is his first official. He runs the administration. **Officials** collect taxes and keep lists, and **scribes** like Sennu write everything down. The farmers form the widest layer. They hand over a part of the harvest and must also work for the pharaoh, for example on buildings.
+The **pharaoh** was the king. He counted as a son of the gods and as the owner of the whole land. This is why he demanded a part of the harvest from the farmers. With it he supplied his state and had buildings built.
 
-- **Pharaoh**: The king of Egypt. He also counted as a son of the gods.
+The pharaoh could not run the large land on his own. For this he had the **vizier**, his highest official. The vizier ran the administration. The **high priests** stood at the head of the priests, who served the gods.
+
+**Officials** collected the taxes. **Scribes**, which is what Sennu wants to become, kept lists. That way the state knew who had handed over what. In return it supplied officials and scribes with grain. **Craftspeople** made things, **traders** exchanged goods.
+
+The farmers formed the widest layer. They fed the land but decided little. It was their duty to hand over a part of the harvest. They also had to do service for a time, that is, work for the pharaoh, for example on buildings.
+
+Why did they obey? The pharaoh counted as a son of the gods. He was to provide good harvests, justice and protection from enemies.
+
+- **Pharaoh**: The king of Egypt. He counted as a son of the gods.
 
 - **Vizier**: The highest official of the pharaoh. He ran the administration.
 
@@ -75,9 +89,11 @@ The **pharaoh** is the king. He counts as a son of the gods and counts as the ow
 
 - Exercise `pyramide-sklaven` (below)
 
+**Who built the pyramids of stone?** Mostly farmers who did service for this for a time. Slaves and prisoners of war also worked in Egypt, but they were not most of the builders.
+
 **Remember: Remember**
 
-The pyramid is a simplified picture of the order of society. It says nothing about the buildings. The great pyramids were built mostly by farmers who did service for the pharaoh. Slaves and prisoners of war also worked in Egypt, but they were not the most.
+The society pyramid is a simplified picture of the order of society and not a building. The great pyramids of stone were built mostly by farmers.
 
 - Exercise `pyramide-befehl` (below)
 
@@ -85,7 +101,7 @@ The pyramid is a simplified picture of the order of society. It says nothing abo
 
 - Task: Match each number to the layer of society.
 - Answer format: match each item on the left with one on the right
-- Solution: 1 – Pharaoh; 2 – Vizier and high priests; 3 – Officials and scribes; 4 – Craftspeople and traders; 5 – Farmers and workers
+- Solution: 1 – Pharaoh; 2 – Vizier and high priests; 3 – Officials and scribes; 4 – Craftspeople and traders; 5 – Farmers
 - Explanation: At the top stands the pharaoh with the most power. The further down, the more people belong to the layer. The farmers are the widest layer.
 - Link: [../?via=tutor#pyramide-stufen](../?via=tutor#pyramide-stufen)
 
@@ -94,12 +110,12 @@ The pyramid is a simplified picture of the order of society. It says nothing abo
 - Task: A man writes lists for the vizier, gets his grain from the state and does not work fields himself. Which layer of the pyramid does he belong to?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ To the officials and scribes – Whoever writes and keeps lists works in the administration. Sennu becomes one, but a rise from farmer was rare.
-  - ✗ To the vizier and the high priests – The vizier runs the administration. The man only works for him.
+  - ✗ To the vizier and the high priests – The vizier runs the administration. The man only helps him with it.
   - ✗ To the craftspeople and traders – Craftspeople make things. He writes lists.
-  - ✗ To the farmers and workers – Farmers work fields. He does not.
+  - ✓ To the officials and scribes – Whoever writes and keeps lists works in the administration. Sennu wants this too. But it was rare for a farmer's son to rise so far.
+  - ✗ To the farmers in the fields – Farmers work fields. He does not.
 - Solution: To the officials and scribes
-- Explanation: Scribes were important, because without lists the state could not collect taxes.
+- Explanation: Scribes were important, because without lists the state would not have known who had delivered their taxes.
 - Link: [../?via=tutor#pyramide-sennu](../?via=tutor#pyramide-sennu)
 
 ### Exercise pyramide-bauern
@@ -107,11 +123,11 @@ The pyramid is a simplified picture of the order of society. It says nothing abo
 - Task: What is true about the farmers in Egypt? Choose all correct statements.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ They elected the vizier, who spoke in their name. – The pharaoh decided who became vizier. The farmers had no say.
   - ✓ They were most of the people and therefore stood at the bottom. – The pyramid is widest at the bottom.
+  - ✗ They received their land from the pharaoh as a gift and gave nothing back. – The land counted as the pharaoh's property, so they paid taxes.
   - ✓ They gave the state a part of their harvest as taxes. – Officials collected the taxes.
-  - ✓ They did service for a time on building temples and tombs. – This service for the state was compulsory.
-  - ✗ They elected the vizier, who spoke in their name. – The pharaoh appointed the vizier, the farmers had no voice.
-  - ✗ They received their land from the pharaoh as a gift and gave nothing back. – The land counted as the pharaoh's, and they paid taxes.
+  - ✓ They did service for a time on building temples and tombs. – This service for the pharaoh was compulsory.
 - Solution: They were most of the people and therefore stood at the bottom.; They gave the state a part of their harvest as taxes.; They did service for a time on building temples and tombs.
 - Explanation: The farmers fed the land and served the pharaoh. They had no power over him.
 - Link: [../?via=tutor#pyramide-bauern](../?via=tutor#pyramide-bauern)
@@ -121,12 +137,12 @@ The pyramid is a simplified picture of the order of society. It says nothing abo
 - Task: Who mostly built the great pyramids?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Farmers who did service for the pharaoh for a time – Scholars think so, also because workers' settlements have been found.
-  - ✗ Slaves who were carried off from foreign lands – There were slaves, but not as the majority at the building.
+  - ✗ Slaves who were carried off from foreign lands – There were slaves, but they were not the majority on the building sites.
   - ✗ Soldiers whom the pharaoh took prisoner in war – Prisoners of war worked too, but did not build alone.
   - ✗ Foreign master builders who were paid well for it – The building managers were Egyptians in the service of the pharaoh.
+  - ✓ Farmers who did service for the pharaoh for a time – Scholars think so, also because they have found settlements for the builders.
 - Solution: Farmers who did service for the pharaoh for a time
-- Explanation: The pyramid as a picture of society and the pyramid as a building are two different things.
+- Explanation: The pyramid as a picture of society is something different from the pyramid as a building.
 - Link: [../?via=tutor#pyramide-sklaven](../?via=tutor#pyramide-sklaven)
 
 ### Exercise pyramide-befehl

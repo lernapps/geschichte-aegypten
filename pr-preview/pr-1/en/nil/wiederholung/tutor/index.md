@@ -41,4 +41,6 @@ This page is a recap: it goes over something the child should already know, and 
 
 Can you do this already? **I can explain why the change to settled life is called the “Neolithic Revolution” and how it changed work, property and the environment.**
 
-In short: people stopped moving around as hunter-gatherers. They became **settled**, grew grain and kept animals. Whoever harvested more than they ate could store supplies. Then some people could specialise in other work. This is exactly what matters on the Nile.
+In short: people used to move around as hunter-gatherers. Then they became **settled**, which means they stayed in one place. There they grew grain and kept animals.
+
+Whoever harvested more than they ate could store supplies. So not everyone had to provide food any more: some could do other work. This is exactly what matters on the Nile.

@@ -18,11 +18,15 @@ blocks:
           de: |
             **Leitfrage: Warum war die Schrift für die Hochkultur so wichtig?**
 
-            Sennu sitzt im Schatten und übt. Er hält ein Schilfrohr und malt kleine Bilder auf ein Stück **Papyrus**. Das ist ein Beschreibstoff aus der Papyruspflanze. Schreiben lernt man in Ägypten nur mit viel Übung. Wer es kann, hat einen guten Beruf.
+            Sennu sitzt im Schatten und übt. Mit einem Schilfrohr malt er kleine Bilder auf ein Stück **Papyrus**. Darauf schreibt man, und gemacht wird er aus der Papyruspflanze.
+
+            Schreiben ist schwer. Trotzdem will Sennu es lernen, denn Schreiber ist ein guter Beruf.
           en: |
             **Key question: Why was writing so important for the advanced civilisation?**
 
-            Sennu sits in the shade and practises. He holds a reed and paints small pictures on a piece of **papyrus**. This is a writing material made from the papyrus plant. In Egypt you learn to write only with a lot of practice. Whoever can write has a good job.
+            Sennu sits in the shade and practises. With a reed he paints small pictures on a piece of **papyrus**. People write on it, and it is made from the papyrus plant.
+
+            Writing is hard. Still, Sennu wants to learn it, because being a scribe is a good job.
   - type: section
     id: erklaerung
     title:
@@ -32,13 +36,25 @@ blocks:
       - type: text
         text:
           de: |
-            Die ägyptische Schrift heißt **Hieroglyphen**. Das ist eine Bilderschrift. Ein Zeichen kann ein ganzes Wort sein, zum Beispiel ein Haus. Ein Zeichen kann auch nur einen Laut meinen. So wie in unserer Schrift ein Buchstabe. Die meisten Vokale schrieben die Ägypter nicht.
+            Die ägyptische Schrift heißt **Hieroglyphen**. Sie ist eine Bilderschrift.
 
-            Der Name eines Pharaos stand in einem ovalen Ring, der **Kartusche**. Schreiber schrieben mit Tinte und Rohr auf Papyrus. Steinmetze meißelten Hieroglyphen in Tempelwände und Gräber. Auf Papyrus schrieb man meist eine einfachere Schreibschrift mit denselben Grundzeichen.
+            Ein Zeichen kann ein ganzes Wort bedeuten, zum Beispiel „Haus“. Es kann aber auch nur für einen Laut stehen, so wie bei uns ein Buchstabe. Die meisten Vokale schrieben die Ägypter nicht.
+
+            Der Name eines Pharaos stand in einem ovalen Ring, der **Kartusche**.
+
+            Schreiber schrieben mit Tinte und Schilfrohr auf Papyrus, meist in einer einfacheren Schreibschrift mit denselben Grundzeichen. Steinmetze meißelten Hieroglyphen in die Wände von Tempeln und Gräbern.
+
+            Welches Bild steht für welchen Laut? Das zeigt die Tabelle.
           en: |
-            The Egyptian script is called **hieroglyphs**. It is a picture script. A sign can be a whole word, for example a house. A sign can also stand for only one sound, like a letter in our script. The Egyptians mostly did not write vowels.
+            The Egyptian script is called **hieroglyphs**. It is a picture script.
 
-            The name of a pharaoh stood in an oval ring, the **cartouche**. Scribes wrote with ink and a reed on papyrus. Stonemasons carved hieroglyphs into temple walls and tombs. On papyrus people mostly wrote a simpler cursive script based on the same signs.
+            A sign can mean a whole word, for example “house”. But it can also stand for only one sound, like a letter in our script. The Egyptians mostly did not write vowels.
+
+            The name of a pharaoh stood in an oval ring, the **cartouche**.
+
+            Scribes wrote with ink and a reed on papyrus, mostly in a simpler cursive script based on the same signs. Stonemasons carved hieroglyphs into the walls of temples and tombs.
+
+            Which picture stands for which sound? The table shows it.
       - type: table
         caption: { de: "Zeichen für Laute und ihre Bilder", en: "Signs for sounds and their pictures" }
         header:
@@ -59,14 +75,18 @@ blocks:
       - type: text
         text:
           de: |
-            **Schreibe deinen Namen:** Suche für jeden Laut deines Namens das Bild in der Tabelle. Den Geier nimmst du für ein A. Die anderen Vokale lässt du weg. Der Name Dan mit den Lauten D, A und N wäre dann: Hand, Geier, Wasserlinie.
+            **Schreibe deinen Namen:** Suche für jeden Laut deines Namens das Bild in der Tabelle. Für ein A nimmst du den Geier. Die anderen Vokale lässt du weg.
+
+            Der Name Dan hat die Laute D, A und N. Du schreibst also Hand, Geier, Wasserlinie.
           en: |
-            **Write your name:** For each sound of your name, find the picture in the table. Use the vulture for an A. Leave out the other vowels. The name Dan, with the sounds D, A and N, would be: hand, vulture, water ripple.
+            **Write your name:** For each sound of your name, find the picture in the table. Use the vulture for an A. Leave out the other vowels.
+
+            The name Dan has the sounds D, A and N. So you write hand, vulture, water ripple.
       - type: definition
         term: { de: "Hieroglyphen", en: "Hieroglyphs" }
         explanation:
-          de: Die Bilderschrift der alten Ägypter. Zeichen stehen für Wörter oder für Laute.
-          en: The picture script of the ancient Egyptians. Signs stand for words or for sounds.
+          de: Die Bilderschrift der alten Ägypter. Ihre Zeichen stehen für Wörter oder für Laute.
+          en: The picture script of the ancient Egyptians. Its signs stand for words or for sounds.
       - type: definition
         term: { de: "Papyrus", en: "Papyrus" }
         explanation:
@@ -83,18 +103,22 @@ blocks:
           de: "Ein dunkler Stein mit drei Streifen Schrift. Oben sind Bildzeichen, darunter eine geschwungene Schrift, ganz unten griechische Buchstaben."
           en: "A dark stone with three bands of writing. At the top are picture signs, below them a flowing script, at the bottom Greek letters."
         caption:
-          de: "Der Stein von Rosette ist eine Quelle: ein Überrest aus der Zeit der Ägypter. Er trägt denselben Text in drei Schriften."
-          en: "The Rosetta Stone is a source: something left over from the time of the Egyptians. It carries the same text in three scripts."
+          de: "Der Stein von Rosette ist eine Quelle: ein Überrest aus der Zeit der Pharaonen. Er trägt denselben Text in drei Schriften. Was wissen wir über ihn? Darauf antwortet das Quellenkärtchen."
+          en: "The Rosetta Stone is a source: remains from the time of the pharaohs. It carries the same text in three scripts. What do we know about it? The source card answers this."
         source: "https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG"
         author: Hans Hillewaert (Bild verkleinert)
         licence: CC-BY-SA-4.0
       - type: definition
         term: { de: "Quelle", en: "Source" }
         explanation:
-          de: Etwas aus der Zeit, über die man etwas wissen will. Ein Überrest ist ein Gegenstand oder Text aus jener Zeit. Eine Tradition ist eine Erzählung darüber, die später aufgeschrieben wurde.
-          en: Something from the time you want to know about. A remain is an object or text from that time. A tradition is a story about it that was written down later.
+          de: "Etwas, das aus der Zeit stammt, über die man etwas wissen will. Ein Überrest ist einfach übrig geblieben. Eine Tradition wurde erzählt, um an etwas zu erinnern. Eine Darstellung dagegen entsteht später und erklärt diese Zeit."
+          en: "Something that comes from the time you want to know about. Remains have simply been left over. A tradition was told so that people remember something. An account, by contrast, is made later and explains that time."
       - type: table
-        caption: { de: "Quellenkärtchen zum Stein von Rosette", en: "Source card for the Rosetta Stone" }
+        caption:
+          {
+            de: "Quellenkärtchen: Was wissen wir über den Stein von Rosette?",
+            en: "Source card: what do we know about the Rosetta Stone?",
+          }
         rowHeaders: true
         rows:
           - [
@@ -110,23 +134,31 @@ blocks:
           - [
               { de: "Warum?", en: "Why?" },
               {
-                de: "Der Text lobt den König und regelt Pflichten der Tempel.",
-                en: "The text praises the king and settles duties of the temples.",
+                de: "Die Priester wollten den König ehren. Damals sprachen die Könige Griechisch, und verschiedene Gruppen sollten den Text lesen können.",
+                en: "The priests wanted to honour the king. The kings of that time spoke Greek, and different groups were meant to be able to read the text.",
               },
             ]
-          - [{ de: "Überrest oder Tradition?", en: "Remain or tradition?" }, { de: "Überrest", en: "Remain" }]
+          - [{ de: "Überrest oder Tradition?", en: "Remains or tradition?" }, { de: "Überrest", en: "Remains" }]
       - type: text
         text:
           de: |
-            Die Schrift brauchte der Staat. Beamte hielten Abgaben, Vorräte und Gesetze fest. Briefe reisten durchs Land. Wissen blieb erhalten, auch wenn die Menschen starben. Ohne Schrift hätte der Staat nicht über so ein großes Land herrschen können. Damit ist das Merkmal **Schrift** abgehakt.
+            Der Stein half nach 1799, die Hieroglyphen wieder zu lesen. Denn er trägt denselben Text auch auf Griechisch, und Griechisch konnten die Forscher lesen. Trotzdem gelang es erst 1822, mehr als 20 Jahre später, dem Franzosen Jean-François Champollion.
           en: |
-            The state needed writing. Officials recorded taxes, supplies and laws. Letters travelled through the land. Knowledge was kept even when people died. Without writing the state could not have ruled such a large land. With this the feature **writing** is ticked off.
+            After 1799 the stone helped people to read hieroglyphs again. It carries the same text in Greek too, and scholars could read Greek. Still, it was not until 1822, more than 20 years later, that the Frenchman Jean-François Champollion managed it.
       - type: text
         text:
           de: |
-            Weil der Stein denselben Text auf Griechisch trägt, konnte man die Hieroglyphen nach 1799 wieder lesen. Das gelang erst 1822, mehr als 20 Jahre später, dem Franzosen Jean-François Champollion.
+            Warum brauchte der Staat die Schrift? Er war sehr groß, und niemand konnte alles im Kopf behalten. Deshalb hielten Beamte Abgaben, Vorräte und Gesetze schriftlich fest. Briefe brachten Nachrichten durchs Land.
+
+            Aufgeschriebenes Wissen blieb erhalten, auch wenn die Menschen starben. Ohne Schrift hätte der Staat nicht über so ein großes Land herrschen können.
+
+            Damit ist das Merkmal **Schrift** abgehakt.
           en: |
-            Because the stone carries the same text in Greek, people could read hieroglyphs again after 1799. The Frenchman Jean-François Champollion managed this only in 1822, more than 20 years later.
+            Why did the state need writing? It was very large, and nobody could keep everything in their head. So officials put taxes, supplies and laws down in writing. Letters carried news through the land.
+
+            Written knowledge was kept even when people died. Without writing the state could not have ruled such a large land.
+
+            With this the feature **writing** is ticked off.
   - type: section
     id: uebung
     title:
@@ -150,8 +182,8 @@ blocks:
             }
           - { left: { de: "Mar", en: "Mar" }, right: { de: "Eule, Geier, Mund", en: "Owl, vulture, mouth" } }
         explanation:
-          de: Jeder Laut hat sein Bild. So konnte man Namen und Wörter Laut für Laut schreiben.
-          en: Every sound has its picture. This is how names and words could be written sound by sound.
+          de: Jeder Laut hat sein Bild. Deshalb konnte man Namen und Wörter Laut für Laut schreiben.
+          en: Every sound has its picture. That is why names and words could be written sound by sound.
       - type: single-choice
         id: hiero-warum
         text:
@@ -159,12 +191,19 @@ blocks:
           en: "An official says: “Without writing the pharaoh could not rule the land.” Why is that true?"
         options:
           - text:
+              de: Nur mit Schrift kann man Götter anbeten und Tempel bauen.
+              en: Only with writing can you worship gods and build temples.
+            correct: false
+            info:
+              de: Man kann auch ohne Schrift an Götter glauben und bauen.
+              en: People can believe in gods and build without writing too.
+          - text:
               de: Befehle und Abgaben lassen sich aufschreiben und bis ins letzte Dorf weitergeben.
               en: Orders and taxes can be written down and passed on to the last village.
             correct: true
             info:
-              de: Schrift trägt Befehle und Listen über weite Strecken.
-              en: Writing carries orders and lists over long distances.
+              de: Geschriebene Befehle und Listen kann man über weite Strecken schicken.
+              en: Written orders and lists can be sent over long distances.
           - text:
               de: Die Bauern lernen durch die Schrift, wie sie ihr Getreide besser anbauen.
               en: Through writing the farmers learn how to grow their grain better.
@@ -173,35 +212,21 @@ blocks:
               de: Die meisten Bauern konnten gar nicht lesen.
               en: Most farmers could not read at all.
           - text:
-              de: Nur mit Schrift kann man Götter anbeten und Tempel bauen.
-              en: Only with writing can you worship gods and build temples.
-            correct: false
-            info:
-              de: Glaube und Bauwerke gab es auch ohne Schrift.
-              en: Belief and buildings existed without writing too.
-          - text:
               de: Mit Schrift kann der Pharao jedes Dorf selbst besuchen.
               en: With writing the pharaoh can visit every village himself.
             correct: false
             info:
-              de: Schrift ersetzt keine Reise, sie ersetzt das Merken.
-              en: Writing does not replace a journey, it replaces remembering.
+              de: Schrift bringt den Pharao nicht in die Dörfer, nur seine Befehle.
+              en: Writing does not take the pharaoh to the villages, only his orders.
         explanation:
-          de: Ein großes Land braucht Listen und Befehle, die man weitergeben und aufbewahren kann.
-          en: A large land needs lists and orders that can be passed on and kept.
+          de: In einem großen Land muss man Listen und Befehle weitergeben und aufbewahren. Das leistet die Schrift.
+          en: In a large land, lists and orders have to be passed on and kept. Writing makes this possible.
       - type: single-choice
         id: hiero-bilder
         text:
           de: "Auf einem Stein stehen drei Zeichen: Eule, Geier, Mund. Was kann das bedeuten?"
           en: "Three signs stand on a stone: owl, vulture, mouth. What can that mean?"
         options:
-          - text:
-              de: Ein Name, der mit den Lauten M, A und R gelesen wird.
-              en: A name read with the sounds M, A and R.
-            correct: true
-            info:
-              de: Viele Zeichen stehen für Laute, nicht für das Bild.
-              en: Many signs stand for sounds, not for the picture.
           - text:
               de: "Drei Wörter: Eule, Geier und Mund, in dieser Reihe."
               en: "Three words: owl, vulture and mouth, in this order."
@@ -210,12 +235,19 @@ blocks:
               de: Nur manche Zeichen meinen das Ding, das sie zeigen.
               en: Only some signs mean the thing they show.
           - text:
-              de: Ein Spruch über drei Tiere, die in der Nacht jagen.
-              en: A saying about three animals that hunt at night.
+              de: "Ein Name, der mit den Lauten E, G und M gelesen wird."
+              en: "A name read with the sounds O, V and M."
             correct: false
             info:
-              de: Ein Mund ist kein Tier, und die Zeichen sind Laute.
-              en: A mouth is no animal, and the signs are sounds.
+              de: "Der Laut ist nicht immer der erste Buchstabe des deutschen Bildnamens."
+              en: "The sound is not the first letter of the English name of the picture."
+          - text:
+              de: Ein Name, der mit den Lauten M, A und R gelesen wird.
+              en: A name read with the sounds M, A and R.
+            correct: true
+            info:
+              de: Viele Zeichen meinen nicht das abgebildete Ding, sondern einen Laut.
+              en: Many signs do not mean the thing shown but a sound.
           - text:
               de: Ein Muster ohne Bedeutung, nur als Schmuck für die Wand.
               en: A pattern without meaning, only as decoration for the wall.
@@ -224,8 +256,8 @@ blocks:
               de: Hieroglyphen waren Schrift, nicht nur Schmuck.
               en: Hieroglyphs were writing, not just decoration.
         explanation:
-          de: Hieroglyphen sind Bilder, die oft für Laute stehen. Man liest sie, man sieht sie nicht nur an.
-          en: Hieroglyphs are pictures that often stand for sounds. You read them, you do not just look at them.
+          de: Hieroglyphen sehen wie Bilder aus, stehen aber oft für Laute. Deshalb muss man sie lesen, nicht nur ansehen.
+          en: Hieroglyphs look like pictures but often stand for sounds. So you have to read them, not just look at them.
       - type: multiple-choice
         id: hiero-quelle
         text:
@@ -233,33 +265,33 @@ blocks:
           en: Which of these things are sources for life in Egypt? Choose all correct answers.
         options:
           - text:
+              de: "Ein Bericht einer Forscherin von heute, die viele Gräber untersucht hat."
+              en: "A report by a researcher of today who has studied many tombs."
+            correct: false
+            info:
+              de: "Sie weiß viel, schreibt aber viel später. Das ist eine Darstellung."
+              en: "The researcher knows a lot but writes much later. This is an account."
+          - text:
               de: Ein Brief eines Beamten auf Papyrus, geschrieben zur Zeit der Pharaonen.
               en: A letter of an official on papyrus, written in the time of the pharaohs.
             correct: true
             info:
-              de: Er stammt aus der Zeit selbst.
-              en: It comes from the time itself.
+              de: Er stammt aus der Zeit der Pharaonen selbst.
+              en: It comes from the time of the pharaohs itself.
           - text:
               de: Ein Stein mit einem Beschluss der Priester, in Ägypten gemeißelt.
               en: A stone with a decree of the priests, carved in Egypt.
             correct: true
             info:
-              de: Auch er ist ein Überrest aus der Zeit.
-              en: It too is a remain from the time.
+              de: Auch er ist ein Überrest aus der Zeit der Pharaonen.
+              en: These too are remains from the time of the pharaohs.
           - text:
-              de: Ein Schulbuchtext über Ägypten, geschrieben im Jahr 2026.
-              en: A school-book text about Egypt, written in the year 2026.
+              de: "Eine neue Zeichnung, die genau zeigt, wie eine Pyramide gebaut wurde."
+              en: "A new drawing that shows exactly how a pyramid was built."
             correct: false
             info:
-              de: Er erzählt später über die Zeit. Er ist eine Darstellung.
-              en: It tells about the time later. It is an account.
-          - text:
-              de: Ein Film über die Pharaonen, gedreht vor wenigen Jahren.
-              en: A film about the pharaohs, made a few years ago.
-            correct: false
-            info:
-              de: Auch ein Film ist eine spätere Darstellung.
-              en: A film too is a later account.
+              de: "Sie ist erst heute entstanden. Auch sie ist eine Darstellung."
+              en: "It was made only today. It too is an account."
         explanation:
           de: Eine Quelle stammt aus der Zeit, über die man etwas wissen will. Eine Darstellung entsteht später.
           en: A source comes from the time you want to know about. An account is made later.
@@ -270,10 +302,10 @@ blocks:
           en: How did hieroglyphs become readable again? Put the steps in the right order, the first step first.
         items:
           - {
-              de: "Priester lassen einen Text in drei Schriften in Stein meißeln.",
-              en: "Priests have a text carved in stone in three scripts.",
+              de: "Priester lassen einen Beschluss in drei Schriften in Stein meißeln.",
+              en: "Priests have a decree carved in stone in three scripts.",
             }
-          - { de: "Soldaten finden den Stein bei Rosette.", en: "Soldiers find the stone near Rosetta." }
+          - { de: "Der Stein wird bei Rosette gefunden.", en: "The stone is found near Rosetta." }
           - {
               de: "Forscher vergleichen den griechischen Text mit den Hieroglyphen.",
               en: "Scholars compare the Greek text with the hieroglyphs.",

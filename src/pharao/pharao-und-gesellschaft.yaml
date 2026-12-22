@@ -13,6 +13,10 @@ blocks:
       de: Wer sagt dir, was du tun sollst?
       en: Who tells you what to do?
     blocks:
+      - type: text
+        text:
+          de: "Wann lebten die Menschen, um die es hier geht? Das zeigt dir der Zeitstrahl."
+          en: "When did the people in this chapter live? The timeline shows you."
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -36,6 +40,7 @@ blocks:
             vChr: { de: "v. Chr.", en: "BC" }
             ereignisse: { de: "Eingetragen:", en: "Marked:" }
             davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+            ausschnitt: { de: "Ausschnitt", en: "Close-up" }
         nojs:
           de: "Zeitstrahl: Ägypten liegt in der Antike, von etwa 3000 v. Chr. bis 30 v. Chr. Davor liegt die Jungsteinzeit (um 5500 v. Chr.)."
           en: "Timeline: Egypt lies in ancient times, from about 3000 BC to 30 BC. Before it comes the New Stone Age (about 5500 BC)."
@@ -44,11 +49,15 @@ blocks:
           de: |
             **Leitfrage: Wer herrschte in Ägypten, und wer arbeitete für wen?**
 
-            **Sennu** ist ein erfundener Junge, der in Ägypten Schreiber werden will. Heute bringt er seinem Vater, einem Bauern, die Abgaben auf. Ein Beamter prüft sie. Sennu fragt sich: Wem gehört das Getreide am Ende? Wer sagt dem Beamten, was er tun soll? Am Ende des Wegs steht ein einziger Mensch: der **Pharao**.
+            **Sennu** ist ein erfundener Junge, der in Ägypten Schreiber werden will. Heute bringt er mit seinem Vater, einem Bauern, die Abgaben zu einem Beamten. Der Beamte prüft sie genau, denn auch er hat Befehle zu befolgen.
+
+            Sennu fragt sich: Wem gehört das Getreide am Ende? Und wer sagt dem Beamten, was er tun soll? Am Ende des Wegs steht ein einziger Mensch: der **Pharao**.
           en: |
             **Key question: Who ruled in Egypt, and who worked for whom?**
 
-            **Sennu** is an invented boy who wants to become a scribe in Egypt. Today he brings the taxes of his father, a farmer, to an official. The official checks them. Sennu wonders: Who owns the grain in the end? Who tells the official what to do? At the end of the line stands one single person: the **pharaoh**.
+            **Sennu** is an invented boy who wants to become a scribe in Egypt. Today he and his father, a farmer, bring their taxes to an official. The official checks them carefully, because he has orders to follow too.
+
+            Sennu wonders: Who owns the grain in the end? And who tells the official what to do? At the end of the line stands one single person: the **pharaoh**.
   - type: section
     id: erklaerung
     title:
@@ -58,9 +67,13 @@ blocks:
       - type: text
         text:
           de: |
-            Eine **Gesellschaft** ist die Ordnung, in der Menschen zusammenleben: Wer hat welche Aufgabe, und wer darf was bestimmen? In Ägypten sah diese Ordnung aus wie eine Pyramide. Oben stehen wenige Menschen mit viel Macht, unten die meisten Menschen, die arbeiten.
+            Eine **Gesellschaft** ist die Ordnung, in der Menschen zusammenleben. Zu ihr gehört: Wer hat welche Aufgabe, und wer darf was bestimmen? In Ägypten sah diese Ordnung aus wie eine Pyramide.
+
+            Wer hatte viel Macht, und wie viele Menschen gehörten zu jeder Stufe? Das zeigt dir das Schaubild.
           en: |
-            A **society** is the order in which people live together: Who has which task, and who may decide what? In Egypt this order looked like a pyramid. At the top stand a few people with a lot of power. At the bottom stand most of the people, who do the work.
+            A **society** is the order in which people live together. Part of it is: Who has which task, and who may decide what? In Egypt this order looked like a pyramid.
+
+            Who had a lot of power, and how many people belonged to each layer? The diagram shows you.
       - type: definition
         term: { de: "Abgaben", en: "Taxes" }
         explanation:
@@ -69,11 +82,11 @@ blocks:
       - type: labelled-figure
         image: images/gesellschaftspyramide-5.svg
         alt:
-          de: "Eine Pyramide aus fünf Stufen. Oben steht 1 der Pharao, darunter 2 der Wesir und die Oberpriester, dann 3 Beamte und Schreiber, dann 4 Handwerker und Händler. Ganz unten steht 5 die breiteste Stufe mit den Bauern. Über der Spitze steht der Pfeil für wenige Menschen, unter der Basis der Pfeil für die meisten Menschen."
-          en: "A pyramid of five layers. At the top is 1 the pharaoh, below him 2 the vizier and the high priests, then 3 officials and scribes, then 4 craftspeople and traders. At the very bottom is 5 the widest layer with the farmers. Above the tip is the arrow for a few people, below the base the arrow for most people."
+          de: "Eine Pyramide aus fünf Stufen. Oben steht 1 der Pharao, darunter 2 der Wesir und die Oberpriester, dann 3 Beamte und Schreiber, dann 4 Handwerker und Händler. Ganz unten steht 5 die breiteste Stufe mit den Bauern. Über der Spitze steht ein Pfeil für wenige Menschen, unter der Basis ein Pfeil für die meisten Menschen."
+          en: "A pyramid of five layers. At the top is 1 the pharaoh, below him 2 the vizier and the high priests, then 3 officials and scribes, then 4 craftspeople and traders. At the very bottom is 5 the widest layer with the farmers. Above the tip is an arrow for a few people, below the base an arrow for most people."
         caption:
-          de: "Die Gesellschaft Ägyptens als Pyramide. Je höher die Stufe, desto mehr Macht und desto weniger Menschen. Darstellung (eigene Zeichnung)."
-          en: "Egyptian society as a pyramid. The higher the layer, the more power and the fewer people. Representation (own drawing)."
+          de: "Die Gesellschaft Ägyptens als Pyramide. Je höher die Stufe, desto mehr Macht hatten ihre Menschen und desto weniger waren es. Eigene Zeichnung."
+          en: "Egyptian society as a pyramid. The higher the layer, the more power its people had and the fewer they were. Own drawing."
         source: { de: "eigene Zeichnung", en: "own drawing" }
         licence: CC-BY-4.0
         labels:
@@ -82,19 +95,35 @@ blocks:
           - { marker: "2", x: 50, y: 33.8, text: { de: "Wesir und Oberpriester", en: "Vizier and high priests" } }
           - { marker: "3", x: 50, y: 50.8, text: { de: "Beamte und Schreiber", en: "Officials and scribes" } }
           - { marker: "4", x: 50, y: 67.8, text: { de: "Handwerker und Händler", en: "Craftspeople and traders" } }
-          - { marker: "5", x: 50, y: 84.8, text: { de: "Bauern und Arbeiter", en: "Farmers and workers" } }
+          - { marker: "5", x: 50, y: 84.8, text: { de: "Bauern", en: "Farmers" } }
           - { marker: "▼", x: 50, y: 97, text: { de: "Die meisten Menschen", en: "Most people" } }
       - type: text
         text:
           de: |
-            Der **Pharao** ist der König. Er gilt als Sohn der Götter und gilt als Besitzer des ganzen Landes. Der **Wesir** ist sein erster Beamter. Er leitet die Verwaltung. **Beamte** sammeln Abgaben und führen Listen, **Schreiber** wie Sennu schreiben alles auf. Die Bauern bilden die breiteste Stufe. Sie liefern einen Teil der Ernte ab und müssen auch für den Pharao arbeiten, zum Beispiel an Bauwerken.
+            Der **Pharao** war der König. Er galt als Sohn der Götter und als Besitzer des ganzen Landes. Deshalb forderte er von den Bauern einen Teil der Ernte. Damit versorgte er seinen Staat und ließ bauen.
+
+            Allein konnte der Pharao das große Land nicht lenken. Dafür hatte er den **Wesir**, seinen höchsten Beamten. Der Wesir leitete die Verwaltung. Die **Oberpriester** standen an der Spitze der Priester, die den Göttern dienten.
+
+            **Beamte** sammelten die Abgaben ein. **Schreiber**, wie Sennu einer werden will, führten Listen. So wusste der Staat, wer was abgegeben hatte. Dafür versorgte er Beamte und Schreiber mit Getreide. **Handwerker** stellten Dinge her, **Händler** tauschten Waren.
+
+            Die Bauern bildeten die breiteste Stufe. Sie ernährten das Land, bestimmten aber wenig. Es war ihre Pflicht, einen Teil der Ernte abzuliefern. Außerdem mussten sie zeitweise Dienst leisten, also für den Pharao arbeiten, zum Beispiel an Bauwerken.
+
+            Warum gehorchten sie? Der Pharao galt als Sohn der Götter. Er sollte für gute Ernten, Gerechtigkeit und Schutz vor Feinden sorgen.
           en: |
-            The **pharaoh** is the king. He counts as a son of the gods and counts as the owner of the whole land. The **vizier** is his first official. He runs the administration. **Officials** collect taxes and keep lists, and **scribes** like Sennu write everything down. The farmers form the widest layer. They hand over a part of the harvest and must also work for the pharaoh, for example on buildings.
+            The **pharaoh** was the king. He counted as a son of the gods and as the owner of the whole land. This is why he demanded a part of the harvest from the farmers. With it he supplied his state and had buildings built.
+
+            The pharaoh could not run the large land on his own. For this he had the **vizier**, his highest official. The vizier ran the administration. The **high priests** stood at the head of the priests, who served the gods.
+
+            **Officials** collected the taxes. **Scribes**, which is what Sennu wants to become, kept lists. That way the state knew who had handed over what. In return it supplied officials and scribes with grain. **Craftspeople** made things, **traders** exchanged goods.
+
+            The farmers formed the widest layer. They fed the land but decided little. It was their duty to hand over a part of the harvest. They also had to do service for a time, that is, work for the pharaoh, for example on buildings.
+
+            Why did they obey? The pharaoh counted as a son of the gods. He was to provide good harvests, justice and protection from enemies.
       - type: definition
         term: { de: "Pharao", en: "Pharaoh" }
         explanation:
-          de: Der König von Ägypten. Er galt auch als Sohn der Götter.
-          en: The king of Egypt. He also counted as a son of the gods.
+          de: Der König von Ägypten. Er galt als Sohn der Götter.
+          en: The king of Egypt. He counted as a son of the gods.
       - type: definition
         term: { de: "Wesir", en: "Vizier" }
         explanation:
@@ -122,8 +151,8 @@ blocks:
             image: images/gesellschaftspyramide-5.svg
             legend: false
             alt:
-              de: "Eine Pyramide aus fünf Stufen mit den Zahlen 1 bis 5 von oben nach unten. 1 ist der Pharao, 2 der Wesir und die Oberpriester, 3 Beamte und Schreiber, 4 Handwerker und Händler, 5 Bauern und Arbeiter."
-              en: "A pyramid of five layers with the numbers 1 to 5 from top to bottom. 1 is the pharaoh, 2 the vizier and the high priests, 3 officials and scribes, 4 craftspeople and traders, 5 farmers and workers."
+              de: "Eine Pyramide aus fünf Stufen mit den Zahlen 1 bis 5 von oben nach unten. 1 ist der Pharao, 2 der Wesir und die Oberpriester, 3 Beamte und Schreiber, 4 Handwerker und Händler, 5 die Bauern."
+              en: "A pyramid of five layers with the numbers 1 to 5 from top to bottom. 1 is the pharaoh, 2 the vizier and the high priests, 3 officials and scribes, 4 craftspeople and traders, 5 the farmers."
             caption:
               de: "Die Stufen der Pyramide sind von oben nach unten nummeriert."
               en: "The layers of the pyramid are numbered from top to bottom."
@@ -134,7 +163,7 @@ blocks:
               - { marker: "2", x: 50, y: 33.8, text: { de: "Wesir und Oberpriester", en: "Vizier and high priests" } }
               - { marker: "3", x: 50, y: 50.8, text: { de: "Beamte und Schreiber", en: "Officials and scribes" } }
               - { marker: "4", x: 50, y: 67.8, text: { de: "Handwerker und Händler", en: "Craftspeople and traders" } }
-              - { marker: "5", x: 50, y: 84.8, text: { de: "Bauern und Arbeiter", en: "Farmers and workers" } }
+              - { marker: "5", x: 50, y: 84.8, text: { de: "Bauern", en: "Farmers" } }
         explanation:
           de: Oben steht der Pharao mit der meisten Macht. Je weiter unten, desto mehr Menschen gehören zur Stufe. Die Bauern sind die breiteste Stufe.
           en: At the top stands the pharaoh with the most power. The further down, the more people belong to the layer. The farmers are the widest layer.
@@ -145,19 +174,12 @@ blocks:
           en: A man writes lists for the vizier, gets his grain from the state and does not work fields himself. Which layer of the pyramid does he belong to?
         options:
           - text:
-              de: Zu den Beamten und Schreibern
-              en: To the officials and scribes
-            correct: true
-            info:
-              de: Wer schreibt und Listen führt, arbeitet in der Verwaltung. Sennu wird so einer, aber ein Aufstieg vom Bauern war selten.
-              en: Whoever writes and keeps lists works in the administration. Sennu becomes one, but a rise from farmer was rare.
-          - text:
               de: Zu Wesir und Oberpriestern
               en: To the vizier and the high priests
             correct: false
             info:
-              de: Der Wesir leitet die Verwaltung. Der Mann arbeitet ihm nur zu.
-              en: The vizier runs the administration. The man only works for him.
+              de: Der Wesir leitet die Verwaltung. Der Mann hilft ihm nur dabei.
+              en: The vizier runs the administration. The man only helps him with it.
           - text:
               de: Zu den Handwerkern und Händlern
               en: To the craftspeople and traders
@@ -166,15 +188,22 @@ blocks:
               de: Handwerker stellen Dinge her. Er schreibt Listen.
               en: Craftspeople make things. He writes lists.
           - text:
-              de: Zu den Bauern und Arbeitern
-              en: To the farmers and workers
+              de: Zu den Beamten und Schreibern
+              en: To the officials and scribes
+            correct: true
+            info:
+              de: Wer schreibt und Listen führt, arbeitet in der Verwaltung. Das will auch Sennu. Dass ein Bauernsohn so weit aufstieg, war aber selten.
+              en: Whoever writes and keeps lists works in the administration. Sennu wants this too. But it was rare for a farmer's son to rise so far.
+          - text:
+              de: Zu den Bauern auf den Feldern
+              en: To the farmers in the fields
             correct: false
             info:
               de: Bauern bestellen Felder. Er tut das nicht.
               en: Farmers work fields. He does not.
         explanation:
-          de: Schreiber waren wichtig, denn ohne Listen konnte der Staat keine Abgaben einsammeln.
-          en: Scribes were important, because without lists the state could not collect taxes.
+          de: Schreiber waren wichtig, denn ohne Listen hätte der Staat nicht gewusst, wer seine Abgaben geliefert hat.
+          en: Scribes were important, because without lists the state would not have known who had delivered their taxes.
       - type: multiple-choice
         id: pyramide-bauern
         text:
@@ -182,12 +211,26 @@ blocks:
           en: What is true about the farmers in Egypt? Choose all correct statements.
         options:
           - text:
-              de: Sie waren die meisten Menschen und standen darum unten.
+              de: Sie wählten den Wesir, der in ihrem Namen sprach.
+              en: They elected the vizier, who spoke in their name.
+            correct: false
+            info:
+              de: Der Pharao bestimmte, wer Wesir wurde. Die Bauern durften nicht mitreden.
+              en: The pharaoh decided who became vizier. The farmers had no say.
+          - text:
+              de: Sie waren die meisten Menschen und standen deshalb unten.
               en: They were most of the people and therefore stood at the bottom.
             correct: true
             info:
               de: Die Pyramide ist unten am breitesten.
               en: The pyramid is widest at the bottom.
+          - text:
+              de: Sie bekamen ihr Land vom Pharao geschenkt und gaben nichts ab.
+              en: They received their land from the pharaoh as a gift and gave nothing back.
+            correct: false
+            info:
+              de: Das Land galt als Besitz des Pharaos, deshalb gaben sie Abgaben.
+              en: The land counted as the pharaoh's property, so they paid taxes.
           - text:
               de: Sie gaben dem Staat einen Teil ihrer Ernte als Abgaben.
               en: They gave the state a part of their harvest as taxes.
@@ -200,22 +243,8 @@ blocks:
               en: They did service for a time on building temples and tombs.
             correct: true
             info:
-              de: Dieser Dienst für den Staat war Pflicht.
-              en: This service for the state was compulsory.
-          - text:
-              de: Sie wählten den Wesir, der in ihrem Namen sprach.
-              en: They elected the vizier, who spoke in their name.
-            correct: false
-            info:
-              de: Der Pharao ernannte den Wesir, die Bauern hatten keine Stimme.
-              en: The pharaoh appointed the vizier, the farmers had no voice.
-          - text:
-              de: Sie bekamen ihr Land vom Pharao geschenkt und gaben nichts ab.
-              en: They received their land from the pharaoh as a gift and gave nothing back.
-            correct: false
-            info:
-              de: Das Land galt als das des Pharaos, und sie gaben Abgaben.
-              en: The land counted as the pharaoh's, and they paid taxes.
+              de: Dieser Dienst für den Pharao war Pflicht.
+              en: This service for the pharaoh was compulsory.
         explanation:
           de: Die Bauern ernährten das Land und dienten dem Pharao. Macht über ihn hatten sie nicht.
           en: The farmers fed the land and served the pharaoh. They had no power over him.
@@ -226,19 +255,12 @@ blocks:
           en: Who mostly built the great pyramids?
         options:
           - text:
-              de: Bauern, die zeitweise Dienst für den Pharao leisteten
-              en: Farmers who did service for the pharaoh for a time
-            correct: true
-            info:
-              de: Forscher nehmen das an, auch weil man Arbeitersiedlungen fand.
-              en: Scholars think so, also because workers' settlements have been found.
-          - text:
               de: Sklaven, die aus fremden Ländern verschleppt wurden
               en: Slaves who were carried off from foreign lands
             correct: false
             info:
-              de: Es gab Sklaven, aber nicht als Mehrheit am Bau.
-              en: There were slaves, but not as the majority at the building.
+              de: Es gab Sklaven, aber auf den Baustellen waren sie nicht die Mehrheit.
+              en: There were slaves, but they were not the majority on the building sites.
           - text:
               de: Soldaten, die der Pharao im Krieg gefangen nahm
               en: Soldiers whom the pharaoh took prisoner in war
@@ -253,16 +275,27 @@ blocks:
             info:
               de: Die Bauleiter waren Ägypter im Dienst des Pharaos.
               en: The building managers were Egyptians in the service of the pharaoh.
+          - text:
+              de: Bauern, die zeitweise Dienst für den Pharao leisteten
+              en: Farmers who did service for the pharaoh for a time
+            correct: true
+            info:
+              de: Forscher nehmen das an, auch weil sie Siedlungen für die Bauleute gefunden haben.
+              en: Scholars think so, also because they have found settlements for the builders.
         explanation:
-          de: Die Pyramide als Bild der Gesellschaft und die Pyramide als Bauwerk sind zwei verschiedene Dinge.
-          en: The pyramid as a picture of society and the pyramid as a building are two different things.
+          de: Die Pyramide als Bild für die Gesellschaft ist etwas anderes als die Pyramide als Bauwerk.
+          en: The pyramid as a picture of society is something different from the pyramid as a building.
+      - type: text
+        text:
+          de: "**Wer baute die Pyramiden aus Stein?** Vor allem Bauern, die dafür zeitweise Dienst leisteten. Sklaven und Kriegsgefangene arbeiteten auch in Ägypten, aber sie waren nicht die meisten Bauleute."
+          en: "**Who built the pyramids of stone?** Mostly farmers who did service for this for a time. Slaves and prisoners of war also worked in Egypt, but they were not most of the builders."
       - type: note
         title: { de: "Merke", en: "Remember" }
         blocks:
           - type: text
             text:
-              de: Die Pyramide ist ein vereinfachtes Bild für die Ordnung der Gesellschaft. Sie sagt nichts über die Bauwerke. Die großen Pyramiden bauten vor allem Bauern, die dafür Dienst leisteten. Sklaven und Kriegsgefangene arbeiteten auch in Ägypten, aber es waren nicht die meisten.
-              en: The pyramid is a simplified picture of the order of society. It says nothing about the buildings. The great pyramids were built mostly by farmers who did service for the pharaoh. Slaves and prisoners of war also worked in Egypt, but they were not the most.
+              de: Die Gesellschaftspyramide ist ein vereinfachtes Bild für die Ordnung der Gesellschaft und kein Bauwerk. Die großen Pyramiden aus Stein bauten vor allem Bauern.
+              en: The society pyramid is a simplified picture of the order of society and not a building. The great pyramids of stone were built mostly by farmers.
       - type: ordering
         id: pyramide-befehl
         text:

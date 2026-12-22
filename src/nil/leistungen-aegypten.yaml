@@ -18,11 +18,15 @@ blocks:
           de: |
             **Leitfrage: Was konnten die Ägypter, das bis heute wirkt?**
 
-            Sennu schaut zu, wie Männer mit einem Seil Felder ausmessen. Die Nilflut hat die Grenzen der Felder weggespült. Jetzt muss jeder wieder sein Stück bekommen. Aus solchen Problemen am Fluss entstanden Erfindungen. Wir schauen drei an: **Kalender**, **Landvermessung** und **Baukunst**.
+            Sennu sieht zu, wie Männer mit einem Seil Felder ausmessen. Die Nilflut hat die Feldgrenzen weggespült, und jeder Bauer will sein Stück Land zurück.
+
+            Solche Probleme am Fluss brachten die Ägypter auf Erfindungen. Wir sehen uns drei an: **Kalender**, **Landvermessung** und **Baukunst**.
           en: |
             **Key question: What could the Egyptians do that still matters today?**
 
-            Sennu watches men measuring fields with a rope. The Nile flood has washed away the borders of the fields. Now everyone must get their own piece back. Inventions came out of such problems by the river. We look at three: the **calendar**, **land surveying** and **building**.
+            Sennu watches men measuring fields with a rope. The Nile flood has washed away the field borders, and every farmer wants their piece of land back.
+
+            Such problems by the river led the Egyptians to inventions. We look at three: the **calendar**, **land surveying** and **building**.
   - type: section
     id: erklaerung
     title:
@@ -32,44 +36,58 @@ blocks:
       - type: text
         text:
           de: |
-            **Kalender:** Die Priester beobachteten den Himmel und merkten sich, wann die Flut kam. So teilten sie das Jahr ein. Es hatte zwölf Monate zu je 30 Tagen. Dazu kamen fünf Zusatztage am Ende. Unser Kalender geht über den römischen auf dieses Vorbild zurück. Die Römer fügten später den Schalttag hinzu.
+            **Kalender:** Die Bauern mussten wissen, wann die Nilflut kommt. Deshalb beobachteten die Priester den Himmel und zählten die Tage von einer Flut bis zur nächsten. Danach richteten sie ihr Jahr ein: zwölf Monate zu je 30 Tagen und fünf Zusatztage am Ende.
 
-            **Landvermessung:** Feldmesser maßen die Felder nach jeder Flut neu mit Seilen und Pflöcken. Dafür rechneten sie mit Flächen und Längen. Das war eine frühe Form der Geometrie.
+            Viel später beherrschten die Römer ein großes Reich rund um das Mittelmeer. Sie übernahmen dieses Jahr und fügten den Schalttag hinzu. Deshalb geht unser Kalender über den römischen auf den ägyptischen zurück.
 
-            **Baukunst:** Die Ägypter bauten Tempel und Pyramiden aus Stein. Die große Pyramide des Königs Cheops war ursprünglich rund 146 Meter hoch, so hoch wie ein Hochhaus mit rund 40 Stockwerken. Dafür mussten Beamte planen, Arbeiter organisieren und Steine messen. Damit ist das Merkmal **Bauwerke** abgehakt.
+            Wie verteilten sich die Monate auf die Jahreszeiten? Das zeigt die Tabelle.
           en: |
-            **Calendar:** The priests watched the sky and noted when the flood came. This is how they divided the year. It had twelve months of 30 days each. Five extra days came at the end. Our calendar goes back to this model by way of the Roman one. Later the Romans added the leap day.
+            **Calendar:** The farmers needed to know when the Nile flood would come. So the priests watched the sky and counted the days from one flood to the next. They set up their year to match: twelve months of 30 days each and five extra days at the end.
 
-            **Land surveying:** Surveyors measured the fields again after every flood, with ropes and pegs. For this they calculated areas and lengths. This was an early form of geometry.
+            Much later the Romans ruled a large empire around the Mediterranean Sea. They took over this year and added the leap day. That is why our calendar goes back to the Egyptian one by way of the Roman one.
 
-            **Building:** The Egyptians built temples and pyramids of stone. The great pyramid of King Khufu was originally about 146 metres high, as tall as a tower block of about 40 floors. For this, officials had to plan, workers had to be organised and stones had to be measured. With this the feature **great buildings** is ticked off.
+            How were the months spread over the seasons? The table shows it.
       - type: table
-        caption: { de: "Das ägyptische Jahr", en: "The Egyptian year" }
+        caption: { de: "Die Jahreszeiten im ägyptischen Jahr", en: "The seasons of the Egyptian year" }
         header:
           - { de: "Jahreszeit", en: "Season" }
           - { de: "Monate", en: "Months" }
         rows:
           - [
-              { de: "Achet (Überschwemmung)", en: "Akhet (flood)" },
+              { de: "Nilflut (Achet)", en: "Nile flood (Akhet)" },
               { de: "vier Monate zu je 30 Tagen", en: "four months of 30 days each" },
             ]
           - [
-              { de: "Peret (Aussaat)", en: "Peret (sowing)" },
+              { de: "Aussaat (Peret)", en: "Sowing (Peret)" },
               { de: "vier Monate zu je 30 Tagen", en: "four months of 30 days each" },
             ]
           - [
-              { de: "Schemu (Ernte)", en: "Shemu (harvest)" },
+              { de: "Ernte (Schemu)", en: "Harvest (Shemu)" },
               { de: "vier Monate zu je 30 Tagen", en: "four months of 30 days each" },
             ]
           - [{ de: "Am Jahresende", en: "At the end of the year" }, { de: "fünf Zusatztage", en: "five extra days" }]
+      - type: text
+        text:
+          de: |
+            **Landvermessung:** Nach jeder Nilflut maßen Feldmesser die Felder mit Seilen und Pflöcken neu aus. Dafür mussten sie Längen und Flächen berechnen. Das war eine frühe Form der Geometrie.
+
+            **Baukunst:** Die Ägypter bauten Tempel und Pyramiden aus Stein. Die große Pyramide des Pharaos Cheops war ursprünglich rund 146 Meter hoch, wie ein Hochhaus mit rund 40 Stockwerken.
+
+            Ein so großer Bau gelingt nicht von allein. Beamte mussten planen und Arbeiter einteilen, und Steine mussten vermessen werden. Damit ist das Merkmal **große Bauwerke** abgehakt.
+          en: |
+            **Land surveying:** After every Nile flood, surveyors measured the fields again with ropes and pegs. For this they had to calculate lengths and areas. This was an early form of geometry.
+
+            **Building:** The Egyptians built temples and pyramids of stone. The great pyramid of Pharaoh Khufu was originally about 146 metres high, like a tower block of about 40 floors.
+
+            Such a large building does not happen by itself. Officials had to plan and organise the workers, and stones had to be measured. With this the feature **great buildings** is ticked off.
       - type: figure
         image: images/cheops-pyramide.jpg
         alt:
-          de: Foto der Cheops-Pyramide in Gizeh. Eine große Pyramide aus Stein steht im Sand vor blauem Himmel, im Vordergrund ist Wüstenboden.
-          en: Photo of the Pyramid of Khufu at Giza. A large pyramid of stone stands in the sand against a blue sky, with desert ground in the foreground.
+          de: Foto der Pyramide des Pharaos Cheops in Gizeh. Eine große Pyramide aus Stein steht im Sand vor blauem Himmel, im Vordergrund ist Wüstenboden.
+          en: Photo of the pyramid of Pharaoh Khufu at Giza. A large pyramid of stone stands in the sand against a blue sky, with desert ground in the foreground.
         caption:
-          de: Die Cheops-Pyramide bei Gizeh, um 2560 v. Chr. gebaut. Foto von 2005.
-          en: The Pyramid of Khufu at Giza, built about 2560 BC. Photo from 2005.
+          de: Die Pyramide des Pharaos Cheops bei Gizeh, um 2560 v. Chr. gebaut. Foto von 2005.
+          en: The pyramid of Pharaoh Khufu at Giza, built about 2560 BC. Photo from 2005.
         source: https://commons.wikimedia.org/wiki/File:Kheops-Pyramid.jpg
         author: Nina Aldin Thune
         licence: CC-BY-2.5
@@ -81,8 +99,8 @@ blocks:
       - type: definition
         term: { de: "Geometrie", en: "Geometry" }
         explanation:
-          de: Die Lehre von Längen, Flächen und Formen. Das Wort bedeutet „Erdmessung“.
-          en: The study of lengths, areas and shapes. The word means “measuring the earth”.
+          de: "Die Lehre von Längen, Flächen und Formen. Das Wort bedeutet „Erdmessung“, also das Vermessen von Land."
+          en: The study of lengths, areas and shapes. The word means “measuring the earth”, that is, measuring land.
   - type: section
     id: uebung
     title:
@@ -101,12 +119,12 @@ blocks:
           - answer: 360
             message:
               {
-                de: "Du hast die fünf Zusatztage vergessen. Zwölf mal 30 sind 360, dazu kommen 5.",
+                de: "Du hast die fünf Zusatztage vergessen. Zwölf mal 30 sind 360, dazu kommen noch 5.",
                 en: "You forgot the five extra days. Twelve times 30 is 360, and 5 are added.",
               }
         explanation:
-          de: "12 mal 30 sind 360. Mit den fünf Zusatztagen sind es 365 Tage, so viele wie in einem normalen Jahr bei uns."
-          en: "12 times 30 is 360. With the five extra days it is 365 days, as many as in a normal year of ours."
+          de: "12 mal 30 sind 360. Mit den fünf Zusatztagen sind es 365 Tage, so viele wie in einem normalen Jahr bei uns. Etwa so lange dauert es, bis die Nilflut wiederkommt."
+          en: "12 times 30 is 360. With the five extra days it is 365 days, as many as in a normal year of ours. That is about how long it takes for the Nile flood to return."
       - type: matching
         id: leistungen-anlass
         text:
@@ -116,14 +134,17 @@ blocks:
           - {
               left:
                 {
-                  de: "Die Menschen wollen wissen, wann die Flut kommt und wann man säen soll.",
-                  en: "People want to know when the flood comes and when to sow.",
+                  de: "Die Bauern wollen ihre Arbeit auf den Feldern rechtzeitig vorbereiten.",
+                  en: "The farmers want to prepare their work on the fields in time.",
                 },
               right: { de: "Kalender", en: "Calendar" },
             }
           - {
               left:
-                { de: "Die Flut hat die Feldgrenzen weggespült.", en: "The flood has washed away the field borders." },
+                {
+                  de: "Nach dem Hochwasser weiß niemand mehr, welches Stück Land wem gehört.",
+                  en: "After the high water nobody knows which piece of land belongs to whom.",
+                },
               right: { de: "Landvermessung", en: "Land surveying" },
             }
           - {
@@ -137,8 +158,8 @@ blocks:
         distractors:
           - { de: "Papyrusrolle", en: "Papyrus roll" }
         explanation:
-          de: Jede Leistung antwortete auf ein Problem am Nil oder im Staat.
-          en: Each achievement answered a problem on the Nile or in the state.
+          de: Jede Leistung löste ein Problem am Nil oder im Staat.
+          en: Each achievement solved a problem on the Nile or in the state.
       - type: single-choice
         id: leistungen-wirkung
         text:
@@ -146,36 +167,36 @@ blocks:
           en: What have we taken over from the Egyptians up to today?
         options:
           - text:
-              de: Ein Sonnenjahr mit zwölf Monaten, das über die Römer zu uns kam.
-              en: A solar year of twelve months that reached us by way of the Romans.
-            correct: true
+              de: Drei Jahreszeiten namens Achet, Peret und Schemu, die wir noch zählen.
+              en: Three seasons called Akhet, Peret and Shemu that we still count.
+            correct: false
             info:
-              de: Die Römer übernahmen es und fügten den Schalttag hinzu.
-              en: The Romans took it over and added the leap day.
+              de: Wir zählen vier Jahreszeiten. Die drei ägyptischen passen nur zum Leben am Nil.
+              en: We count four seasons. The three Egyptian ones only fit life on the Nile.
           - text:
               de: Ein Mondjahr mit dreizehn Monaten, das erst die Römer abschafften.
               en: A lunar year of thirteen months that only the Romans abolished.
             correct: false
             info:
-              de: Das ägyptische Jahr richtete sich nach Nil und Sonne.
-              en: The Egyptian year followed the Nile and the sun.
-          - text:
-              de: Drei Jahreszeiten namens Achet, Peret und Schemu, die wir noch zählen.
-              en: Three seasons called Akhet, Peret and Shemu that we still count.
-            correct: false
-            info:
-              de: Wir kennen vier Jahreszeiten. Die Namen blieben in Ägypten.
-              en: We know four seasons. The names stayed in Egypt.
+              de: Das ägyptische Jahr hatte zwölf Monate und richtete sich nicht nach dem Mond.
+              en: The Egyptian year had twelve months and did not follow the moon.
           - text:
               de: Eine Schrift aus Bildzeichen, die heute jedes Kind in der Schule lernt.
               en: A script of picture signs that every child learns in school today.
             correct: false
             info:
-              de: Wir schreiben mit Buchstaben, die über andere Völker kamen.
-              en: We write with letters that reached us by way of other peoples.
+              de: Wir schreiben nicht mit Hieroglyphen, sondern mit Buchstaben, die über andere Völker zu uns kamen.
+              en: We do not write with hieroglyphs but with letters that reached us by way of other peoples.
+          - text:
+              de: Ein Sonnenjahr mit zwölf Monaten, das über die Römer zu uns kam.
+              en: A solar year of twelve months that reached us by way of the Romans.
+            correct: true
+            info:
+              de: Die Römer übernahmen dieses Jahr und fügten den Schalttag hinzu.
+              en: The Romans took over this year and added the leap day.
         explanation:
-          de: Der Kalender zeigt, wie Ideen der Ägypter weiterwirkten.
-          en: The calendar shows how ideas of the Egyptians lived on.
+          de: Die Römer übernahmen eine Idee der Ägypter. Deshalb wirkt sie in unserem Kalender bis heute.
+          en: The Romans took over an Egyptian idea. That is why it lives on in our calendar today.
   - type: section
     id: rueckblick
     title:
@@ -185,15 +206,30 @@ blocks:
       - type: text
         text:
           de: |
-            Am Anfang stand die Leitfrage: **Warum entstand ausgerechnet am Nil eine Hochkultur?** Vier Merkmale der Checkliste sind abgehakt: Fluss und Landwirtschaft, Arbeitsteilung, Schrift und Bauwerke. Offen sind noch Herrscher, Verwaltung und Religion.
+            Am Anfang stand die Leitfrage: **Warum entstand ausgerechnet am Nil eine Hochkultur?**
+
+            Vier Merkmale der Checkliste hast du abgehakt: Fluss und Landwirtschaft, Arbeitsteilung, Schrift und große Bauwerke. Herrscher, Verwaltung und Religion fehlen noch.
+
+            Und was hat der Nil damit zu tun? Das prüfst du jetzt.
           en: |
-            At the start stood the key question: **Why did an advanced civilisation grow up on the Nile of all places?** Four features of the checklist are ticked off: river and farming, division of labour, writing and great buildings. Still open are ruler, administration and religion.
+            At the start stood the key question: **Why did an advanced civilisation grow up on the Nile of all places?**
+
+            You have ticked off four features of the checklist: river and farming, division of labour, writing and great buildings. Ruler, administration and religion are still missing.
+
+            And what has the Nile to do with it? You check that now.
       - type: multiple-choice
         id: urteil-belege
         text:
           de: Was spricht dafür, dass der Nil die Hochkultur möglich machte? Wähle alle Gründe.
           en: What speaks for the Nile making the advanced civilisation possible? Choose all reasons.
         options:
+          - text:
+              de: Der Nil war lang genug, um die ganze Wüste zu bewässern.
+              en: The Nile was long enough to water the whole desert.
+            correct: false
+            info:
+              de: Nur ein schmaler Streifen am Fluss war fruchtbar.
+              en: Only a narrow strip along the river was fertile.
           - text:
               de: Die Nilflut brachte Wasser und Schlamm für große Ernten.
               en: The Nile flood brought water and mud for big harvests.
@@ -206,25 +242,18 @@ blocks:
               en: The surplus made division of labour possible.
             correct: true
             info:
-              de: Schreiber, Beamte und Baumeister brauchten Nahrung von anderen.
-              en: Scribes, officials and builders needed food from others.
+              de: Schreiber, Beamte und Baumeister ernteten nicht selbst und brauchten deshalb Nahrung von anderen.
+              en: Scribes, officials and builders did not harvest themselves, so they needed food from others.
           - text:
-              de: Die Flut zwang zu Kalender und Landvermessung.
-              en: The flood forced the people to create a calendar and land surveying.
+              de: Die Nilflut zwang zu Kalender und Landvermessung.
+              en: The Nile flood forced people to create a calendar and land surveying.
             correct: true
             info:
-              de: Aus den Problemen am Fluss wurden Leistungen.
-              en: The problems by the river turned into achievements.
-          - text:
-              de: Der Nil war lang genug, um die ganze Wüste zu bewässern.
-              en: The Nile was long enough to water the whole desert.
-            correct: false
-            info:
-              de: Nur ein schmaler Streifen am Fluss war fruchtbar.
-              en: Only a narrow strip along the river was fertile.
+              de: Um die Probleme am Fluss zu lösen, erfanden die Ägypter Neues.
+              en: To solve the problems by the river, the Egyptians invented new things.
         explanation:
-          de: Der Nil schuf die Voraussetzung. Die Hochkultur entstand aus der Kette von Ernte, Überschuss, Arbeitsteilung und Staat.
-          en: The Nile made it possible. The advanced civilisation arose from the chain of harvest, surplus, division of labour and state.
+          de: "Der Nil machte die Hochkultur möglich, aber nicht allein: Große Ernten brachten Überschuss, dieser erlaubte Arbeitsteilung, und so wuchs ein Staat."
+          en: "The Nile made the advanced civilisation possible, but not on its own: big harvests brought a surplus, the surplus allowed division of labour, and so a state grew."
       - type: single-choice
         id: urteil-antwort
         text:
@@ -232,19 +261,19 @@ blocks:
           en: Which answer to the key question is best supported?
         options:
           - text:
-              de: Der Nil brachte große Ernten, daraus wuchsen Arbeitsteilung, Schrift und Staat.
-              en: The Nile brought big harvests, from which division of labour, writing and state grew.
-            correct: true
-            info:
-              de: Diese Antwort nennt Ursache und Folgen.
-              en: This answer names the cause and the consequences.
-          - text:
               de: Die Ägypter hatten klügere Herrscher, die Schrift und Staat zuerst erfanden.
               en: The Egyptians had cleverer rulers who invented writing and state first.
             correct: false
             info:
               de: Dafür gibt es keinen Beleg. Die Bedingungen am Fluss waren besonders.
               en: There is no evidence for this. The conditions by the river were special.
+          - text:
+              de: Der Nil brachte große Ernten, daraus wuchsen Arbeitsteilung, Schrift und Staat.
+              en: The Nile brought big harvests, from which division of labour, writing and state grew.
+            correct: true
+            info:
+              de: Diese Antwort nennt die Ursache und zeigt, was aus ihr folgte.
+              en: This answer names the cause and shows what followed from it.
           - text:
               de: Der Pharao ließ Kanäle graben, und erst danach gab es Ernten und Dörfer.
               en: The pharaoh had canals dug, and only after that were there harvests and villages.

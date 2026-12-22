@@ -4,7 +4,7 @@
 archetype: explainer
 phase: commit
 prePushFailures: 2
-failedChecks: { app-content-guide: 2, checks-pass: 1 }
+failedChecks: { app-content-guide: 2, checks-pass: 4, explainer-readable-without-js: 1 }
 ---
 
 # Plan: geschichte-aegypten, first version

@@ -18,11 +18,11 @@ blocks:
           de: |
             **Leitfrage: Warum gehorchten die Ägypter dem Pharao?**
 
-            Sennu steht am Straßenrand. Der Pharao wird in einem Tragestuhl vorbeigetragen. Alle verneigen sich. Sennu fragt seinen Vater: „Warum darf er bestimmen, was wir tun?“ Der Vater sagt: „Weil er der Pharao ist. Sein Vater war es schon, und die Götter wollen es so.“
+            Sennu steht am Straßenrand. Der Pharao wird in einem Tragestuhl vorbeigetragen. Alle verneigen sich. Sennu fragt seinen Vater: „Warum darf er bestimmen, was wir tun?“ Der Vater sagt: „Weil er der Pharao ist. Schon sein Vater war Pharao, und die Götter wollen es so.“
           en: |
             **Key question: Why did the Egyptians obey the pharaoh?**
 
-            Sennu stands by the roadside. The pharaoh is carried past on a carrying chair. Everyone bows. Sennu asks his father: “Why may he decide what we do?” His father says: “Because he is the pharaoh. His father was one already, and the gods want it so.”
+            Sennu stands by the roadside. The pharaoh is carried past on a carrying chair. Everyone bows. Sennu asks his father: “Why may he decide what we do?” His father says: “Because he is the pharaoh. His father was pharaoh before him, and the gods want it so.”
   - type: section
     id: erklaerung
     title:
@@ -32,21 +32,37 @@ blocks:
       - type: text
         text:
           de: |
-            In Ägypten herrschte **ein einziger Mensch**: der Pharao. Eine solche Herrschaftsform heißt **Monarchie**. Der Herrscher regiert meist bis zu seinem Tod. Seine Macht erbt in der Regel ein Kind oder ein Verwandter. Das Volk wählt ihn nicht.
+            In Ägypten herrschte **ein einziger Mensch**: der Pharao. Eine solche Herrschaftsform heißt **Monarchie**. Der Herrscher regiert meist bis zu seinem Tod. Danach erbt in der Regel sein Kind oder ein Verwandter die Macht. Das Volk wählt ihn also nicht.
 
-            Wie begründete der Pharao seine Macht? Er galt als Sohn der Götter und als Gott in Menschengestalt. Er sollte die Ordnung der Welt, die **Maat**, schützen. Dazu gehörten gute Ernten, Gerechtigkeit und Schutz vor Feinden. Wer ihm widersprach, widersprach den Göttern. Damit sind die Merkmale **Herrscher** und **Verwaltung** abgehakt: Der Wesir und die Beamten führten die Befehle des Pharaos aus.
+            Womit begründete der Pharao seine Macht? Mit den Göttern: Er galt als Sohn der Götter. Man nannte ihn auch „Gott in Menschengestalt“ oder „Sohn des Re“.
+
+            Er sollte die **Maat** schützen, die gerechte Ordnung der Welt. Dazu gehörten gute Ernten, Gerechtigkeit und Schutz vor Feinden.
+
+            All das wünschten sich die Menschen. Deshalb gehorchten sie dem Pharao.
+
+            Außerdem galt: Wer dem Pharao widersprach, widersprach den Göttern.
+
+            Allein konnte der Pharao seinen Willen aber nicht im ganzen Land durchsetzen. Dafür sorgten der Wesir und die Beamten. Damit sind die Merkmale **Herrscher** und **Verwaltung** abgehakt.
           en: |
-            In Egypt **one single person** ruled: the pharaoh. Such a form of government is called a **monarchy**. The ruler usually rules until their death. Their power is usually inherited by a child or a relative. The people do not elect them.
+            In Egypt **one single person** ruled: the pharaoh. Such a form of government is called a **monarchy**. The ruler usually rules until their death. After that, their child or a relative usually inherits the power. So the people do not elect the ruler.
 
-            How did the pharaoh justify his power? He counted as a son of the gods and as a god in human form. He was to protect the order of the world, the **Maat**. This included good harvests, justice and protection from enemies. Whoever contradicted him contradicted the gods. With this the features **ruler** and **administration** are ticked off: the vizier and the officials carried out the orders of the pharaoh.
+            How did the pharaoh justify his power? With the gods: he counted as a son of the gods. He was also called “god in human form” or “son of Ra”.
+
+            He was to protect the **Maat**, the just order of the world. It included good harvests, justice and protection from enemies.
+
+            People wished for all of this. This is why they obeyed the pharaoh.
+
+            What is more, whoever contradicted the pharaoh contradicted the gods.
+
+            But the pharaoh could not carry out his will all over the land on his own. The vizier and the officials saw to that. With this the features **ruler** and **administration** are ticked off.
       - type: figure
         image: images/narmer-palette.jpg
         alt:
           de: Zwei Seiten einer Steinplatte mit Reliefs. Links ein König mit hoher weißer Krone, der mit erhobener Keule einen knienden Gegner schlägt. Rechts Tiere mit langen Hälsen, Männer und Zeichen.
           en: Two sides of a stone slab with reliefs. On the left a king with a tall white crown who strikes a kneeling enemy with a raised mace. On the right animals with long necks, men and signs.
         caption:
-          de: "Die Palette des Narmer, um 3100 v. Chr.: Der König ist größer als alle anderen und besiegt seinen Gegner. Sie ist eine Quelle für das Bild des Herrschers. Foto, Herkunft ungeprüft."
-          en: "The Narmer Palette, about 3100 BC: the king is bigger than everyone else and defeats his enemy. It is a source for the image of the ruler. Photo, origin not checked."
+          de: "Wie ließ sich ein König darstellen? Diese Steinplatte mit Bildern, um 3100 v. Chr., heißt „Palette des Narmer“, nach dem König Narmer, den sie zeigt. Der König ist größer als alle anderen und besiegt seinen Gegner: So sollte man seine Macht sehen. Die Platte ist eine Quelle für das Bild des Herrschers. Herkunft des Fotos ungeprüft."
+          en: "How did a king have himself shown? This stone slab with pictures, from about 3100 BC, is called the “Narmer Palette”, after King Narmer whom it shows. The king is bigger than everyone else and defeats his enemy: this was to show his power. The slab is a source for the image of the ruler. Origin of the photo not checked."
         source: https://commons.wikimedia.org/wiki/File:Narmer_Palette.jpg
         author: unbekannt
         licence: gemeinfrei
@@ -57,19 +73,19 @@ blocks:
           en: Which of these rulers governs in a monarchy?
         options:
           - text:
-              de: Ein König, der die Macht von seinem Vater erbt und bis zum Tod regiert
-              en: A king who inherits the power from his father and rules until his death
-            correct: true
-            info:
-              de: Einer herrscht, meist auf Lebenszeit und durch Erbe.
-              en: One person rules, usually for life and by inheritance.
-          - text:
               de: Ein Mann, den die Bürger für fünf Jahre wählen und wieder abwählen
               en: A man whom the citizens elect for five years and can vote out again
             correct: false
             info:
               de: Wer gewählt und abgewählt wird, ist kein Monarch.
               en: Whoever is elected and voted out is not a monarch.
+          - text:
+              de: Ein König, der die Macht von seinem Vater erbt und bis zum Tod regiert
+              en: A king who inherits the power from his father and rules until his death
+            correct: true
+            info:
+              de: Einer herrscht, meist auf Lebenszeit und durch Erbe.
+              en: One person rules, usually for life and by inheritance.
           - text:
               de: Alle Männer der Stadt, die gemeinsam über jedes Gesetz abstimmen
               en: All the men of the city who vote together on every law
@@ -78,8 +94,8 @@ blocks:
               de: Hier herrschen viele, nicht einer.
               en: Here many rule, not one.
         explanation:
-          de: Monarchie kommt aus dem Griechischen und heißt „Herrschaft eines Einzelnen“.
-          en: Monarchy comes from Greek and means “rule of one”.
+          de: Das Wort Monarchie kommt aus dem Griechischen und heißt „Herrschaft eines Einzelnen“.
+          en: The word monarchy comes from Greek and means “rule of one”.
       - type: definition
         term: { de: "Monarchie", en: "Monarchy" }
         explanation:
@@ -95,7 +111,7 @@ blocks:
         blocks:
           - type: text
             text:
-              de: Monarchie heißt nicht automatisch, dass der Herrscher grausam ist. Es heißt nur, dass einer herrscht. Wie viel Macht er hat, kann sehr verschieden sein.
+              de: "Monarchie bedeutet nicht automatisch, dass der Herrscher grausam ist. Es bedeutet nur: Einer herrscht. Wie viel Macht er hat, kann sehr verschieden sein."
               en: Monarchy does not automatically mean that the ruler is cruel. It only means that one person rules. How much power they have can be very different.
   - type: section
     id: uebung
@@ -110,20 +126,6 @@ blocks:
           en: "An Egyptian says: “The pharaoh may give orders because …” How can he justify this? Choose all correct answers."
         options:
           - text:
-              de: er als Sohn der Götter den Göttern nahe steht.
-              en: as a son of the gods he stands close to the gods.
-            correct: true
-            info:
-              de: Das machte seine Herrschaft heilig.
-              en: That made his rule sacred.
-          - text:
-              de: er die Maat schützt, die gute Ordnung aus Ernte und Recht.
-              en: he protects the Maat, the good order of harvest and justice.
-            correct: true
-            info:
-              de: Dazu gehörten Ernten, Gerechtigkeit und Schutz.
-              en: This included harvests, justice and protection.
-          - text:
               de: er in einem Wettkampf alle anderen Bewerber besiegt hat.
               en: he beat all other candidates in a contest.
             correct: false
@@ -131,20 +133,34 @@ blocks:
               de: Der Pharao erbte sein Amt, er kämpfte nicht darum.
               en: The pharaoh inherited his office, he did not fight for it.
           - text:
+              de: er als Sohn der Götter den Göttern nahe steht.
+              en: as a son of the gods he stands close to the gods.
+            correct: true
+            info:
+              de: Das machte seine Herrschaft heilig.
+              en: That made his rule sacred.
+          - text:
               de: die Priester ihn aus allen Bürgern ausgelost haben.
               en: the priests drew him by lot from all citizens.
             correct: false
             info:
               de: Der Pharao kam aus der Königsfamilie, ein Los gab es nicht.
               en: The pharaoh came from the royal family, there was no lot.
+          - text:
+              de: er die Maat schützt, die gerechte Ordnung der Welt.
+              en: he protects the Maat, the just order of the world.
+            correct: true
+            info:
+              de: Dazu gehörten gute Ernten, Gerechtigkeit und Schutz.
+              en: This included good harvests, justice and protection.
         explanation:
-          de: Die Macht des Pharaos beruhte auf Erbe und auf dem Glauben an seine göttliche Herkunft.
-          en: The pharaoh's power rested on inheritance and on the belief in his divine origin.
+          de: Die Macht des Pharaos beruhte auf Erbe und auf dem Glauben, dass er der Sohn der Götter war.
+          en: The pharaoh's power rested on inheritance and on the belief that he was the son of the gods.
       - type: ordering
         id: monarchie-gehorsam
         text:
-          de: Warum gehorchen die Ägypter dem Pharao? Bringe die Begründung in eine Reihenfolge, die Grundlage zuerst.
-          en: Why do the Egyptians obey the pharaoh? Put the justification in an order, the foundation first.
+          de: Warum gehorchten die Ägypter dem Pharao? Bringe die Begründung in eine Reihenfolge, die Grundlage zuerst.
+          en: Why did the Egyptians obey the pharaoh? Put the justification in an order, the foundation first.
         items:
           - de: Die Götter haben die gerechte Ordnung der Welt geschaffen.
             en: The gods have created the just order of the world.
@@ -155,36 +171,42 @@ blocks:
           - de: Darum gehorchen auch die Bauern im letzten Dorf.
             en: So even the farmers in the last village obey.
         explanation:
-          de: Der Glaube begründet die Macht, die Verwaltung setzt sie durch. Beides zusammen hält die Monarchie.
-          en: Belief justifies the power, the administration enforces it. Both together hold the monarchy up.
+          de: Der Glaube begründete die Macht des Pharaos, und die Verwaltung setzte sie durch. Beides zusammen stützte die Monarchie.
+          en: Belief justified the pharaoh's power, and the administration enforced it. Both together held the monarchy up.
       - type: matching
         id: monarchie-merkmale
         text:
-          de: Welches Merkmal der Monarchie zeigt jedes Beispiel vom Pharao?
-          en: Which feature of monarchy does each example of the pharaoh show?
+          de: Jedes Beispiel erzählt etwas über den Pharao. Welches Merkmal der Monarchie zeigt es?
+          en: Each example tells you something about the pharaoh. Which feature of monarchy does it show?
         pairs:
           - {
               left:
                 {
-                  de: "Kein Pharao gab sein Amt nach einigen Jahren ab.",
-                  en: "No pharaoh gave up his office after a few years.",
+                  de: "Der Pharao ist alt und krank, trotzdem bleibt er im Amt.",
+                  en: "The pharaoh is old and ill, yet he stays in office.",
                 },
               right: { de: "Herrschaft auf Lebenszeit", en: "Rule for life" },
             }
           - {
               left:
                 {
-                  de: "Als Ramses stirbt, regiert sein ältester Sohn.",
-                  en: "When Ramesses dies, his eldest son rules.",
+                  de: "Ein Kind weiß: Weil mein Vater heute herrscht, werde ich es später tun.",
+                  en: "A child knows: because my father rules today, I will rule later.",
                 },
               right: { de: "Macht wird vererbt", en: "Power is inherited" },
             }
           - {
-              left: { de: "Die Priester nennen ihn „Sohn des Re“.", en: "The priests call him “son of Ra”." },
+              left:
+                {
+                  de: "Ein Priester sagt: „Wer dem Pharao nicht folgt, stört die Maat.“",
+                  en: "A priest says: “Whoever does not follow the pharaoh disturbs the Maat.”",
+                },
               right: { de: "Göttliche Begründung", en: "Divine justification" },
             }
+        distractors:
+          - { de: "Wahl für einige Jahre", en: "Election for a few years" }
         explanation:
-          de: Diese drei Merkmale gehören oft zur Monarchie.
+          de: Diese drei Merkmale findet man oft bei einer Monarchie.
           en: These three features often belong to a monarchy.
   - type: section
     id: rueckblick
@@ -195,13 +217,17 @@ blocks:
       - type: text
         text:
           de: |
-            Alle sieben Merkmale der Checkliste sind abgehakt: Fluss und Landwirtschaft, Arbeitsteilung, Herrscher, Verwaltung, Schrift, Religion und Bauwerke. Das Kapitel fragte: **Wer herrschte in Ägypten, und wer arbeitete für wen?**
+            Auf der Checkliste der Hochkultur sind jetzt alle sieben Merkmale abgehakt: Fluss und Landwirtschaft, Arbeitsteilung, Herrscher, Verwaltung, Schrift, Religion und Bauwerke. Das Kapitel fragte: **Wer herrschte in Ägypten, und wer arbeitete für wen?** Der Pharao herrschte. Die Bauern arbeiteten für ihn. Die Beamten sammelten die Abgaben ein, und der Staat versorgte sie dafür.
 
-            **Heute:** Auch heute gibt es Monarchien, zum Beispiel im Vereinigten Königreich und in Spanien. Dort haben die Monarchen kaum Macht. Das Parlament entscheidet, eine Gruppe gewählter Menschen, die Gesetze beschließt. Der Pharao dagegen hatte die höchste Macht und entschied nach der Ordnung der Götter. Darum gehorchten ihm die Ägypter: Sie glaubten an seine göttliche Herkunft, sie sahen die Beamten, die seine Befehle ausführten, und die Macht ging in seiner Familie weiter.
+            Und warum gehorchten die Ägypter dem Pharao? Sie glaubten, dass er der Sohn der Götter war. Seine Beamten setzten seine Befehle durch. Und die Macht blieb in seiner Familie.
+
+            **Heute:** Auch heute gibt es Monarchien, zum Beispiel im Vereinigten Königreich und in Spanien. Dort haben die Monarchen aber kaum Macht, denn das Parlament entscheidet. Das ist eine Gruppe gewählter Menschen, die Gesetze beschließt. Der Pharao dagegen hatte die höchste Macht und sollte nach der Ordnung der Götter entscheiden.
           en: |
-            All seven features of the checklist are ticked off: river and farming, division of labour, ruler, administration, writing, religion and great buildings. The chapter asked: **Who ruled in Egypt, and who worked for whom?**
+            All seven features on the checklist of an advanced civilisation are now ticked off: river and farming, division of labour, ruler, administration, writing, religion and great buildings. The chapter asked: **Who ruled in Egypt, and who worked for whom?** The pharaoh ruled. The farmers worked for him. The officials collected the taxes, and in return the state supplied them.
 
-            **Today:** There are still monarchies today, for example in the United Kingdom and Spain. There, the monarchs have hardly any power. The parliament decides, a group of elected people who make laws. The pharaoh, by contrast, had the highest power and decided according to the order of the gods. This is why the Egyptians obeyed him: they believed in his divine origin, they saw the officials who carried out his orders, and the power stayed in his family.
+            And why did the Egyptians obey the pharaoh? They believed that he was the son of the gods. His officials enforced his orders. And the power stayed in his family.
+
+            **Today:** There are still monarchies today, for example in the United Kingdom and Spain. But there the monarchs have hardly any power, because the parliament decides. This is a group of elected people who make laws. The pharaoh, by contrast, had the highest power and was to decide according to the order of the gods.
       - type: multiple-choice
         id: urteil-belege-pharao
         text:
@@ -209,12 +235,19 @@ blocks:
           en: What shows that the pharaoh stood at the top of society? Choose all reasons.
         options:
           - text:
-              de: Er stand an der Spitze der Pyramide der Gesellschaft.
-              en: He stood at the top of the pyramid of society.
+              de: Er galt als Besitzer des ganzen Landes.
+              en: He counted as the owner of the whole land.
             correct: true
             info:
-              de: Unter ihm kamen Wesir, Beamte und die übrigen Stufen.
-              en: Below him came the vizier, the officials and the other layers.
+              de: Deshalb durfte er von den Bauern Abgaben fordern.
+              en: This is why he could demand taxes from the farmers.
+          - text:
+              de: Die Beamten wählten ihn regelmäßig neu.
+              en: The officials re-elected him regularly.
+            correct: false
+            info:
+              de: Er erbte sein Amt und regierte auf Lebenszeit.
+              en: He inherited his office and ruled for life.
           - text:
               de: Er galt als Sohn der Götter.
               en: He counted as a son of the gods.
@@ -227,45 +260,38 @@ blocks:
               en: Officials carried out his orders.
             correct: true
             info:
-              de: Die Verwaltung gab Befehle bis ins Dorf weiter.
-              en: The administration passed orders on down to the village.
-          - text:
-              de: Die Beamten wählten ihn regelmäßig neu.
-              en: The officials re-elected him regularly.
-            correct: false
-            info:
-              de: Er erbte sein Amt und regierte auf Lebenszeit.
-              en: He inherited his office and ruled for life.
+              de: Die Verwaltung gab seine Befehle bis in die Dörfer weiter.
+              en: The administration passed his orders on down to the villages.
         explanation:
-          de: Pyramide, Glaube und Verwaltung zeigen zusammen, dass der Pharao oben stand.
-          en: Pyramid, belief and administration together show that the pharaoh stood at the top.
+          de: Besitz, Glaube und Verwaltung zeigen zusammen, dass der Pharao oben stand.
+          en: Property, belief and administration together show that the pharaoh stood at the top.
       - type: single-choice
         id: urteil-antwort-pharao
         text:
-          de: Wer herrschte in Ägypten, und wer arbeitete für wen? Welche Antwort ist am besten begründet?
-          en: Who ruled in Egypt, and who worked for whom? Which answer is best supported?
+          de: "Sennus Vater gibt Getreide ab und muss einige Wochen auf einer Baustelle arbeiten. Welche Erklärung ist am besten begründet?"
+          en: "Sennu's father hands over grain and has to work on a building site for some weeks. Which explanation is best supported?"
         options:
           - text:
-              de: Der Pharao herrschte, Beamte führten aus, die Bauern arbeiteten für den Staat.
-              en: The pharaoh ruled, officials carried out, the farmers worked for the state.
+              de: "Die Priester herrschen allein, und der Pharao führt nur aus, was sie beschließen."
+              en: "The priests rule alone, and the pharaoh only carries out what they decide."
+            correct: false
+            info:
+              de: "Der Pharao stand an der Spitze, nicht die Priester."
+              en: "The pharaoh stood at the top, not the priests."
+          - text:
+              de: "Der Wesir wurde von den Bauern gewählt und darf darum über ihre Ernte bestimmen."
+              en: "The vizier was elected by the farmers and may therefore decide about their harvest."
+            correct: false
+            info:
+              de: "Der Wesir wurde nicht gewählt. Der Pharao bestimmte, wer Wesir wurde."
+              en: "The vizier was not elected. The pharaoh decided who became vizier."
+          - text:
+              de: "Das Land gilt als Besitz des Pharaos, und Beamte setzen seine Forderungen durch."
+              en: "The land counts as the pharaoh's property, and officials enforce his demands."
             correct: true
             info:
-              de: Diese Antwort nennt Stufen und Aufgaben.
-              en: This answer names the layers and tasks.
-          - text:
-              de: Die Priester herrschten allein, der Pharao führte nur ihre Befehle aus.
-              en: The priests ruled alone, the pharaoh only carried out their orders.
-            correct: false
-            info:
-              de: Der Pharao stand an der Spitze, nicht die Priester.
-              en: The pharaoh stood at the top, not the priests.
-          - text:
-              de: Der Wesir wurde gewählt und bestimmte, wer unter ihm Pharao wurde.
-              en: The vizier was elected and decided who became pharaoh under him.
-            correct: false
-            info:
-              de: Der Pharao erbte sein Amt, der Wesir diente ihm.
-              en: The pharaoh inherited his office, the vizier served him.
+              de: "Diese Erklärung nennt, wer fordert, warum er das darf und wer es durchsetzt."
+              en: "This explanation names who demands, why he may do so and who enforces it."
         explanation:
           de: Die Gesellschaft war eine Pyramide. Oben stand der Pharao als Monarch, unten arbeiteten die meisten Menschen.
           en: Society was a pyramid. At the top stood the pharaoh as monarch, at the bottom most people worked.

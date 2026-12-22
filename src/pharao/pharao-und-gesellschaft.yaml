@@ -18,21 +18,19 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Wann lebten die Menschen, um die es hier geht? Das zeigt dir der Zeitstrahl."
-          en: "When did the people in this chapter live? The timeline shows you."
+          de: "Wann lebten die Pharaonen? Lies es am Zeitstrahl ab."
+          en: "When did the pharaohs live? Read it off the timeline."
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
           massstab: gross
           abschnitt: { von: -3000, bis: -30, name: { de: "Ägypten", en: "Egypt" } }
-          frueher:
-            - { name: { de: "Jungsteinzeit", en: "New Stone Age" }, jahr: -5500 }
           texte:
-            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: long timeline" }
+            massstab: { de: "Überblick: die ganze Geschichte", en: "Overview: all of history" }
             kaestchen: { de: "Ein Kästchen ist ein Jahr.", en: "One box is one year." }
             satz:
-              de: "Zeitstrahl: Ägypten von 3000 v. Chr. bis 30 v. Chr., nach der Jungsteinzeit und vor Griechenland und Rom."
-              en: "Timeline: Egypt from 3000 BC to 30 BC, after the New Stone Age and before Greece and Rome."
+              de: "Zeitstrahl: Ägypten von 3000 v. Chr. bis 30 v. Chr., in der Antike."
+              en: "Timeline: Egypt from 3000 BC to 30 BC, in ancient times."
             ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
             antike: { de: "Antike", en: "Ancient times" }
             mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
@@ -42,23 +40,23 @@ blocks:
             heute: { de: "heute", en: "today" }
             vChr: { de: "v. Chr.", en: "BC" }
             ereignisse: { de: "Eingetragen:", en: "Marked:" }
-            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+            davor: { de: "Zum Vergleich:", en: "For comparison:" }
             ausschnitt: { de: "Ausschnitt", en: "Close-up" }
         nojs:
-          de: "Zeitstrahl: Ägypten liegt in der Antike, von etwa 3000 v. Chr. bis 30 v. Chr. Davor liegt die Jungsteinzeit (um 5500 v. Chr.)."
-          en: "Timeline: Egypt lies in ancient times, from about 3000 BC to 30 BC. Before it comes the New Stone Age (about 5500 BC)."
+          de: "Zeitstrahl: Ägypten liegt in der Antike, von etwa 3000 v. Chr. bis 30 v. Chr."
+          en: "Timeline: Egypt lies in ancient times, from about 3000 BC to 30 BC."
       - type: text
         text:
           de: |
             **Leitfrage: Wer herrschte in Ägypten, und wer arbeitete für wen?**
 
-            **Sennu** ist ein erfundener Junge, der in Ägypten Schreiber werden will. Heute bringt er mit seinem Vater, einem Bauern, die Abgaben zu einem Beamten. Der Beamte prüft sie genau, denn auch er hat Befehle zu befolgen.
+            **Sennu** ist ein erfundener Junge, der in Ägypten Schreiber werden will. Heute bringt er mit seinem Vater, einem Bauern, die Abgaben zu einem Beamten.
 
             Sennu fragt sich: Wem gehört das Getreide am Ende? Und wer sagt dem Beamten, was er tun soll? Am Ende des Wegs steht ein einziger Mensch: der **Pharao**.
           en: |
             **Key question: Who ruled in Egypt, and who worked for whom?**
 
-            **Sennu** is an invented boy who wants to become a scribe in Egypt. Today he and his father, a farmer, bring their taxes to an official. The official checks them carefully, because he has orders to follow too.
+            **Sennu** is an invented boy who wants to become a scribe in Egypt. Today he and his father, a farmer, bring their taxes to an official.
 
             Sennu wonders: Who owns the grain in the end? And who tells the official what to do? At the end of the line stands one single person: the **pharaoh**.
   - type: section
@@ -70,13 +68,17 @@ blocks:
       - type: text
         text:
           de: |
-            Eine **Gesellschaft** ist die Ordnung, in der Menschen zusammenleben. Zu ihr gehört: Wer hat welche Aufgabe, und wer darf was bestimmen? In Ägypten sah diese Ordnung aus wie eine Pyramide.
+            Eine **Gesellschaft** ist die Ordnung, in der Menschen zusammenleben. Wer hat welche Aufgabe, wer darf bestimmen? In Ägypten sah diese Ordnung aus wie eine Pyramide.
 
-            Wer hatte viel Macht, und wie viele Menschen gehörten zu jeder Stufe? Das zeigt dir das Schaubild.
+            Das zeigt dir das **Schaubild**: eine Pyramide aus fünf Stufen.
+
+            Die Zahlen 1 bis 5 sind darunter erklärt. ▲ und ▼ zeigen, wo wenige und wo die meisten Menschen stehen. Anklicken musst du nichts.
           en: |
-            A **society** is the order in which people live together. Part of it is: Who has which task, and who may decide what? In Egypt this order looked like a pyramid.
+            A **society** is the order in which people live together. Who has which task, who may decide? In Egypt this order looked like a pyramid.
 
-            Who had a lot of power, and how many people belonged to each layer? The diagram shows you.
+            The **diagram** shows you: a pyramid of five layers.
+
+            The numbers 1 to 5 are explained below it. ▲ and ▼ show where few and where most people are. You do not need to click anything.
       - type: definition
         term: { de: "Abgaben", en: "Taxes" }
         explanation:
@@ -105,23 +107,23 @@ blocks:
           de: |
             Der **Pharao** war der König. Er galt als Sohn der Götter und als Besitzer des ganzen Landes. Deshalb forderte er von den Bauern einen Teil der Ernte. Damit versorgte er seinen Staat und ließ bauen.
 
-            Allein konnte der Pharao das große Land nicht lenken. Dafür hatte er den **Wesir**, seinen höchsten Beamten. Der Wesir leitete die Verwaltung. Die **Oberpriester** standen an der Spitze der Priester, die den Göttern dienten.
+            Allein konnte der Pharao das große Land nicht lenken. Dafür hatte er den **Wesir**, seinen höchsten Beamten. Der Wesir leitete die Verwaltung; wer Wesir wurde, bestimmte der Pharao. Die **Oberpriester** standen an der Spitze der Priester, die den Göttern dienten.
 
             **Beamte** sammelten die Abgaben ein. **Schreiber**, wie Sennu einer werden will, führten Listen. So wusste der Staat, wer was abgegeben hatte. Dafür versorgte er Beamte und Schreiber mit Getreide. **Handwerker** stellten Dinge her, **Händler** tauschten Waren.
 
             Die Bauern bildeten die breiteste Stufe. Sie ernährten das Land, bestimmten aber wenig. Es war ihre Pflicht, einen Teil der Ernte abzuliefern. Außerdem mussten sie zeitweise Dienst leisten, also für den Pharao arbeiten, zum Beispiel an Bauwerken.
 
-            Warum gehorchten sie? Der Pharao galt als Sohn der Götter. Er sollte für gute Ernten, Gerechtigkeit und Schutz vor Feinden sorgen.
+            Die Pyramide der Gesellschaft ist nur ein Bild. **Die großen Pyramiden aus Stein** bauten vor allem Bauern, die dafür Dienst leisteten. Sklaven und Kriegsgefangene waren nicht die meisten Bauleute.
           en: |
             The **pharaoh** was the king. He counted as a son of the gods and as the owner of the whole land. This is why he demanded a part of the harvest from the farmers. With it he supplied his state and had buildings built.
 
-            The pharaoh could not run the large land on his own. For this he had the **vizier**, his highest official. The vizier ran the administration. The **high priests** stood at the head of the priests, who served the gods.
+            The pharaoh could not run the large land on his own. For this he had the **vizier**, his highest official. The vizier ran the administration; the pharaoh decided who became vizier. The **high priests** stood at the head of the priests, who served the gods.
 
             **Officials** collected the taxes. **Scribes**, which is what Sennu wants to become, kept lists. That way the state knew who had handed over what. In return it supplied officials and scribes with grain. **Craftspeople** made things, **traders** exchanged goods.
 
             The farmers formed the widest layer. They fed the land but decided little. It was their duty to hand over a part of the harvest. They also had to do service for a time, that is, work for the pharaoh, for example on buildings.
 
-            Why did they obey? The pharaoh counted as a son of the gods. He was to provide good harvests, justice and protection from enemies.
+            The pyramid of society is only a picture. **The great pyramids of stone** were built mostly by farmers who did service for this. Slaves and prisoners of war were not most of the builders.
       - type: definition
         term: { de: "Pharao", en: "Pharaoh" }
         explanation:
@@ -288,17 +290,6 @@ blocks:
         explanation:
           de: Die Pyramide als Bild für die Gesellschaft ist etwas anderes als die Pyramide als Bauwerk.
           en: The pyramid as a picture of society is something different from the pyramid as a building.
-      - type: text
-        text:
-          de: "**Wer baute die Pyramiden aus Stein?** Vor allem Bauern, die dafür zeitweise Dienst leisteten. Sklaven und Kriegsgefangene arbeiteten auch in Ägypten, aber sie waren nicht die meisten Bauleute."
-          en: "**Who built the pyramids of stone?** Mostly farmers who did service for this for a time. Slaves and prisoners of war also worked in Egypt, but they were not most of the builders."
-      - type: note
-        title: { de: "Merke", en: "Remember" }
-        blocks:
-          - type: text
-            text:
-              de: Die Gesellschaftspyramide ist ein vereinfachtes Bild für die Ordnung der Gesellschaft und kein Bauwerk. Die großen Pyramiden aus Stein bauten vor allem Bauern.
-              en: The society pyramid is a simplified picture of the order of society and not a building. The great pyramids of stone were built mostly by farmers.
       - type: ordering
         id: pyramide-befehl
         text:

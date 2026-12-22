@@ -21,15 +21,15 @@ blocks:
           de: |
             **Leitfrage: Warum bauten die Ägypter Gräber und Pyramiden?**
 
-            Sennu bringt seinem Lehrer Papyrus in den Tempel. Dort riecht es nach Weihrauch, einem Räucherwerk. Priester stellen dem Gott Essen hin. Sennu fragt: „Wohnt der Gott hier?“ Ein Priester antwortet: „Ja, der Tempel ist sein Haus. Wir versorgen ihn, damit er uns hilft.“
+            Sennu bringt seinem Lehrer Papyrus in den Tempel. Dort duftet Weihrauch, ein Räucherwerk. Priester stellen dem Gott Essen hin. Sennu fragt: „Wohnt der Gott hier?“ Ein Priester antwortet: „Ja, der Tempel ist sein Haus. Wir versorgen ihn, damit er uns hilft.“
 
-            Für die Ägypter war die Welt voller Götter. Auch an ein Leben nach dem Tod glaubten sie, das **Jenseits**. Es war ihnen so wichtig wie das Leben hier.
+            Die Ägypter glaubten auch an ein Leben nach dem Tod, das **Jenseits**.
           en: |
             **Key question: Why did the Egyptians build tombs and pyramids?**
 
-            Sennu brings papyrus to his teacher in the temple. It smells of incense, a sweet-smelling smoke. Priests set out food for the god. Sennu asks: “Does the god live here?” A priest answers: “Yes, the temple is his house. We look after him so that he helps us.”
+            Sennu brings papyrus to his teacher in the temple. It smells of incense, a sweet smoke. Priests set out food for the god. Sennu asks: “Does the god live here?” A priest answers: “Yes, the temple is his house. We look after him so that he helps us.”
 
-            For the Egyptians the world was full of gods. They also believed in a life after death, the **afterlife**. It was as important to them as life here.
+            The Egyptians also believed in a life after death, the **afterlife**.
   - type: section
     id: erklaerung
     title:
@@ -43,13 +43,13 @@ blocks:
 
             Die Ägypter glaubten: Wer starb, kam vor ein Totengericht. Dort wurde sein Herz gewogen. War es so leicht wie die Feder der Wahrheit, durfte der Tote im Jenseits weiterleben.
 
-            Dafür musste aber der Körper erhalten bleiben. Deshalb machte man aus ihm eine **Mumie**. Ins Grab legte man außerdem **Grabbeigaben**: Essen, Schmuck und Dinge des Alltags.
+            Dafür musste der Körper erhalten bleiben. Deshalb machte man aus ihm eine **Mumie**. Ins Grab legte man außerdem **Grabbeigaben**: Essen, Schmuck und Dinge des Alltags.
           en: |
             The Egyptians believed in many gods, and each had a task. **Ra** was the sun god. **Osiris** was the lord of the dead. **Horus**, the god with the falcon head, was the protector of the pharaoh. The pharaoh, the son of the gods, was also called the “image of Horus” on earth.
 
             The Egyptians believed that whoever died came before a judgement of the dead. There the heart was weighed. If it was as light as the feather of truth, the dead person could live on in the afterlife.
 
-            For this, however, the body had to be preserved. This is why it was made into a **mummy**. People also put **grave goods** into the tomb: food, jewellery and things of everyday life.
+            For this the body had to be preserved. This is why it was made into a **mummy**. People also put **grave goods** into the tomb: food, jewellery and things of everyday life.
       - type: definition
         term: { de: "Jenseits", en: "Afterlife" }
         explanation:
@@ -77,8 +77,8 @@ blocks:
           en: According to Egyptian belief, gods checked after death whether a person had lived well. For this the heart was weighed.
       - type: text
         text:
-          de: "Wer ließ das Bild malen, wann und wozu?"
-          en: "Who had the picture painted, when and what for?"
+          de: "Wer ließ das Bild malen, wann und wozu? Lies es im Quellenkärtchen nach."
+          en: "Who had the picture painted, when and what for? Look it up in the source card."
       - type: table
         caption:
           { de: "Quellenkärtchen zum Totenbuch des Hunefer", en: "Source card for the Book of the Dead of Hunefer" }
@@ -142,15 +142,19 @@ blocks:
       - type: text
         text:
           de: |
-            Die Sätze zeigen: Der Glaube bestimmte, wie die Menschen leben sollten. Wer im Jenseits weiterleben wollte, sollte nicht stehlen und nicht lügen.
+            Der Glaube bestimmte also, wie man leben sollte.
 
             Auch die Pharaonen wollten im Jenseits weiterleben. Ihr Grab sollte den Körper schützen und den Weg ins Jenseits sichern. Im Alten Reich, also in früher Zeit, ließen sie sich deshalb in riesigen **Pyramiden** bestatten, zum Beispiel Pharao Cheops um 2560 v. Chr. Später baute man Gräber in den Fels.
 
+            Das Bild vom Totengericht zeigt, was man glaubte, nicht was geschah. Und es sagt nichts darüber, ob alle so eine Rolle hatten.
+
             Damit ist das Merkmal **Religion** abgehakt.
           en: |
-            The sentences show that belief decided how people should live. Whoever wanted to live on in the afterlife was not to steal and not to lie.
+            So belief decided how people should live.
 
             The pharaohs, too, wanted to live on in the afterlife. Their tomb was to protect the body and secure the way into the afterlife. So in the Old Kingdom, in early times, they had themselves buried in huge **pyramids**, for example Pharaoh Khufu around 2560 BC. Later, tombs were cut into the rock.
+
+            The picture of the judgement shows what people believed, not what happened. And it does not tell us whether everyone had such a scroll.
 
             With this the feature **religion** is ticked off.
       - type: figure

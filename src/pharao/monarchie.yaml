@@ -39,11 +39,9 @@ blocks:
 
             Womit begründete der Pharao seine Macht? Mit den Göttern: Er galt als Sohn der Götter. Man nannte ihn auch „Gott in Menschengestalt“ oder „Sohn des Re“.
 
-            Er sollte die **Maat** schützen, die gerechte Ordnung der Welt. Dazu gehörten gute Ernten, Gerechtigkeit und Schutz vor Feinden.
+            Er sollte die **Maat** schützen, die gerechte Ordnung der Welt, die nach dem Glauben die Götter geschaffen hatten. Dazu gehörten gute Ernten, Gerechtigkeit und Schutz vor Feinden.
 
-            All das wünschten sich die Menschen. Deshalb gehorchten sie dem Pharao.
-
-            Außerdem galt: Wer dem Pharao widersprach, widersprach den Göttern.
+            Das wünschten sich die Menschen und gehorchten. Außerdem galt: Wer dem Pharao widersprach, widersprach den Göttern.
 
             Allein konnte der Pharao seinen Willen aber nicht im ganzen Land durchsetzen. Dafür sorgten der Wesir und die Beamten. Damit sind die Merkmale **Herrscher** und **Verwaltung** abgehakt.
           en: |
@@ -51,25 +49,21 @@ blocks:
 
             How did the pharaoh justify his power? With the gods: he counted as a son of the gods. He was also called “god in human form” or “son of Ra”.
 
-            He was to protect the **Maat**, the just order of the world. It included good harvests, justice and protection from enemies.
+            He was to protect the **Maat**, the just order of the world which, people believed, the gods had created. It included good harvests, justice and protection from enemies.
 
-            People wished for all of this. This is why they obeyed the pharaoh.
-
-            What is more, whoever contradicted the pharaoh contradicted the gods.
+            People wished for this and obeyed. What is more, whoever contradicted the pharaoh contradicted the gods.
 
             But the pharaoh could not carry out his will all over the land on his own. The vizier and the officials saw to that. With this the features **ruler** and **administration** are ticked off.
-      - type: figure
-        image: images/narmer-palette.jpg
-        alt:
-          de: Zwei Seiten einer Steinplatte mit Reliefs. Links ein König mit hoher weißer Krone, der mit erhobener Keule einen knienden Gegner schlägt. Rechts Tiere mit langen Hälsen, Männer und Zeichen.
-          en: Two sides of a stone slab with reliefs. On the left a king with a tall white crown who strikes a kneeling enemy with a raised mace. On the right animals with long necks, men and signs.
-        caption:
-          de: "Wie ließ sich ein König darstellen? Diese Steinplatte mit Bildern, um 3100 v. Chr., heißt „Palette des Narmer“, nach dem König Narmer, den sie zeigt. Der König ist größer als alle anderen und besiegt seinen Gegner: So sollte man seine Macht sehen. Die Platte ist eine Quelle für das Bild des Herrschers."
-          en: "How did a king have himself shown? This stone slab with pictures, from about 3100 BC, is called the “Narmer Palette”, after King Narmer whom it shows. The king is bigger than everyone else and defeats his enemy: this was to show his power. The slab is a source for the image of the ruler."
-        # Herkunft des Fotos ungeprüft.
-        source: https://commons.wikimedia.org/wiki/File:Narmer_Palette.jpg
-        author: unbekannt
-        licence: gemeinfrei
+      - type: text
+        text:
+          de: |
+            So zeigte sich ein König: Die **Palette des Narmer**, ist eine Steinplatte mit Bildern, um 3100 v. Chr. Auf einer Seite trägt König Narmer eine hohe Krone. Viel größer als die anderen, holt er mit einer Keule gegen einen knienden Gegner aus. So sollte man seine Macht sehen.
+
+            Ansehen: [Foto bei Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Narmer_Palette.jpg) und [Ägyptisches Museum Kairo](https://egymonuments.gov.eg/museums/egyptian-museum).
+          en: |
+            This is how a king had himself shown: the **Narmer Palette** is a stone slab with pictures from about 3100 BC. On one side King Narmer wears a tall crown. Much bigger than the others, he raises a mace against a kneeling enemy. This was to show his power.
+
+            Have a look: [photo on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Narmer_Palette.jpg) and [Egyptian Museum Cairo](https://egymonuments.gov.eg/en/museums/egyptian-museum).
       - type: single-choice
         id: monarchie-begriff
         text:
@@ -110,13 +104,6 @@ blocks:
         explanation:
           de: Die gerechte Ordnung der Welt, die der Pharao nach dem Glauben der Ägypter schützen musste.
           en: The just order of the world that, according to Egyptian belief, the pharaoh had to protect.
-      - type: note
-        title: { de: "Merke", en: "Remember" }
-        blocks:
-          - type: text
-            text:
-              de: "Monarchie bedeutet nicht automatisch, dass der Herrscher grausam ist. Es bedeutet nur: Einer herrscht. Wie viel Macht er hat, kann sehr verschieden sein."
-              en: Monarchy does not automatically mean that the ruler is cruel. It only means that one person rules. How much power they have can be very different.
   - type: section
     id: uebung
     title:
@@ -221,17 +208,13 @@ blocks:
       - type: text
         text:
           de: |
-            Auf der Checkliste der Hochkultur sind jetzt alle sieben Merkmale abgehakt: Fluss und Landwirtschaft, Arbeitsteilung, Herrscher, Verwaltung, Schrift, Religion und Bauwerke. Das Kapitel fragte: **Wer herrschte in Ägypten, und wer arbeitete für wen?** Der Pharao herrschte. Die Bauern arbeiteten für ihn. Die Beamten sammelten die Abgaben ein, und der Staat versorgte sie dafür.
+            Alle sieben Merkmale der Checkliste sind jetzt abgehakt. Und die Frage des Kapitels? Der Pharao herrschte, die Bauern arbeiteten für ihn.
 
-            Und warum gehorchten die Ägypter dem Pharao? Sie glaubten, dass er der Sohn der Götter war. Seine Beamten setzten seine Befehle durch. Und die Macht blieb in seiner Familie.
-
-            **Heute:** Auch heute gibt es Monarchien, zum Beispiel im Vereinigten Königreich und in Spanien. Dort haben die Monarchen aber kaum Macht, denn das Parlament entscheidet. Das ist eine Gruppe gewählter Menschen, die Gesetze beschließt. Der Pharao dagegen hatte die höchste Macht und sollte nach der Ordnung der Götter entscheiden.
+            **Heute:** Auch heute gibt es Monarchien, zum Beispiel im Vereinigten Königreich und in Spanien. Dort haben die Monarchen aber kaum Macht: Das Parlament, gewählte Menschen, beschließt die Gesetze. Der Pharao dagegen hatte die höchste Macht.
           en: |
-            All seven features on the checklist of an advanced civilisation are now ticked off: river and farming, division of labour, ruler, administration, writing, religion and great buildings. The chapter asked: **Who ruled in Egypt, and who worked for whom?** The pharaoh ruled. The farmers worked for him. The officials collected the taxes, and in return the state supplied them.
+            All seven features on the checklist are now ticked off. And the question of the chapter? The pharaoh ruled, the farmers worked for him.
 
-            And why did the Egyptians obey the pharaoh? They believed that he was the son of the gods. His officials enforced his orders. And the power stayed in his family.
-
-            **Today:** There are still monarchies today, for example in the United Kingdom and Spain. But there the monarchs have hardly any power, because the parliament decides. This is a group of elected people who make laws. The pharaoh, by contrast, had the highest power and was to decide according to the order of the gods.
+            **Today:** There are still monarchies today, for example in the United Kingdom and Spain. But there the monarchs have hardly any power: the parliament, elected people, makes the laws. The pharaoh, by contrast, had the highest power.
       - type: multiple-choice
         id: urteil-belege-pharao
         text:

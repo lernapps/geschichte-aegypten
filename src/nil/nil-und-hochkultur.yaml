@@ -18,8 +18,14 @@ blocks:
     blocks:
       - type: text
         text:
-          de: Wann lebten die alten Ägypter, früher oder später als die Menschen der Jungsteinzeit? Das zeigt der Zeitstrahl.
-          en: When did the ancient Egyptians live, earlier or later than the people of the New Stone Age? The timeline shows it.
+          de: |
+            Waren die alten Ägypter früher oder später dran als die Jungsteinzeit? Das zeigt der **Zeitstrahl**. Von links nach rechts vergeht die Zeit, die Farbfelder sind große Zeitabschnitte.
+
+            ≈ heißt: Hier ist Zeit ausgelassen. Der schwarze Balken zeigt Ägypten. „v. Chr.“ heißt „vor Christi Geburt“: Je größer die Zahl, desto länger ist es her. Anklicken musst du nichts.
+          en: |
+            Were the ancient Egyptians earlier or later than the New Stone Age? The **timeline** shows it. Time passes from left to right, the coloured boxes are long periods.
+
+            ≈ means that time is left out here. The black bar shows Egypt. “BC” means “before Christ”: the bigger the number, the longer ago it was. You do not need to click anything.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -28,11 +34,11 @@ blocks:
           frueher:
             - { name: { de: "Jungsteinzeit", en: "New Stone Age" }, jahr: -5500 }
           texte:
-            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: long timeline" }
+            massstab: { de: "Überblick: die ganze Geschichte", en: "Overview: all of history" }
             kaestchen: { de: "Ein Kästchen ist ein Jahr.", en: "One box is one year." }
             satz:
-              de: "Zeitstrahl: Ägypten von 3000 v. Chr. bis 30 v. Chr., nach der Jungsteinzeit und vor Griechenland und Rom."
-              en: "Timeline: Egypt from 3000 BC to 30 BC, after the New Stone Age and before Greece and Rome."
+              de: "Zeitstrahl: Ägypten von 3000 v. Chr. bis 30 v. Chr., in der Antike."
+              en: "Timeline: Egypt from 3000 BC to 30 BC, in ancient times."
             ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
             antike: { de: "Antike", en: "Ancient times" }
             mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
@@ -42,7 +48,7 @@ blocks:
             heute: { de: "heute", en: "today" }
             vChr: { de: "v. Chr.", en: "BC" }
             ereignisse: { de: "Eingetragen:", en: "Marked:" }
-            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+            davor: { de: "Zum Vergleich:", en: "For comparison:" }
             ausschnitt: { de: "Ausschnitt", en: "Close-up" }
         nojs:
           de: "Zeitstrahl: Ägypten liegt in der Antike, von etwa 3000 v. Chr. bis 30 v. Chr. Davor liegt die Jungsteinzeit (um 5500 v. Chr.)."
@@ -52,19 +58,19 @@ blocks:
           de: |
             **Leitfrage: Warum entstand ausgerechnet am Nil eine Hochkultur?**
 
-            **Sennu** ist ein erfundener Junge in Ägypten. Er will Schreiber werden und lebt mit seiner Familie am Nil.
+            **Sennu** ist ein erfundener Junge in Ägypten. Er will Schreiber werden.
 
-            Ringsum ist Wüste, und es regnet fast nie. Trotzdem wächst auf den Feldern am Fluss Getreide. Wie geht das?
+            Ringsum ist Wüste, und es regnet fast nie. Wo kann etwas wachsen? Das zeigt ein **Satellitenbild**, also Ägypten vom Weltall aus gesehen.
 
-            Wo in Ägypten kann etwas wachsen? Das zeigt das Bild aus dem Weltall.
+            Die Zahlen sind darunter erklärt. Das **Nildelta** ist der grüne Fächer, wo sich der Nil in viele Arme teilt.
           en: |
             **Key question: Why did an advanced civilisation grow up on the Nile of all places?**
 
-            **Sennu** is an invented boy in Egypt. He wants to become a scribe and lives with his family on the Nile.
+            **Sennu** is an invented boy in Egypt. He wants to become a scribe.
 
-            All around is desert, and it almost never rains. Still, grain grows in the fields by the river. How is that possible?
+            All around is desert, and it almost never rains. Where can anything grow? A **satellite picture** shows it, that is, Egypt seen from space.
 
-            Where in Egypt can anything grow? The picture from space shows it.
+            The numbers are explained below it. The **Nile delta** is the green fan where the Nile splits into many arms.
       - type: labelled-figure
         image: images/nil-aus-dem-all.jpg
         alt:
@@ -96,7 +102,9 @@ blocks:
 
             Das Wasser sollte länger auf den Feldern bleiben. Deshalb leiteten die Bauern es in Kanäle. Das nennt man **Bewässerung**.
 
-            Wann säten und ernteten die Bauern? Die Tabelle zeigt ihr Jahr.
+            Die Nilflut war nicht jedes Jahr gleich stark. War sie schwach oder blieb sie aus, wuchs wenig, und Hunger drohte. Deshalb legten die Menschen in guten Jahren Vorräte an.
+
+            Die Tabelle zeigt ihr Jahr.
           en: |
             The **Nile** is a very long river. Every year at the same time its water rises and spills over its banks. This is the **Nile flood**.
 
@@ -104,7 +112,9 @@ blocks:
 
             The water was meant to stay on the fields longer. So the farmers led it into canals. This is called **irrigation**.
 
-            When did the farmers sow and harvest? The table shows their year.
+            The flood was not equally strong every year. If it was weak or failed, little grew and hunger threatened. So people stored supplies in good years.
+
+            The table shows their year.
       - type: table
         caption: { de: "Das Jahr am Nil in drei Jahreszeiten", en: "The year on the Nile in three seasons" }
         header:
@@ -150,17 +160,13 @@ blocks:
 
             Deshalb entstanden neue Berufe: Handwerker stellten Dinge her, Beamte verwalteten die Vorräte, Schreiber führten Listen. So wuchs ein **Staat**: Ein Herrscher und seine Beamten bestimmen für das ganze Land.
 
-            Eine **Hochkultur** ist eine frühe Gesellschaft mit einem Staat. Ihre Merkmale sind: Fluss und Landwirtschaft, Arbeitsteilung, Herrscher, Verwaltung, Schrift, Religion und große Bauwerke.
-
-            Diese **Checkliste der Hochkultur** prüfen wir für Ägypten. Ist ein Merkmal dort gefunden, nennen wir es „abgehakt“. Anklicken musst du nichts. Das erste ist schon abgehakt: **Fluss und Landwirtschaft**.
+            So eine frühe Gesellschaft mit einem Staat heißt **Hochkultur**. Ihre Merkmale stehen unten: Das ist die **Checkliste der Hochkultur**. Ein Merkmal, das wir in Ägypten finden, haken wir im Kopf ab. Das erste ist schon abgehakt: **Fluss und Landwirtschaft**.
           en: |
             This is how the advanced civilisation began: because the harvests were big, the farmers had more grain than they ate themselves. Other people could live on it too.
 
             So new jobs appeared: craftspeople made things, officials managed the supplies, scribes kept lists. This is how a **state** grew: a ruler and their officials decide for the whole land.
 
-            An **advanced civilisation** is an early society with a state. Its features are: river and farming, division of labour, ruler, administration, writing, religion and great buildings.
-
-            We check this **checklist of an advanced civilisation** for Egypt. When we have found a feature there, we call it “ticked off”. You do not need to click anything. The first one is already ticked off: **river and farming**.
+            Such an early society with a state is called an **advanced civilisation**. Its features are listed below: this is the **checklist**. When we find a feature in Egypt, we tick it off in our heads. The first is already ticked off: **river and farming**.
       - type: definition
         term: { de: "Nilflut", en: "Nile flood" }
         explanation:

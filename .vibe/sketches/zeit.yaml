@@ -6,11 +6,11 @@
     frueher:
       - { name: { de: Jungsteinzeit, en: New Stone Age }, jahr: -5500 }
     texte:
-      massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: long timeline" }
+      massstab: { de: "Überblick: die ganze Geschichte", en: "Overview: all of history" }
       kaestchen: { de: "Ein Kästchen ist ein Jahr.", en: "One box is one year." }
       satz:
-        de: "Zeitstrahl: Ägypten von 3000 v. Chr. bis 30 v. Chr., nach der Jungsteinzeit und vor Griechenland und Rom."
-        en: "Timeline: Egypt from 3000 BC to 30 BC, after the New Stone Age and before Greece and Rome."
+        de: "Zeitstrahl: Ägypten von 3000 v. Chr. bis 30 v. Chr., in der Antike."
+        en: "Timeline: Egypt from 3000 BC to 30 BC, in ancient times."
       ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
       antike: { de: "Antike", en: "Ancient times" }
       mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
@@ -20,7 +20,7 @@
       heute: { de: "heute", en: "today" }
       vChr: { de: "v. Chr.", en: "BC" }
       ereignisse: { de: "Eingetragen:", en: "Marked:" }
-      davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+      davor: { de: "Zum Vergleich:", en: "For comparison:" }
   nojs:
     de: "Zeitstrahl: Ägypten liegt in der Antike, von etwa 3000 v. Chr. bis 30 v. Chr. Davor liegt die Jungsteinzeit (um 5500 v. Chr.)."
     en: "Timeline: Egypt lies in ancient times, from about 3000 BC to 30 BC. Before it comes the New Stone Age (about 5500 BC)."

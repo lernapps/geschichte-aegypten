@@ -21,15 +21,15 @@ blocks:
           de: |
             **Leitfrage: Warum war die Schrift für die Hochkultur so wichtig?**
 
-            Sennu sitzt im Schatten und übt. Mit einem Schilfrohr malt er kleine Bilder auf ein Stück **Papyrus**. Darauf schreibt man, und gemacht wird er aus der Papyruspflanze.
+            Sennu sitzt im Schatten. Mit einem Schilfrohr malt er kleine Bilder auf ein Stück **Papyrus**. Darauf schreibt man, und gemacht wird er aus der Papyruspflanze.
 
-            Schreiben ist schwer. Trotzdem will Sennu es lernen, denn Schreiber ist ein guter Beruf.
+            Schreiben ist schwer, aber Schreiber ist ein guter Beruf.
           en: |
             **Key question: Why was writing so important for the advanced civilisation?**
 
-            Sennu sits in the shade and practises. With a reed he paints small pictures on a piece of **papyrus**. People write on it, and it is made from the papyrus plant.
+            Sennu sits in the shade. With a reed he paints small pictures on a piece of **papyrus**. People write on it, and it is made from the papyrus plant.
 
-            Writing is hard. Still, Sennu wants to learn it, because being a scribe is a good job.
+            Writing is hard, but being a scribe is a good job.
   - type: section
     id: erklaerung
     title:
@@ -47,7 +47,7 @@ blocks:
 
             Schreiber schrieben mit Tinte und Schilfrohr auf Papyrus, meist in einer einfacheren Schreibschrift mit denselben Grundzeichen. Steinmetze meißelten Hieroglyphen in die Wände von Tempeln und Gräbern.
 
-            Welches Bild steht für welchen Laut? Das zeigt die Tabelle.
+            Welches Bild steht für welchen Laut? Das zeigt die Tabelle. Die Eule steht für M, nicht für E.
           en: |
             The Egyptian script is called **hieroglyphs**. It is a picture script.
 
@@ -57,7 +57,7 @@ blocks:
 
             Scribes wrote with ink and a reed on papyrus, mostly in a simpler cursive script based on the same signs. Stonemasons carved hieroglyphs into the walls of temples and tombs.
 
-            Which picture stands for which sound? The table shows it.
+            Which picture stands for which sound? The table shows it. The owl stands for M, not for O.
       - type: table
         caption: { de: "Zeichen für Laute und ihre Bilder", en: "Signs for sounds and their pictures" }
         header:
@@ -106,8 +106,8 @@ blocks:
           de: "Ein dunkler Stein mit drei Streifen Schrift. Oben sind Bildzeichen, darunter eine geschwungene Schrift, ganz unten griechische Buchstaben."
           en: "A dark stone with three bands of writing. At the top are picture signs, below them a flowing script, at the bottom Greek letters."
         caption:
-          de: "Der Stein von Rosette ist eine Quelle: ein Überrest aus der Zeit der Pharaonen. Er trägt denselben Text in drei Schriften. Was wissen wir über ihn? Darauf antwortet das Quellenkärtchen."
-          en: "The Rosetta Stone is a source: remains from the time of the pharaohs. It carries the same text in three scripts. What do we know about it? The source card answers this."
+          de: "Der Stein von Rosette ist eine Quelle: ein Überrest aus der Zeit der Pharaonen. Er trägt denselben Text in drei Schriften. Was wissen wir über ihn? Das sagt das Quellenkärtchen: links die Frage, rechts die Antwort."
+          en: "The Rosetta Stone is a source: remains from the time of the pharaohs. It carries the same text in three scripts. What do we know about it? The source card tells us: question on the left, answer on the right."
         source: "https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG"
         author: Hans Hillewaert (Bild verkleinert)
         licence: CC-BY-SA-4.0

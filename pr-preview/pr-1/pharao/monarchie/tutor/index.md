@@ -61,7 +61,7 @@ Außerdem galt: Wer dem Pharao widersprach, widersprach den Göttern.
 
 Allein konnte der Pharao seinen Willen aber nicht im ganzen Land durchsetzen. Dafür sorgten der Wesir und die Beamten. Damit sind die Merkmale **Herrscher** und **Verwaltung** abgehakt.
 
-Bild: Zwei Seiten einer Steinplatte mit Reliefs. Links ein König mit hoher weißer Krone, der mit erhobener Keule einen knienden Gegner schlägt. Rechts Tiere mit langen Hälsen, Männer und Zeichen. Bildunterschrift: Wie ließ sich ein König darstellen? Diese Steinplatte mit Bildern, um 3100 v. Chr., heißt „Palette des Narmer“, nach dem König Narmer, den sie zeigt. Der König ist größer als alle anderen und besiegt seinen Gegner: So sollte man seine Macht sehen. Die Platte ist eine Quelle für das Bild des Herrschers. Herkunft des Fotos ungeprüft.
+Bild: Zwei Seiten einer Steinplatte mit Reliefs. Links ein König mit hoher weißer Krone, der mit erhobener Keule einen knienden Gegner schlägt. Rechts Tiere mit langen Hälsen, Männer und Zeichen. Bildunterschrift: Wie ließ sich ein König darstellen? Diese Steinplatte mit Bildern, um 3100 v. Chr., heißt „Palette des Narmer“, nach dem König Narmer, den sie zeigt. Der König ist größer als alle anderen und besiegt seinen Gegner: So sollte man seine Macht sehen. Die Platte ist eine Quelle für das Bild des Herrschers.
 
 - Aufgabe `monarchie-begriff` (unten)
 
@@ -92,6 +92,8 @@ Und warum gehorchten die Ägypter dem Pharao? Sie glaubten, dass er der Sohn der
 - Aufgabe `urteil-belege-pharao` (unten)
 
 - Aufgabe `urteil-antwort-pharao` (unten)
+
+- Aufgabe `pharao-bauern-lage` (unten)
 
 ### Aufgabe monarchie-begriff
 
@@ -158,3 +160,16 @@ Und warum gehorchten die Ägypter dem Pharao? Sie glaubten, dass er der Sohn der
 - Lösung: Das Land gilt als Besitz des Pharaos, und Beamte setzen seine Forderungen durch.
 - Erklärung: Die Gesellschaft war eine Pyramide. Oben stand der Pharao als Monarch, unten arbeiteten die meisten Menschen.
 - Link: [../?via=tutor#urteil-antwort-pharao](../?via=tutor#urteil-antwort-pharao)
+
+### Aufgabe pharao-bauern-lage
+
+- Aufgabe: Beschreibe in eigenen Worten, wie die Lage der Bauern war und warum sie für den Pharao arbeiteten und Abgaben zahlten.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Ich beschreibe die Lage: Die Bauern waren die meisten Menschen, standen unten und bestimmten wenig. Quelle: [/pharao/pharao-und-gesellschaft/#erklaerung](../../../pharao/pharao-und-gesellschaft/#erklaerung)
+  - P2 (Inhalt) Ich erkläre: Das Land galt als Besitz des Pharaos, und Abgaben und Dienst waren Pflicht. Quelle: [/pharao/pharao-und-gesellschaft/#erklaerung](../../../pharao/pharao-und-gesellschaft/#erklaerung)
+  - P3 (Inhalt) Ich nenne den Glauben: Der Pharao galt als Sohn der Götter und sollte Land und Menschen schützen. Quelle: [/pharao/monarchie/#erklaerung](../../../pharao/monarchie/#erklaerung)
+  - P4 (Inhalt) Ich sage, dass Beamte die Befehle des Pharaos durchsetzten. Quelle: [/pharao/monarchie/#erklaerung](../../../pharao/monarchie/#erklaerung)
+- Musterantwort: Die Bauern waren die meisten Menschen. Sie standen unten und bestimmten wenig. Das Land galt als Besitz des Pharaos, deshalb mussten sie Abgaben liefern und Dienst leisten. Beamte setzten das durch. Außerdem galt der Pharao als Sohn der Götter. Er sollte für gute Ernten, Gerechtigkeit und Schutz sorgen.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#pharao-bauern-lage](../?via=tutor#pharao-bauern-lage)

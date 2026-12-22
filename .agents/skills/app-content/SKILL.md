@@ -27,7 +27,7 @@ Lernlandkarte Geschichte (`map/geschichte.yaml` in lernapps/apps), Strang `urges
 
 - Jede Seite: Abschnitte `einstieg` (Leitfrage fett am Anfang, Szene mit Sennu), `erklaerung` (Text, Figur oder Tabelle, `definition`), `uebung` (mindestens vier Übungen verschiedener Art). Letzte Seite eines Kapitels: Abschnitt `rueckblick` mit Urteil (Belege als `multiple-choice`, Antwort als `single-choice`).
 - Die erste inhaltliche Seite jedes Kapitels beginnt mit der `ZeitstrahlAnzeige` (G-01, `massstab: gross`, Abschnitt −3000 bis −30, früher: Jungsteinzeit). Ihr `texte`-Block steht in jeder Seite gleich.
-- Bilder: ausser dem Pyramiden-Schaubild nur Originale (NASA, Hunefer, Rosette, Nachbildung des Nacht-Wandbilds, Cheops, Tutanchamun, Narmer, Nachweise in den figure-Blöcken).
+- Bilder: ausser dem Pyramiden-Schaubild nur Originale (NASA, Hunefer, Rosette, Nachbildung des Nacht-Wandbilds, Cheops, Tutanchamun, Narmer, Nachweise in den figure-Blöcken). Ungeprüftes zu einem Bild steht als YAML-Kommentar beim Nachweis, nicht in der Unterschrift.
 - Die Checkliste der Hochkultur (sieben Merkmale) ist eine `table` auf `merkmale-hochkultur`; jede Seite sagt am Ende des Erklärteils, welches Merkmal „abgehakt“ ist.
 - Länge: höchstens 350 Wörter Lesetext je Seite, Text-Blöcke nie mehr als vier hintereinander.
 
@@ -40,6 +40,7 @@ Lernlandkarte Geschichte (`map/geschichte.yaml` in lernapps/apps), Strang `urges
 - Reihenfolge (`ordering`): Kette von Ursache und Folge, ohne Zahlen (`merkmale-kette`, `pyramide-befehl`).
 - Zuordnen (`matching`): Beispiel zu Merkmal (`merkmale-beispiele`), Zahl am Bild zu Name (`pyramide-stufen`, `nil-karte`, mit `legend: false`).
 - Auswahl (`single-choice`, `multiple-choice`, `true-false`): immer mit `info` je Option; Fehlvorstellungen: Sklaven bauten die Pyramiden, Regen im Nilland, Monarchie wird gewählt.
+- Offene Aufgabe (`open-task`): am Ende eines Kapitels, in dem die Lage einer Gruppe zu erklären ist (`pharao-bauern-lage` auf `monarchie`); Musterantwort nur mit Gründen aus dem Kapitel.
 - Zahl (`number`): `leistungen-tage` mit Rückmeldung zur Fehlzahl 360.
 - Quelle oder Darstellung: `hiero-quelle`; Quellenkärtchen als `table` mit `rowHeaders` (Was? Wer? Wann? Für wen? Warum? Überrest oder Tradition?).
 
@@ -49,7 +50,7 @@ Lernlandkarte Geschichte (`map/geschichte.yaml` in lernapps/apps), Strang `urges
 
 ## Sources
 
-Lernlandkarte (`map/geschichte.yaml`) und `.vibe/research-geschichte.md` in lernapps/apps; Fakten mit allgemein bekannter Fachliteratur geprüft (Kalender mit 12 mal 30 und 5 Tagen, Cheops-Pyramide um 2600 v. Chr. und rund 146 m, Stein von Rosette um 196 v. Chr., gefunden 1799, entziffert 1822, Totengericht mit Herzwägung). Bilder von Wikimedia Commons: Nil aus dem All (NASA, gemeinfrei), Totengericht aus dem Totenbuch des Hunefer (gemeinfrei), Stein von Rosette (Hans Hillewaert, CC BY-SA 4.0). Das Zitat aus dem Totenbuch ist eine eigene Nacherzählung und so gekennzeichnet. Nicht geprüft: Einzelheiten der Zuordnung des Hunefer-Bildes (Horus führt den Toten) gegen die Sammlung des British Museum.
+Lernlandkarte (`map/geschichte.yaml`) und `.vibe/research-geschichte.md` in lernapps/apps; Fakten mit allgemein bekannter Fachliteratur geprüft (Kalender mit 12 mal 30 und 5 Tagen, Cheops-Pyramide um 2560 v. Chr. und rund 146 m, Stein von Rosette um 196 v. Chr., gefunden 1799, entziffert 1822, Totengericht mit Herzwägung). Bilder von Wikimedia Commons: Nil aus dem All (NASA, gemeinfrei), Totengericht aus dem Totenbuch des Hunefer (gemeinfrei), Stein von Rosette (Hans Hillewaert, CC BY-SA 4.0). Das Zitat aus dem Totenbuch ist eine eigene Nacherzählung und so gekennzeichnet. Nicht geprüft: Einzelheiten der Zuordnung des Hunefer-Bildes (Horus führt den Toten) gegen die Sammlung des British Museum; die Herkunft des Fotos der Narmer-Palette.
 
 ## Adding a chapter or round
 

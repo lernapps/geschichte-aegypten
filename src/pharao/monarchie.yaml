@@ -61,8 +61,9 @@ blocks:
           de: Zwei Seiten einer Steinplatte mit Reliefs. Links ein König mit hoher weißer Krone, der mit erhobener Keule einen knienden Gegner schlägt. Rechts Tiere mit langen Hälsen, Männer und Zeichen.
           en: Two sides of a stone slab with reliefs. On the left a king with a tall white crown who strikes a kneeling enemy with a raised mace. On the right animals with long necks, men and signs.
         caption:
-          de: "Wie ließ sich ein König darstellen? Diese Steinplatte mit Bildern, um 3100 v. Chr., heißt „Palette des Narmer“, nach dem König Narmer, den sie zeigt. Der König ist größer als alle anderen und besiegt seinen Gegner: So sollte man seine Macht sehen. Die Platte ist eine Quelle für das Bild des Herrschers. Herkunft des Fotos ungeprüft."
-          en: "How did a king have himself shown? This stone slab with pictures, from about 3100 BC, is called the “Narmer Palette”, after King Narmer whom it shows. The king is bigger than everyone else and defeats his enemy: this was to show his power. The slab is a source for the image of the ruler. Origin of the photo not checked."
+          de: "Wie ließ sich ein König darstellen? Diese Steinplatte mit Bildern, um 3100 v. Chr., heißt „Palette des Narmer“, nach dem König Narmer, den sie zeigt. Der König ist größer als alle anderen und besiegt seinen Gegner: So sollte man seine Macht sehen. Die Platte ist eine Quelle für das Bild des Herrschers."
+          en: "How did a king have himself shown? This stone slab with pictures, from about 3100 BC, is called the “Narmer Palette”, after King Narmer whom it shows. The king is bigger than everyone else and defeats his enemy: this was to show his power. The slab is a source for the image of the ruler."
+        # Herkunft des Fotos ungeprüft.
         source: https://commons.wikimedia.org/wiki/File:Narmer_Palette.jpg
         author: unbekannt
         licence: gemeinfrei
@@ -295,3 +296,28 @@ blocks:
         explanation:
           de: Die Gesellschaft war eine Pyramide. Oben stand der Pharao als Monarch, unten arbeiteten die meisten Menschen.
           en: Society was a pyramid. At the top stood the pharaoh as monarch, at the bottom most people worked.
+      - type: open-task
+        id: pharao-bauern-lage
+        task:
+          de: "Beschreibe in eigenen Worten, wie die Lage der Bauern war und warum sie für den Pharao arbeiteten und Abgaben zahlten."
+          en: "Describe in your own words what the situation of the farmers was like and why they worked for the pharaoh and paid taxes."
+        points:
+          - text:
+              de: "Ich beschreibe die Lage: Die Bauern waren die meisten Menschen, standen unten und bestimmten wenig."
+              en: "I describe the situation: the farmers were most of the people, stood at the bottom and decided little."
+            source: /pharao/pharao-und-gesellschaft/#erklaerung
+          - text:
+              de: "Ich erkläre: Das Land galt als Besitz des Pharaos, und Abgaben und Dienst waren Pflicht."
+              en: "I explain: the land counted as the pharaoh's property, and taxes and service were a duty."
+            source: /pharao/pharao-und-gesellschaft/#erklaerung
+          - text:
+              de: "Ich nenne den Glauben: Der Pharao galt als Sohn der Götter und sollte Land und Menschen schützen."
+              en: "I name the belief: the pharaoh counted as a son of the gods and was to protect the land and the people."
+            source: /pharao/monarchie/#erklaerung
+          - text:
+              de: "Ich sage, dass Beamte die Befehle des Pharaos durchsetzten."
+              en: "I say that officials enforced the pharaoh's orders."
+            source: /pharao/monarchie/#erklaerung
+        solution:
+          de: "Die Bauern waren die meisten Menschen. Sie standen unten und bestimmten wenig. Das Land galt als Besitz des Pharaos, deshalb mussten sie Abgaben liefern und Dienst leisten. Beamte setzten das durch. Außerdem galt der Pharao als Sohn der Götter. Er sollte für gute Ernten, Gerechtigkeit und Schutz sorgen."
+          en: "The farmers were most of the people. They stood at the bottom and decided little. The land counted as the pharaoh's property, so they had to deliver taxes and do service. Officials enforced this. What is more, the pharaoh counted as a son of the gods. He was to provide good harvests, justice and protection."

@@ -55,25 +55,21 @@ In Egypt **one single person** ruled: the pharaoh. Such a form of government is 
 
 How did the pharaoh justify his power? With the gods: he counted as a son of the gods. He was also called “god in human form” or “son of Ra”.
 
-He was to protect the **Maat**, the just order of the world. It included good harvests, justice and protection from enemies.
+He was to protect the **Maat**, the just order of the world which, people believed, the gods had created. It included good harvests, justice and protection from enemies.
 
-People wished for all of this. This is why they obeyed the pharaoh.
-
-What is more, whoever contradicted the pharaoh contradicted the gods.
+People wished for this and obeyed. What is more, whoever contradicted the pharaoh contradicted the gods.
 
 But the pharaoh could not carry out his will all over the land on his own. The vizier and the officials saw to that. With this the features **ruler** and **administration** are ticked off.
 
-Picture: Two sides of a stone slab with reliefs. On the left a king with a tall white crown who strikes a kneeling enemy with a raised mace. On the right animals with long necks, men and signs. Caption: How did a king have himself shown? This stone slab with pictures, from about 3100 BC, is called the “Narmer Palette”, after King Narmer whom it shows. The king is bigger than everyone else and defeats his enemy: this was to show his power. The slab is a source for the image of the ruler.
+This is how a king had himself shown: the **Narmer Palette** is a stone slab with pictures from about 3100 BC. On one side King Narmer wears a tall crown. Much bigger than the others, he raises a mace against a kneeling enemy. This was to show his power.
+
+Have a look: [photo on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Narmer_Palette.jpg) and [Egyptian Museum Cairo](https://egymonuments.gov.eg/en/museums/egyptian-museum).
 
 - Exercise `monarchie-begriff` (below)
 
 - **Monarchy**: A form of government in which one single person rules, usually for life and by inheritance, for example a king or pharaoh.
 
 - **Maat**: The just order of the world that, according to Egyptian belief, the pharaoh had to protect.
-
-**Remember: Remember**
-
-Monarchy does not automatically mean that the ruler is cruel. It only means that one person rules. How much power they have can be very different.
 
 ### Practise
 
@@ -85,11 +81,9 @@ Monarchy does not automatically mean that the ruler is cruel. It only means that
 
 ### Looking back and today
 
-All seven features on the checklist of an advanced civilisation are now ticked off: river and farming, division of labour, ruler, administration, writing, religion and great buildings. The chapter asked: **Who ruled in Egypt, and who worked for whom?** The pharaoh ruled. The farmers worked for him. The officials collected the taxes, and in return the state supplied them.
+All seven features on the checklist are now ticked off. And the question of the chapter? The pharaoh ruled, the farmers worked for him.
 
-And why did the Egyptians obey the pharaoh? They believed that he was the son of the gods. His officials enforced his orders. And the power stayed in his family.
-
-**Today:** There are still monarchies today, for example in the United Kingdom and Spain. But there the monarchs have hardly any power, because the parliament decides. This is a group of elected people who make laws. The pharaoh, by contrast, had the highest power and was to decide according to the order of the gods.
+**Today:** There are still monarchies today, for example in the United Kingdom and Spain. But there the monarchs have hardly any power: the parliament, elected people, makes the laws. The pharaoh, by contrast, had the highest power.
 
 - Exercise `urteil-belege-pharao` (below)
 

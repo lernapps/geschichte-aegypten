@@ -47,9 +47,9 @@ Describe the Egyptians' ideas of gods and the afterlife and explain why they bui
 
 **Key question: Why did the Egyptians build tombs and pyramids?**
 
-Sennu brings papyrus to his teacher in the temple. It smells of incense, a sweet-smelling smoke. Priests set out food for the god. Sennu asks: “Does the god live here?” A priest answers: “Yes, the temple is his house. We look after him so that he helps us.”
+Sennu brings papyrus to his teacher in the temple. It smells of incense, a sweet smoke. Priests set out food for the god. Sennu asks: “Does the god live here?” A priest answers: “Yes, the temple is his house. We look after him so that he helps us.”
 
-For the Egyptians the world was full of gods. They also believed in a life after death, the **afterlife**. It was as important to them as life here.
+The Egyptians also believed in a life after death, the **afterlife**.
 
 ### Gods and the judgement of the dead
 
@@ -57,7 +57,7 @@ The Egyptians believed in many gods, and each had a task. **Ra** was the sun god
 
 The Egyptians believed that whoever died came before a judgement of the dead. There the heart was weighed. If it was as light as the feather of truth, the dead person could live on in the afterlife.
 
-For this, however, the body had to be preserved. This is why it was made into a **mummy**. People also put **grave goods** into the tomb: food, jewellery and things of everyday life.
+For this the body had to be preserved. This is why it was made into a **mummy**. People also put **grave goods** into the tomb: food, jewellery and things of everyday life.
 
 - **Afterlife**: The life after death that the Egyptians believed in.
 
@@ -65,7 +65,7 @@ Picture: A painted papyrus. On the left a man in a white robe walks behind a fal
 
 - **Judgement of the dead**: According to Egyptian belief, gods checked after death whether a person had lived well. For this the heart was weighed.
 
-Who had the picture painted, when and what for?
+Who had the picture painted, when and what for? Look it up in the source card.
 
 Source card for the Book of the Dead of Hunefer:
 - What? | A papyrus roll with spells and pictures for the afterlife
@@ -83,9 +83,11 @@ What was a dead person to say before the judgement? Here is a retelling, not a w
 >
 > – Retelling after the Book of the Dead (an account), Spell number 125: the dead person declares that they have done no wrong, after 1550 BC
 
-The sentences show that belief decided how people should live. Whoever wanted to live on in the afterlife was not to steal and not to lie.
+So belief decided how people should live.
 
 The pharaohs, too, wanted to live on in the afterlife. Their tomb was to protect the body and secure the way into the afterlife. So in the Old Kingdom, in early times, they had themselves buried in huge **pyramids**, for example Pharaoh Khufu around 2560 BC. Later, tombs were cut into the rock.
+
+The picture of the judgement shows what people believed, not what happened. And it does not tell us whether everyone had such a scroll.
 
 With this the feature **religion** is ticked off.
 

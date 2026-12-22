@@ -47,9 +47,9 @@ Erklären, wie die Ägypter mit Hieroglyphen schrieben und warum Schrift für ei
 
 **Leitfrage: Warum war die Schrift für die Hochkultur so wichtig?**
 
-Sennu sitzt im Schatten und übt. Mit einem Schilfrohr malt er kleine Bilder auf ein Stück **Papyrus**. Darauf schreibt man, und gemacht wird er aus der Papyruspflanze.
+Sennu sitzt im Schatten. Mit einem Schilfrohr malt er kleine Bilder auf ein Stück **Papyrus**. Darauf schreibt man, und gemacht wird er aus der Papyruspflanze.
 
-Schreiben ist schwer. Trotzdem will Sennu es lernen, denn Schreiber ist ein guter Beruf.
+Schreiben ist schwer, aber Schreiber ist ein guter Beruf.
 
 ### Bilder, die Laute sind
 
@@ -61,7 +61,7 @@ Der Name eines Pharaos stand in einem ovalen Ring, der **Kartusche**.
 
 Schreiber schrieben mit Tinte und Schilfrohr auf Papyrus, meist in einer einfacheren Schreibschrift mit denselben Grundzeichen. Steinmetze meißelten Hieroglyphen in die Wände von Tempeln und Gräbern.
 
-Welches Bild steht für welchen Laut? Das zeigt die Tabelle.
+Welches Bild steht für welchen Laut? Das zeigt die Tabelle. Die Eule steht für M, nicht für E.
 
 Zeichen für Laute und ihre Bilder:
 - Laut | Bild des Zeichens
@@ -87,7 +87,7 @@ Der Name Dan hat die Laute D, A und N. Du schreibst also Hand, Geier, Wasserlini
 
 - **Kartusche**: Ein ovaler Ring um den Namen eines Pharaos in Hieroglyphen.
 
-Bild: Ein dunkler Stein mit drei Streifen Schrift. Oben sind Bildzeichen, darunter eine geschwungene Schrift, ganz unten griechische Buchstaben. Bildunterschrift: Der Stein von Rosette ist eine Quelle: ein Überrest aus der Zeit der Pharaonen. Er trägt denselben Text in drei Schriften. Was wissen wir über ihn? Darauf antwortet das Quellenkärtchen.
+Bild: Ein dunkler Stein mit drei Streifen Schrift. Oben sind Bildzeichen, darunter eine geschwungene Schrift, ganz unten griechische Buchstaben. Bildunterschrift: Der Stein von Rosette ist eine Quelle: ein Überrest aus der Zeit der Pharaonen. Er trägt denselben Text in drei Schriften. Was wissen wir über ihn? Das sagt das Quellenkärtchen: links die Frage, rechts die Antwort.
 
 - **Quelle**: Etwas, das aus der Zeit stammt, über die man etwas wissen will. Ein Überrest ist einfach übrig geblieben. Eine Tradition wurde erzählt, um an etwas zu erinnern. Eine Darstellung dagegen entsteht später und erklärt diese Zeit.
 

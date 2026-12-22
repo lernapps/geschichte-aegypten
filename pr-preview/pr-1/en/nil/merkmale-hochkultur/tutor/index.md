@@ -71,7 +71,9 @@ Seven features of an advanced civilisation, that is, an early society with a sta
 
 An **advanced civilisation** has many of these features at the same time. A village of farmers has only the first.
 
-In this chapter you find four features in Egypt and tick them off in your head: **river and farming**, **division of labour**, **writing** and **great buildings**. You do not need to click anything. Ruler, administration and religion follow in the next chapter.
+The larger a state is, the more stores and taxes there are. Nobody can keep them all in their head. So it needs administration and writing.
+
+In this chapter you find four features in Egypt and tick them off in your head: **river and farming**, **division of labour**, **writing** and **great buildings**. Ruler, administration and religion follow in the next chapter.
 
 - **Surplus**: More than you need yourself, for example more grain than the farmers eat.
 

@@ -47,9 +47,9 @@ Die Götter- und Jenseitsvorstellungen der Ägypter beschreiben und erklären, w
 
 **Leitfrage: Warum bauten die Ägypter Gräber und Pyramiden?**
 
-Sennu bringt seinem Lehrer Papyrus in den Tempel. Dort riecht es nach Weihrauch, einem Räucherwerk. Priester stellen dem Gott Essen hin. Sennu fragt: „Wohnt der Gott hier?“ Ein Priester antwortet: „Ja, der Tempel ist sein Haus. Wir versorgen ihn, damit er uns hilft.“
+Sennu bringt seinem Lehrer Papyrus in den Tempel. Dort duftet Weihrauch, ein Räucherwerk. Priester stellen dem Gott Essen hin. Sennu fragt: „Wohnt der Gott hier?“ Ein Priester antwortet: „Ja, der Tempel ist sein Haus. Wir versorgen ihn, damit er uns hilft.“
 
-Für die Ägypter war die Welt voller Götter. Auch an ein Leben nach dem Tod glaubten sie, das **Jenseits**. Es war ihnen so wichtig wie das Leben hier.
+Die Ägypter glaubten auch an ein Leben nach dem Tod, das **Jenseits**.
 
 ### Götter und Totengericht
 
@@ -57,7 +57,7 @@ Die Ägypter glaubten an viele Götter, und jeder hatte seine Aufgabe. **Re** wa
 
 Die Ägypter glaubten: Wer starb, kam vor ein Totengericht. Dort wurde sein Herz gewogen. War es so leicht wie die Feder der Wahrheit, durfte der Tote im Jenseits weiterleben.
 
-Dafür musste aber der Körper erhalten bleiben. Deshalb machte man aus ihm eine **Mumie**. Ins Grab legte man außerdem **Grabbeigaben**: Essen, Schmuck und Dinge des Alltags.
+Dafür musste der Körper erhalten bleiben. Deshalb machte man aus ihm eine **Mumie**. Ins Grab legte man außerdem **Grabbeigaben**: Essen, Schmuck und Dinge des Alltags.
 
 - **Jenseits**: Das Leben nach dem Tod, an das die Ägypter glaubten.
 
@@ -65,7 +65,7 @@ Bild: Ein bemalter Papyrus. Links geht ein Mann in einem weißen Kleid, hinter e
 
 - **Totengericht**: Nach dem Glauben der Ägypter prüften Götter nach dem Tod, ob ein Mensch gut gelebt hatte. Dabei wog man sein Herz.
 
-Wer ließ das Bild malen, wann und wozu?
+Wer ließ das Bild malen, wann und wozu? Lies es im Quellenkärtchen nach.
 
 Quellenkärtchen zum Totenbuch des Hunefer:
 - Was? | Eine Papyrusrolle mit Sprüchen und Bildern für das Jenseits
@@ -83,9 +83,11 @@ Was sollte ein Toter vor dem Gericht sagen? Hier eine Nacherzählung, kein wört
 >
 > – Nacherzählung nach dem Totenbuch (eine Darstellung), Spruch Nummer 125: Der Tote versichert, nichts Böses getan zu haben, nach 1550 v. Chr.
 
-Die Sätze zeigen: Der Glaube bestimmte, wie die Menschen leben sollten. Wer im Jenseits weiterleben wollte, sollte nicht stehlen und nicht lügen.
+Der Glaube bestimmte also, wie man leben sollte.
 
 Auch die Pharaonen wollten im Jenseits weiterleben. Ihr Grab sollte den Körper schützen und den Weg ins Jenseits sichern. Im Alten Reich, also in früher Zeit, ließen sie sich deshalb in riesigen **Pyramiden** bestatten, zum Beispiel Pharao Cheops um 2560 v. Chr. Später baute man Gräber in den Fels.
+
+Das Bild vom Totengericht zeigt, was man glaubte, nicht was geschah. Und es sagt nichts darüber, ob alle so eine Rolle hatten.
 
 Damit ist das Merkmal **Religion** abgehakt.
 

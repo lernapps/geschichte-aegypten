@@ -55,25 +55,21 @@ In Ägypten herrschte **ein einziger Mensch**: der Pharao. Eine solche Herrschaf
 
 Womit begründete der Pharao seine Macht? Mit den Göttern: Er galt als Sohn der Götter. Man nannte ihn auch „Gott in Menschengestalt“ oder „Sohn des Re“.
 
-Er sollte die **Maat** schützen, die gerechte Ordnung der Welt. Dazu gehörten gute Ernten, Gerechtigkeit und Schutz vor Feinden.
+Er sollte die **Maat** schützen, die gerechte Ordnung der Welt, die nach dem Glauben die Götter geschaffen hatten. Dazu gehörten gute Ernten, Gerechtigkeit und Schutz vor Feinden.
 
-All das wünschten sich die Menschen. Deshalb gehorchten sie dem Pharao.
-
-Außerdem galt: Wer dem Pharao widersprach, widersprach den Göttern.
+Das wünschten sich die Menschen und gehorchten. Außerdem galt: Wer dem Pharao widersprach, widersprach den Göttern.
 
 Allein konnte der Pharao seinen Willen aber nicht im ganzen Land durchsetzen. Dafür sorgten der Wesir und die Beamten. Damit sind die Merkmale **Herrscher** und **Verwaltung** abgehakt.
 
-Bild: Zwei Seiten einer Steinplatte mit Reliefs. Links ein König mit hoher weißer Krone, der mit erhobener Keule einen knienden Gegner schlägt. Rechts Tiere mit langen Hälsen, Männer und Zeichen. Bildunterschrift: Wie ließ sich ein König darstellen? Diese Steinplatte mit Bildern, um 3100 v. Chr., heißt „Palette des Narmer“, nach dem König Narmer, den sie zeigt. Der König ist größer als alle anderen und besiegt seinen Gegner: So sollte man seine Macht sehen. Die Platte ist eine Quelle für das Bild des Herrschers.
+So zeigte sich ein König: Die **Palette des Narmer**, ist eine Steinplatte mit Bildern, um 3100 v. Chr. Auf einer Seite trägt König Narmer eine hohe Krone. Viel größer als die anderen, holt er mit einer Keule gegen einen knienden Gegner aus. So sollte man seine Macht sehen.
+
+Ansehen: [Foto bei Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Narmer_Palette.jpg) und [Ägyptisches Museum Kairo](https://egymonuments.gov.eg/museums/egyptian-museum).
 
 - Aufgabe `monarchie-begriff` (unten)
 
 - **Monarchie**: Eine Herrschaftsform, in der ein einziger Mensch herrscht, meist auf Lebenszeit und durch Erbe, zum Beispiel ein König oder Pharao.
 
 - **Maat**: Die gerechte Ordnung der Welt, die der Pharao nach dem Glauben der Ägypter schützen musste.
-
-**Merke: Merke**
-
-Monarchie bedeutet nicht automatisch, dass der Herrscher grausam ist. Es bedeutet nur: Einer herrscht. Wie viel Macht er hat, kann sehr verschieden sein.
 
 ### Üben
 
@@ -85,11 +81,9 @@ Monarchie bedeutet nicht automatisch, dass der Herrscher grausam ist. Es bedeute
 
 ### Rückblick und heute
 
-Auf der Checkliste der Hochkultur sind jetzt alle sieben Merkmale abgehakt: Fluss und Landwirtschaft, Arbeitsteilung, Herrscher, Verwaltung, Schrift, Religion und Bauwerke. Das Kapitel fragte: **Wer herrschte in Ägypten, und wer arbeitete für wen?** Der Pharao herrschte. Die Bauern arbeiteten für ihn. Die Beamten sammelten die Abgaben ein, und der Staat versorgte sie dafür.
+Alle sieben Merkmale der Checkliste sind jetzt abgehakt. Und die Frage des Kapitels? Der Pharao herrschte, die Bauern arbeiteten für ihn.
 
-Und warum gehorchten die Ägypter dem Pharao? Sie glaubten, dass er der Sohn der Götter war. Seine Beamten setzten seine Befehle durch. Und die Macht blieb in seiner Familie.
-
-**Heute:** Auch heute gibt es Monarchien, zum Beispiel im Vereinigten Königreich und in Spanien. Dort haben die Monarchen aber kaum Macht, denn das Parlament entscheidet. Das ist eine Gruppe gewählter Menschen, die Gesetze beschließt. Der Pharao dagegen hatte die höchste Macht und sollte nach der Ordnung der Götter entscheiden.
+**Heute:** Auch heute gibt es Monarchien, zum Beispiel im Vereinigten Königreich und in Spanien. Dort haben die Monarchen aber kaum Macht: Das Parlament, gewählte Menschen, beschließt die Gesetze. Der Pharao dagegen hatte die höchste Macht.
 
 - Aufgabe `urteil-belege-pharao` (unten)
 

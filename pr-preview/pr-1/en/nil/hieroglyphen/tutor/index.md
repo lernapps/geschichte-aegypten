@@ -47,9 +47,9 @@ Explain how the Egyptians wrote with hieroglyphs and why writing mattered for an
 
 **Key question: Why was writing so important for the advanced civilisation?**
 
-Sennu sits in the shade and practises. With a reed he paints small pictures on a piece of **papyrus**. People write on it, and it is made from the papyrus plant.
+Sennu sits in the shade. With a reed he paints small pictures on a piece of **papyrus**. People write on it, and it is made from the papyrus plant.
 
-Writing is hard. Still, Sennu wants to learn it, because being a scribe is a good job.
+Writing is hard, but being a scribe is a good job.
 
 ### Pictures that are sounds
 
@@ -61,7 +61,7 @@ The name of a pharaoh stood in an oval ring, the **cartouche**.
 
 Scribes wrote with ink and a reed on papyrus, mostly in a simpler cursive script based on the same signs. Stonemasons carved hieroglyphs into the walls of temples and tombs.
 
-Which picture stands for which sound? The table shows it.
+Which picture stands for which sound? The table shows it. The owl stands for M, not for O.
 
 Signs for sounds and their pictures:
 - Sound | Picture of the sign
@@ -87,7 +87,7 @@ The name Dan has the sounds D, A and N. So you write hand, vulture, water ripple
 
 - **Cartouche**: An oval ring around the name of a pharaoh in hieroglyphs.
 
-Picture: A dark stone with three bands of writing. At the top are picture signs, below them a flowing script, at the bottom Greek letters. Caption: The Rosetta Stone is a source: remains from the time of the pharaohs. It carries the same text in three scripts. What do we know about it? The source card answers this.
+Picture: A dark stone with three bands of writing. At the top are picture signs, below them a flowing script, at the bottom Greek letters. Caption: The Rosetta Stone is a source: remains from the time of the pharaohs. It carries the same text in three scripts. What do we know about it? The source card tells us: question on the left, answer on the right.
 
 - **Source**: Something that comes from the time you want to know about. Remains have simply been left over. A tradition was told so that people remember something. An account, by contrast, is made later and explains that time.
 

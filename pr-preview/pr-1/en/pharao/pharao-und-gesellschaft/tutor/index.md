@@ -45,21 +45,23 @@ Describe the rule of the pharaoh and the layers of Egyptian society as a pyramid
 
 ### Who tells you what to do?
 
-When did the people in this chapter live? The timeline shows you.
+When did the pharaohs live? Read it off the timeline.
 
-Interactive: Timeline: Egypt lies in ancient times, from about 3000 BC to 30 BC. Before it comes the New Stone Age (about 5500 BC).
+Interactive: Timeline: Egypt lies in ancient times, from about 3000 BC to 30 BC.
 
 **Key question: Who ruled in Egypt, and who worked for whom?**
 
-**Sennu** is an invented boy who wants to become a scribe in Egypt. Today he and his father, a farmer, bring their taxes to an official. The official checks them carefully, because he has orders to follow too.
+**Sennu** is an invented boy who wants to become a scribe in Egypt. Today he and his father, a farmer, bring their taxes to an official.
 
 Sennu wonders: Who owns the grain in the end? And who tells the official what to do? At the end of the line stands one single person: the **pharaoh**.
 
 ### The society pyramid
 
-A **society** is the order in which people live together. Part of it is: Who has which task, and who may decide what? In Egypt this order looked like a pyramid.
+A **society** is the order in which people live together. Who has which task, who may decide? In Egypt this order looked like a pyramid.
 
-Who had a lot of power, and how many people belonged to each layer? The diagram shows you.
+The **diagram** shows you: a pyramid of five layers.
+
+The numbers 1 to 5 are explained below it. ▲ and ▼ show where few and where most people are. You do not need to click anything.
 
 - **Taxes**: A part of the harvest or of what you own that you give to the state.
 
@@ -67,13 +69,13 @@ Picture: A pyramid of five layers. At the top is 1 the pharaoh, below him 2 the 
 
 The **pharaoh** was the king. He counted as a son of the gods and as the owner of the whole land. This is why he demanded a part of the harvest from the farmers. With it he supplied his state and had buildings built.
 
-The pharaoh could not run the large land on his own. For this he had the **vizier**, his highest official. The vizier ran the administration. The **high priests** stood at the head of the priests, who served the gods.
+The pharaoh could not run the large land on his own. For this he had the **vizier**, his highest official. The vizier ran the administration; the pharaoh decided who became vizier. The **high priests** stood at the head of the priests, who served the gods.
 
 **Officials** collected the taxes. **Scribes**, which is what Sennu wants to become, kept lists. That way the state knew who had handed over what. In return it supplied officials and scribes with grain. **Craftspeople** made things, **traders** exchanged goods.
 
 The farmers formed the widest layer. They fed the land but decided little. It was their duty to hand over a part of the harvest. They also had to do service for a time, that is, work for the pharaoh, for example on buildings.
 
-Why did they obey? The pharaoh counted as a son of the gods. He was to provide good harvests, justice and protection from enemies.
+The pyramid of society is only a picture. **The great pyramids of stone** were built mostly by farmers who did service for this. Slaves and prisoners of war were not most of the builders.
 
 - **Pharaoh**: The king of Egypt. He counted as a son of the gods.
 
@@ -90,12 +92,6 @@ Why did they obey? The pharaoh counted as a son of the gods. He was to provide g
 - Exercise `pyramide-bauern` (below)
 
 - Exercise `pyramide-sklaven` (below)
-
-**Who built the pyramids of stone?** Mostly farmers who did service for this for a time. Slaves and prisoners of war also worked in Egypt, but they were not most of the builders.
-
-**Remember: Remember**
-
-The society pyramid is a simplified picture of the order of society and not a building. The great pyramids of stone were built mostly by farmers.
 
 - Exercise `pyramide-befehl` (below)
 

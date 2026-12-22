@@ -71,7 +71,9 @@ Sieben Merkmale einer Hochkultur, also einer frühen Gesellschaft mit Staat:
 
 Eine **Hochkultur** hat viele dieser Merkmale zugleich. Ein Dorf mit Bauern hat nur das erste.
 
-In diesem Kapitel findest du vier Merkmale in Ägypten und hakst sie im Kopf ab: **Fluss und Landwirtschaft**, **Arbeitsteilung**, **Schrift** und **große Bauwerke**. Anklicken musst du nichts. Herrscher, Verwaltung und Religion folgen im nächsten Kapitel.
+Je größer ein Staat ist, desto mehr Vorräte und Abgaben gibt es. Niemand kann sie alle im Kopf behalten. Deshalb braucht er Verwaltung und Schrift.
+
+In diesem Kapitel findest du vier Merkmale in Ägypten und hakst sie im Kopf ab: **Fluss und Landwirtschaft**, **Arbeitsteilung**, **Schrift** und **große Bauwerke**. Herrscher, Verwaltung und Religion folgen im nächsten Kapitel.
 
 - **Überschuss**: Mehr, als man selbst braucht, zum Beispiel mehr Getreide, als die Bauern essen.
 

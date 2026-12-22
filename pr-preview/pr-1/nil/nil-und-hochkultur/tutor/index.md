@@ -45,17 +45,19 @@ Erklären, warum am Nil eine Hochkultur entstand und wie die Nilflut das Leben b
 
 ### Ein Jahr am Fluss
 
-Wann lebten die alten Ägypter, früher oder später als die Menschen der Jungsteinzeit? Das zeigt der Zeitstrahl.
+Waren die alten Ägypter früher oder später dran als die Jungsteinzeit? Das zeigt der **Zeitstrahl**. Von links nach rechts vergeht die Zeit, die Farbfelder sind große Zeitabschnitte.
+
+≈ heißt: Hier ist Zeit ausgelassen. Der schwarze Balken zeigt Ägypten. „v. Chr.“ heißt „vor Christi Geburt“: Je größer die Zahl, desto länger ist es her. Anklicken musst du nichts.
 
 Interaktiv: Zeitstrahl: Ägypten liegt in der Antike, von etwa 3000 v. Chr. bis 30 v. Chr. Davor liegt die Jungsteinzeit (um 5500 v. Chr.).
 
 **Leitfrage: Warum entstand ausgerechnet am Nil eine Hochkultur?**
 
-**Sennu** ist ein erfundener Junge in Ägypten. Er will Schreiber werden und lebt mit seiner Familie am Nil.
+**Sennu** ist ein erfundener Junge in Ägypten. Er will Schreiber werden.
 
-Ringsum ist Wüste, und es regnet fast nie. Trotzdem wächst auf den Feldern am Fluss Getreide. Wie geht das?
+Ringsum ist Wüste, und es regnet fast nie. Wo kann etwas wachsen? Das zeigt ein **Satellitenbild**, also Ägypten vom Weltall aus gesehen.
 
-Wo in Ägypten kann etwas wachsen? Das zeigt das Bild aus dem Weltall.
+Die Zahlen sind darunter erklärt. Das **Nildelta** ist der grüne Fächer, wo sich der Nil in viele Arme teilt.
 
 Bild: Satellitenbild von Ägypten. Oben dunkelblau 1 das Mittelmeer. Darunter 2 das grüne Nildelta, das sich wie ein Fächer öffnet. Von dort läuft 3 der Nil als schmaler grüner Streifen nach unten. Auf beiden Seiten davon ist 4 die gelbbraune Wüste. Bildunterschrift: Ein schmaler grüner Streifen im Sand: Nur am Nil kann etwas wachsen. Satellitenbild von heute. Beschriftungen: 1 Mittelmeer, 2 Nildelta, 3 Nil, 4 Wüste
 
@@ -67,7 +69,9 @@ Geht das Wasser zurück, bleibt fruchtbarer **Schlamm** auf den Feldern. Deshalb
 
 Das Wasser sollte länger auf den Feldern bleiben. Deshalb leiteten die Bauern es in Kanäle. Das nennt man **Bewässerung**.
 
-Wann säten und ernteten die Bauern? Die Tabelle zeigt ihr Jahr.
+Die Nilflut war nicht jedes Jahr gleich stark. War sie schwach oder blieb sie aus, wuchs wenig, und Hunger drohte. Deshalb legten die Menschen in guten Jahren Vorräte an.
+
+Die Tabelle zeigt ihr Jahr.
 
 Das Jahr am Nil in drei Jahreszeiten:
 - Jahreszeit | Was geschieht, was tun die Bauern?
@@ -81,9 +85,7 @@ So kam es zur Hochkultur: Weil die Ernten groß waren, hatten die Bauern mehr Ge
 
 Deshalb entstanden neue Berufe: Handwerker stellten Dinge her, Beamte verwalteten die Vorräte, Schreiber führten Listen. So wuchs ein **Staat**: Ein Herrscher und seine Beamten bestimmen für das ganze Land.
 
-Eine **Hochkultur** ist eine frühe Gesellschaft mit einem Staat. Ihre Merkmale sind: Fluss und Landwirtschaft, Arbeitsteilung, Herrscher, Verwaltung, Schrift, Religion und große Bauwerke.
-
-Diese **Checkliste der Hochkultur** prüfen wir für Ägypten. Ist ein Merkmal dort gefunden, nennen wir es „abgehakt“. Anklicken musst du nichts. Das erste ist schon abgehakt: **Fluss und Landwirtschaft**.
+So eine frühe Gesellschaft mit einem Staat heißt **Hochkultur**. Ihre Merkmale stehen unten: Das ist die **Checkliste der Hochkultur**. Ein Merkmal, das wir in Ägypten finden, haken wir im Kopf ab. Das erste ist schon abgehakt: **Fluss und Landwirtschaft**.
 
 - **Nilflut**: Das jährliche Hochwasser des Nils. Es brachte fruchtbaren Schlamm auf die Felder.
 

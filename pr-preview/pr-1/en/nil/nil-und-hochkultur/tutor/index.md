@@ -45,17 +45,19 @@ Explain why an advanced civilisation grew up on the Nile and how the flood shape
 
 ### A year by the river
 
-When did the ancient Egyptians live, earlier or later than the people of the New Stone Age? The timeline shows it.
+Were the ancient Egyptians earlier or later than the New Stone Age? The **timeline** shows it. Time passes from left to right, the coloured boxes are long periods.
+
+≈ means that time is left out here. The black bar shows Egypt. “BC” means “before Christ”: the bigger the number, the longer ago it was. You do not need to click anything.
 
 Interactive: Timeline: Egypt lies in ancient times, from about 3000 BC to 30 BC. Before it comes the New Stone Age (about 5500 BC).
 
 **Key question: Why did an advanced civilisation grow up on the Nile of all places?**
 
-**Sennu** is an invented boy in Egypt. He wants to become a scribe and lives with his family on the Nile.
+**Sennu** is an invented boy in Egypt. He wants to become a scribe.
 
-All around is desert, and it almost never rains. Still, grain grows in the fields by the river. How is that possible?
+All around is desert, and it almost never rains. Where can anything grow? A **satellite picture** shows it, that is, Egypt seen from space.
 
-Where in Egypt can anything grow? The picture from space shows it.
+The numbers are explained below it. The **Nile delta** is the green fan where the Nile splits into many arms.
 
 Picture: Satellite picture of Egypt. At the top in dark blue is 1 the Mediterranean Sea. Below it is 2 the green Nile delta, which opens like a fan. From there 3 the Nile runs down as a narrow green strip. On both sides of it is 4 the yellow-brown desert. Caption: A narrow green strip in the sand: only on the Nile can anything grow. Satellite picture from today. Labels: 1 Mediterranean Sea, 2 Nile delta, 3 Nile, 4 Desert
 
@@ -67,7 +69,9 @@ When the water goes down, fertile **mud** stays on the fields. That is why grain
 
 The water was meant to stay on the fields longer. So the farmers led it into canals. This is called **irrigation**.
 
-When did the farmers sow and harvest? The table shows their year.
+The flood was not equally strong every year. If it was weak or failed, little grew and hunger threatened. So people stored supplies in good years.
+
+The table shows their year.
 
 The year on the Nile in three seasons:
 - Season | What happens, what do the farmers do?
@@ -81,9 +85,7 @@ This is how the advanced civilisation began: because the harvests were big, the 
 
 So new jobs appeared: craftspeople made things, officials managed the supplies, scribes kept lists. This is how a **state** grew: a ruler and their officials decide for the whole land.
 
-An **advanced civilisation** is an early society with a state. Its features are: river and farming, division of labour, ruler, administration, writing, religion and great buildings.
-
-We check this **checklist of an advanced civilisation** for Egypt. When we have found a feature there, we call it “ticked off”. You do not need to click anything. The first one is already ticked off: **river and farming**.
+Such an early society with a state is called an **advanced civilisation**. Its features are listed below: this is the **checklist**. When we find a feature in Egypt, we tick it off in our heads. The first is already ticked off: **river and farming**.
 
 - **Nile flood**: The yearly high water of the Nile. It brought fertile mud onto the fields.
 

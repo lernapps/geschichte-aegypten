@@ -45,21 +45,23 @@ Die Herrschaft des Pharaos und den Aufbau der ägyptischen Gesellschaft als Pyra
 
 ### Wer sagt dir, was du tun sollst?
 
-Wann lebten die Menschen, um die es hier geht? Das zeigt dir der Zeitstrahl.
+Wann lebten die Pharaonen? Lies es am Zeitstrahl ab.
 
-Interaktiv: Zeitstrahl: Ägypten liegt in der Antike, von etwa 3000 v. Chr. bis 30 v. Chr. Davor liegt die Jungsteinzeit (um 5500 v. Chr.).
+Interaktiv: Zeitstrahl: Ägypten liegt in der Antike, von etwa 3000 v. Chr. bis 30 v. Chr.
 
 **Leitfrage: Wer herrschte in Ägypten, und wer arbeitete für wen?**
 
-**Sennu** ist ein erfundener Junge, der in Ägypten Schreiber werden will. Heute bringt er mit seinem Vater, einem Bauern, die Abgaben zu einem Beamten. Der Beamte prüft sie genau, denn auch er hat Befehle zu befolgen.
+**Sennu** ist ein erfundener Junge, der in Ägypten Schreiber werden will. Heute bringt er mit seinem Vater, einem Bauern, die Abgaben zu einem Beamten.
 
 Sennu fragt sich: Wem gehört das Getreide am Ende? Und wer sagt dem Beamten, was er tun soll? Am Ende des Wegs steht ein einziger Mensch: der **Pharao**.
 
 ### Die Gesellschaftspyramide
 
-Eine **Gesellschaft** ist die Ordnung, in der Menschen zusammenleben. Zu ihr gehört: Wer hat welche Aufgabe, und wer darf was bestimmen? In Ägypten sah diese Ordnung aus wie eine Pyramide.
+Eine **Gesellschaft** ist die Ordnung, in der Menschen zusammenleben. Wer hat welche Aufgabe, wer darf bestimmen? In Ägypten sah diese Ordnung aus wie eine Pyramide.
 
-Wer hatte viel Macht, und wie viele Menschen gehörten zu jeder Stufe? Das zeigt dir das Schaubild.
+Das zeigt dir das **Schaubild**: eine Pyramide aus fünf Stufen.
+
+Die Zahlen 1 bis 5 sind darunter erklärt. ▲ und ▼ zeigen, wo wenige und wo die meisten Menschen stehen. Anklicken musst du nichts.
 
 - **Abgaben**: Ein Teil der Ernte oder des Besitzes, den man dem Staat gibt.
 
@@ -67,13 +69,13 @@ Bild: Eine Pyramide aus fünf Stufen. Oben steht 1 der Pharao, darunter 2 der We
 
 Der **Pharao** war der König. Er galt als Sohn der Götter und als Besitzer des ganzen Landes. Deshalb forderte er von den Bauern einen Teil der Ernte. Damit versorgte er seinen Staat und ließ bauen.
 
-Allein konnte der Pharao das große Land nicht lenken. Dafür hatte er den **Wesir**, seinen höchsten Beamten. Der Wesir leitete die Verwaltung. Die **Oberpriester** standen an der Spitze der Priester, die den Göttern dienten.
+Allein konnte der Pharao das große Land nicht lenken. Dafür hatte er den **Wesir**, seinen höchsten Beamten. Der Wesir leitete die Verwaltung; wer Wesir wurde, bestimmte der Pharao. Die **Oberpriester** standen an der Spitze der Priester, die den Göttern dienten.
 
 **Beamte** sammelten die Abgaben ein. **Schreiber**, wie Sennu einer werden will, führten Listen. So wusste der Staat, wer was abgegeben hatte. Dafür versorgte er Beamte und Schreiber mit Getreide. **Handwerker** stellten Dinge her, **Händler** tauschten Waren.
 
 Die Bauern bildeten die breiteste Stufe. Sie ernährten das Land, bestimmten aber wenig. Es war ihre Pflicht, einen Teil der Ernte abzuliefern. Außerdem mussten sie zeitweise Dienst leisten, also für den Pharao arbeiten, zum Beispiel an Bauwerken.
 
-Warum gehorchten sie? Der Pharao galt als Sohn der Götter. Er sollte für gute Ernten, Gerechtigkeit und Schutz vor Feinden sorgen.
+Die Pyramide der Gesellschaft ist nur ein Bild. **Die großen Pyramiden aus Stein** bauten vor allem Bauern, die dafür Dienst leisteten. Sklaven und Kriegsgefangene waren nicht die meisten Bauleute.
 
 - **Pharao**: Der König von Ägypten. Er galt als Sohn der Götter.
 
@@ -90,12 +92,6 @@ Warum gehorchten sie? Der Pharao galt als Sohn der Götter. Er sollte für gute 
 - Aufgabe `pyramide-bauern` (unten)
 
 - Aufgabe `pyramide-sklaven` (unten)
-
-**Wer baute die Pyramiden aus Stein?** Vor allem Bauern, die dafür zeitweise Dienst leisteten. Sklaven und Kriegsgefangene arbeiteten auch in Ägypten, aber sie waren nicht die meisten Bauleute.
-
-**Merke: Merke**
-
-Die Gesellschaftspyramide ist ein vereinfachtes Bild für die Ordnung der Gesellschaft und kein Bauwerk. Die großen Pyramiden aus Stein bauten vor allem Bauern.
 
 - Aufgabe `pyramide-befehl` (unten)
 

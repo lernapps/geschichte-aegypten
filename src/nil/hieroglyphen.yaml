@@ -6,6 +6,9 @@ description:
   de: Erklären, wie die Ägypter mit Hieroglyphen schrieben und warum Schrift für eine Hochkultur wichtig war.
   en: Explain how the Egyptians wrote with hieroglyphs and why writing mattered for an advanced civilisation.
 competencies: [hieroglyphen]
+scope:
+  de: "Hieroglyphen sind eine Bilderschrift; ein Zeichen steht für ein Wort oder einen Laut, die meisten Vokale fehlen. Pharaonennamen stehen in Kartuschen; geschrieben wurde auf Papyrus, gemeißelt in Stein. Der Stein von Rosette (um 196 v. Chr., gefunden 1799) half Champollion 1822, die Schrift zu lesen. Überrest, Tradition und Darstellung werden unterschieden. Der große Staat brauchte Schrift für Abgaben, Vorräte, Gesetze und Briefe."
+  en: "Hieroglyphs are a picture writing; a sign stands for a word or a sound, and most vowels are left out. Pharaohs' names are written in cartouches; people wrote on papyrus and carved into stone. The Rosetta Stone (about 196 BC, found 1799) helped Champollion read the script in 1822. Remains, tradition and account are told apart. The large state needed writing for taxes, supplies, laws and letters."
 blocks:
   - type: section
     id: einstieg

@@ -3,6 +3,9 @@ title:
   de: Das brauchst du hier
   en: What you need here
 recap: geschichte/neolithische-revolution
+scope:
+  de: "Wiederholt kurz die Neolithische Revolution: Aus umherziehenden Jägern und Sammlern wurden sesshafte Menschen, die Getreide anbauten und Tiere hielten. Vorräte machten es möglich, dass manche eine andere Arbeit übernahmen."
+  en: "Briefly recaps the Neolithic Revolution: roaming hunters and gatherers became settled people who grew grain and kept animals. Stores made it possible for some to take on other work."
 blocks:
   - type: text
     text:

@@ -11,3 +11,20 @@ intro:
     More than 5000 years ago an **advanced civilisation** grew up on the Nile in Egypt: a state with a ruler, writing, religion, officials and great buildings. You follow **Sennu**, an invented trainee scribe, through the fields, the temples and the court of the pharaoh. On the way you tick off a checklist of an advanced civilisation, step by step.
 languages: [de, en]
 chapters: [nil, pharao]
+scope:
+  text:
+    de: "Die App handelt vom alten Ägypten als Hochkultur am Nil: Nilflut und Landwirtschaft, Arbeitsteilung, Merkmale einer Hochkultur, Hieroglyphen, Kalender, Landvermessung und Baukunst, Pharao, Gesellschaft, Religion und Monarchie."
+    en: "The app is about ancient Egypt as an advanced civilisation on the Nile: Nile flood and farming, division of labour, features of an advanced civilisation, hieroglyphs, calendar, surveying and building, pharaoh, society, religion and monarchy."
+  out:
+    - {
+        de: "Andere Hochkulturen, zum Beispiel in Mesopotamien",
+        en: "Other advanced civilisations, for example in Mesopotamia",
+      }
+    - {
+        de: "Die spätere Geschichte Ägyptens unter Griechen und Römern und das heutige Ägypten",
+        en: "The later history of Egypt under Greeks and Romans, and Egypt today",
+      }
+    - {
+        de: "Einzelne Herrscher und Kriege, die in der App nicht vorkommen",
+        en: "Individual rulers and wars that do not appear in the app",
+      }

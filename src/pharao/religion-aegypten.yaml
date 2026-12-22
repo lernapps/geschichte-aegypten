@@ -6,6 +6,9 @@ description:
   de: Die Götter- und Jenseitsvorstellungen der Ägypter beschreiben und erklären, warum sie Gräber und Pyramiden bauten.
   en: Describe the Egyptians' ideas of gods and the afterlife and explain why they built tombs and pyramids.
 competencies: [religion-aegypten]
+scope:
+  de: "Die Ägypter verehrten viele Götter, etwa Re (Sonne), Osiris (Tote) und Horus (Beschützer des Pharaos); Priester versorgten den Gott im Tempel. Sie glaubten an ein Jenseits: Im Totengericht wurde das Herz gewogen; der Körper wurde zur Mumie, ins Grab kamen Beigaben. Das Totenbuch des Hunefer ist ein Überrest. Pharaonen wie Cheops ließen Pyramiden als Gräber bauen, später gab es Felsgräber."
+  en: "The Egyptians worshipped many gods, for example Ra (sun), Osiris (the dead) and Horus (protector of the pharaoh); priests looked after the god in the temple. They believed in an afterlife: in the judgement of the dead the heart was weighed; the body became a mummy and grave goods went into the tomb. The Book of the Dead of Hunefer is a source left over from the time. Pharaohs such as Khufu had pyramids built as tombs; later there were rock tombs."
 blocks:
   - type: section
     id: einstieg

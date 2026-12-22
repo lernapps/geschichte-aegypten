@@ -6,6 +6,9 @@ description:
   de: Die Herrschaft des Pharaos und den Aufbau der ägyptischen Gesellschaft als Pyramide beschreiben.
   en: Describe the rule of the pharaoh and the layers of Egyptian society as a pyramid.
 competencies: [pharao-und-gesellschaft]
+scope:
+  de: "Die Gesellschaft Ägyptens als Pyramide: oben der Pharao, dann Wesir und Oberpriester, Beamte und Schreiber, Handwerker und Händler, unten als größte Gruppe die Bauern. Der Pharao galt als Sohn der Götter und Besitzer des Landes. Beamte sammelten Abgaben, Schreiber führten Listen; beide versorgte der Staat. Die Bauern mussten Abgaben liefern und zeitweise Dienst leisten und bestimmten wenig. Die großen Pyramiden bauten vor allem Bauern, nicht vor allem Sklaven."
+  en: "Egyptian society as a pyramid: the pharaoh at the top, then vizier and high priests, officials and scribes, craftspeople and traders, and at the bottom the largest group, the farmers. The pharaoh counted as a son of the gods and owner of the land. Officials collected taxes, scribes kept lists; the state supplied both. The farmers had to deliver taxes and do service for a time and decided little. The great pyramids were built mostly by farmers, not mostly by slaves."
 blocks:
   - type: section
     id: einstieg

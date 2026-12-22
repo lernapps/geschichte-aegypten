@@ -6,6 +6,9 @@ description:
   de: Leistungen der Ägypter wie Kalender, Landvermessung und Baukunst nennen und ihre Wirkung bis heute erklären.
   en: Name achievements of the Egyptians such as the calendar, land surveying and building, and explain how they still matter today.
 competencies: [leistungen-aegypten]
+scope:
+  de: "Probleme am Fluss führten zu Leistungen: ein Kalender mit zwölf Monaten zu 30 Tagen und fünf Zusatztagen, den die Römer übernahmen und um den Schalttag ergänzten; Landvermessung nach jeder Flut als frühe Geometrie; Baukunst wie die Pyramide des Pharaos Cheops (um 2560 v. Chr., rund 146 Meter). Der Rückblick begründet, wie Nil, große Ernten, Überschuss, Arbeitsteilung und Staat zusammenhängen."
+  en: "Problems on the river led to achievements: a calendar of twelve months of 30 days and five extra days, which the Romans took over and to which they added the leap day; surveying the land after each flood as early geometry; building such as the pyramid of Pharaoh Khufu (about 2560 BC, about 146 metres). The review explains how the Nile, big harvests, surplus, division of labour and state are connected."
 blocks:
   - type: section
     id: einstieg

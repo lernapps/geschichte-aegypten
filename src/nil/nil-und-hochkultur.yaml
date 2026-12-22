@@ -6,6 +6,9 @@ description:
   de: Erklären, warum am Nil eine Hochkultur entstand und wie die Nilflut das Leben bestimmte.
   en: Explain why an advanced civilisation grew up on the Nile and how the flood shaped life.
 competencies: [nil-und-hochkultur]
+scope:
+  de: "Am Nil regnet es fast nie, doch die jährliche Nilflut bringt Wasser und fruchtbaren Schlamm; Kanäle halten das Wasser. Das Jahr der Bauern hat drei Jahreszeiten: Nilflut, Aussaat, Ernte; während der Flut arbeiten sie für den Pharao. Große Ernten, neue Berufe und ein Staat führen zur Hochkultur mit den Merkmalen Fluss und Landwirtschaft, Arbeitsteilung, Herrscher, Verwaltung, Schrift, Religion und große Bauwerke. Blieb die Flut aus, drohte Hunger; Vorräte halfen."
+  en: "It hardly ever rains on the Nile, but the yearly Nile flood brings water and fertile mud; canals hold the water. The farmers' year has three seasons: flood, sowing, harvest; during the flood they work for the pharaoh. Big harvests, new jobs and a state lead to an advanced civilisation with these features: river and farming, division of labour, ruler, administration, writing, religion and great buildings. If the flood failed, hunger threatened; stores helped."
 blocks:
   - type: section
     id: einstieg

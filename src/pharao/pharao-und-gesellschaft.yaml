@@ -93,6 +93,7 @@ blocks:
           de: "Die Gesellschaft Ägyptens als Pyramide. Je höher die Stufe, desto mehr Macht hatten ihre Menschen und desto weniger waren es. Eigene Zeichnung."
           en: "Egyptian society as a pyramid. The higher the layer, the more power its people had and the fewer they were. Own drawing."
         source: { de: "eigene Zeichnung", en: "own drawing" }
+        author: Oliver Jägle
         licence: CC-BY-4.0
         labels:
           - { marker: "▲", x: 50, y: 4, text: { de: "Wenige Menschen", en: "A few people" } }
@@ -162,6 +163,7 @@ blocks:
               de: "Die Stufen der Pyramide sind von oben nach unten nummeriert."
               en: "The layers of the pyramid are numbered from top to bottom."
             source: { de: "eigene Zeichnung", en: "own drawing" }
+            author: Oliver Jägle
             licence: CC-BY-4.0
             labels:
               - { marker: "1", x: 50, y: 16.9, text: { de: "Pharao", en: "Pharaoh" } }
